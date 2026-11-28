@@ -360,7 +360,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '다른 사람에게 배포할 때는 인증서가 필요해요',
-        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 24강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 29강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
       }
     ]
   },
@@ -526,7 +526,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '앱스토어 정식 파일로 만들고 싶을 때는?',
-        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 Part 4·5에서 GitHub 관리와 배포를 마무리해 봅시다!'
+        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 Part 4·5·6에서 GitHub 관리, MCP 활용, 배포를 마무리해 봅시다!'
       }
     ]
   }

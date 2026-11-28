@@ -54,9 +54,13 @@
   --part-4-bg: #fffbeb;
   --part-4-border: #fde68a;
 
-  --part-5-fg: #be123c;
-  --part-5-bg: #fff1f2;
-  --part-5-border: #fecdd3;
+  --part-5-fg: #0369a1;
+  --part-5-bg: #f0f9ff;
+  --part-5-border: #bae6fd;
+
+  --part-6-fg: #be123c;
+  --part-6-bg: #fff1f2;
+  --part-6-border: #fecdd3;
 
   /* Typography Scale (Strict Minimum 12px) */
   --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,

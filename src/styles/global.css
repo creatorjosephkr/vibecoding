@@ -370,6 +370,7 @@ select:focus-visible {
 .part-badge-3 { color: var(--part-3-fg); background: var(--part-3-bg); border: 1px solid var(--part-3-border); }
 .part-badge-4 { color: var(--part-4-fg); background: var(--part-4-bg); border: 1px solid var(--part-4-border); }
 .part-badge-5 { color: var(--part-5-fg); background: var(--part-5-bg); border: 1px solid var(--part-5-border); }
+.part-badge-6 { color: var(--part-6-fg); background: var(--part-6-bg); border: 1px solid var(--part-6-border); }
 
 .part-title-text {
   font-size: var(--font-sm);

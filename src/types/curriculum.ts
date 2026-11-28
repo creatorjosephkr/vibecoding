@@ -70,7 +70,7 @@ export interface Lesson {
 export interface PartInfo {
   id: string;
   badge: string;
-  colorIndex: 1 | 2 | 3 | 4 | 5;
+  colorIndex: 1 | 2 | 3 | 4 | 5 | 6;
   title: string;
   description: string;
 }

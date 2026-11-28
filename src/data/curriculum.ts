@@ -5,6 +5,7 @@ import { LESSONS_PART_3 } from './lessonsPart3';
 import { LESSONS_PART_3_PROJECTS } from './lessonsPart3Projects';
 import { LESSONS_PART_4 } from './lessonsPart4';
 import { LESSONS_PART_5 } from './lessonsPart5';
+import { LESSONS_PART_6 } from './lessonsPart6';
 
 export const PARTS: PartInfo[] = [
   {
@@ -39,6 +40,13 @@ export const PARTS: PartInfo[] = [
     id: 'part-5',
     badge: 'Part 5',
     colorIndex: 5,
+    title: 'MCP 활용 마스터',
+    description: 'MCP 개념부터 카카오 PlayMCP·공공데이터 등 국내 무료 MCP, 안티그래비티 연결법, 실무 앱 제작 4가지 예시를 배웁니다.'
+  },
+  {
+    id: 'part-6',
+    badge: 'Part 6',
+    colorIndex: 6,
     title: '세상에 배포 & 실전 가이드',
     description: '애플·MS 개발자 인증서, 빌드 후 배포 방법, 디버깅 및 보안 수칙을 마무리합니다.'
   }
@@ -50,7 +58,8 @@ export const ALL_LESSONS: Lesson[] = [
   ...LESSONS_PART_3,
   ...LESSONS_PART_3_PROJECTS,
   ...LESSONS_PART_4,
-  ...LESSONS_PART_5
+  ...LESSONS_PART_5,
+  ...LESSONS_PART_6
 ];
 
 export function getLessonById(id: string): Lesson | undefined {

@@ -18,7 +18,7 @@ function getAppRecommendation(target: DeviceTarget, need: ShareNeed): AppRecomme
       stack: 'HTML/CSS/JS 또는 Vite + React + TypeScript',
       summary:
         '링크만 보내면 PC와 스마트폰 브라우저에서 설치 없이 바로 열립니다. 수정 후 1분 만에 새 버전을 반영할 수 있어 초보자에게 가장 좋습니다.',
-      nextStep: '16강(웹앱 실전)과 23강 GitHub Pages 또는 25강 Vercel 무료 배포를 참고해 보세요.'
+      nextStep: '16강(웹앱 실전)과 23강 GitHub Pages 또는 30강 Vercel 무료 배포를 참고해 보세요.'
     };
   }
   if (target === 'desktop' || (target === 'browser' && need === 'offline')) {
@@ -27,7 +27,7 @@ function getAppRecommendation(target: DeviceTarget, need: ShareNeed): AppRecomme
       stack: 'Electron (React 기반) 또는 Python(파일 자동화)',
       summary:
         '내 컴퓨터의 폴더 파일을 직접 정리하거나 인터넷 없이도 오프라인으로 실행되는 macOS(.dmg) / Windows(.exe) 설치형 프로그램입니다.',
-      nextStep: '18강(데스크톱 앱 실전)과 24강의 애플/MS 코드 서명 인증서 개념을 확인해 보세요.'
+      nextStep: '18강(데스크톱 앱 실전)과 29강의 애플/MS 코드 서명 인증서 개념을 확인해 보세요.'
     };
   }
   if (target === 'mobile' && need === 'link') {
@@ -45,7 +45,7 @@ function getAppRecommendation(target: DeviceTarget, need: ShareNeed): AppRecomme
       stack: 'iOS 전용은 Swift(SwiftUI), 동시 출시는 React Native(Expo) / Flutter',
       summary:
         'App Store와 Google Play에 정식 출시하고 푸시 알림·카메라·GPS 등 기기 기능을 깊이 활용할 때 적합합니다.',
-      nextStep: '9강에서 기술 차이를 확인하고, 19강(네이티브)·20강(크로스플랫폼) 실전과 24강 개발자 등록을 따라해 보세요.'
+      nextStep: '9강에서 기술 차이를 확인하고, 19강(네이티브)·20강(크로스플랫폼) 실전과 29강 개발자 등록을 따라해 보세요.'
     };
   }
   return {
