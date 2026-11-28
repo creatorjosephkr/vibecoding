@@ -1864,7 +1864,8 @@ select:focus-visible {
   .brand-sub,
   .kbd-hint,
   .nav-pill-btn,
-  .progress-pill-bar {
+  .progress-pill-bar,
+  .search-label-text {
     display: none;
   }
 
@@ -1875,6 +1876,8 @@ select:focus-visible {
 
   .header-left {
     gap: 8px;
+    flex: 1;
+    min-width: 0;
   }
 
   .header-actions {
@@ -1887,12 +1890,15 @@ select:focus-visible {
   }
 
   .brand-title {
-    font-size: var(--font-sm);
+    font-size: 13px;
+    line-height: 1.25;
+    white-space: normal;
+    word-break: keep-all;
   }
 
   .search-trigger-btn {
     min-width: auto;
-    padding: 7px 10px;
+    padding: 8px;
     white-space: nowrap;
     flex-shrink: 0;
   }

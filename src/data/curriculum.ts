@@ -27,7 +27,7 @@ export const PARTS: PartInfo[] = [
     badge: 'Part 3',
     colorIndex: 3,
     title: '구글 안티그래비티 마스터',
-    description: '안티그래비티 설치·요금제·모델 설정부터 웹페이지·웹앱·PWA·데스크톱·네이티브·크로스플랫폼 실전 앱 제작까지 익힙니다.'
+    description: '안티그래비티 설치·요금제·모델·가상환경 구축부터 웹페이지·웹앱·PWA·데스크톱·네이티브·크로스플랫폼 실전 앱 제작까지 익힙니다.'
   },
   {
     id: 'part-4',

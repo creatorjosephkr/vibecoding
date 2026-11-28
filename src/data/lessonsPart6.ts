@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_6: Lesson[] = [
   {
-    id: '30-developer-certificates',
-    number: '30',
+    id: '31-developer-certificates',
+    number: '31',
     partId: 'part-6',
     title: '개발자 등록 및 인증서 발급 방법 알아보기 (애플, 마이크로소프트)',
     summary:
@@ -82,8 +82,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '31-build-and-deploy',
-    number: '31',
+    id: '32-build-and-deploy',
+    number: '32',
     partId: 'part-6',
     title: '빌드(Build) 후 배포(Deploy) 방법 총정리',
     summary:
@@ -121,8 +121,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '32-debugging-guide',
-    number: '32',
+    id: '33-debugging-guide',
+    number: '33',
     partId: 'part-6',
     title: '[보충] 에러가 났을 때 당황하지 않는 디버깅 노하우',
     summary:
@@ -182,8 +182,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '33-security-cost-license',
-    number: '33',
+    id: '34-security-cost-license',
+    number: '34',
     partId: 'part-6',
     title: '[보충] 보안 · API 키 · 비용 · 저작권 기초 가이드',
     summary:

@@ -305,7 +305,7 @@ export const LESSONS_PART_2: Lesson[] = [
           ['Git', '필수', '내 코드 변경 이력 저장 및 GitHub 업로드·배포 연결', 'git-scm.com/downloads'],
           ['Google Chrome', '필수/권장', '개발자 도구(F12) 확인 및 Antigravity 브라우저 검증 연동', 'google.com/chrome'],
           ['VS Code', '선택', '안티그래비티 외에 가볍게 코드나 설정 파일을 열어볼 때 유용한 편집기', 'code.visualstudio.com'],
-          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(20강) 또는 스마트폰 QR 테스트(21강) 시에만 설치', '각 스토어 및 공식 사이트']
+          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(21강) 또는 스마트폰 QR 테스트(22강) 시에만 설치', '각 스토어 및 공식 사이트']
         ]
       },
       { type: 'heading', level: 2, text: '1. Node.js (LTS) 설치하기' },

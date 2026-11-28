@@ -41,7 +41,7 @@ export function Header({
               <Code2 size={20} strokeWidth={2.25} />
             </span>
             <span>
-              <span className="brand-title">바이브 코딩 교실</span>
+              <span className="brand-title">크리에이터 요셉의 바이브 코딩 입문자 교실</span>
               <span className="brand-sub">초보자를 위한 AI 앱 제작 가이드</span>
             </span>
           </button>
@@ -72,7 +72,7 @@ export function Header({
           >
             <span className="search-trigger-left">
               <Search size={15} />
-              <span>검색</span>
+              <span className="search-label-text">검색</span>
             </span>
             <span className="kbd-hint">⌘K</span>
           </button>

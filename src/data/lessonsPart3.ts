@@ -299,8 +299,147 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '15-antigravity-first-app',
+    id: '15-virtual-environment',
     number: '15',
+    partId: 'part-3',
+    title: '가상환경(Virtual Environment) 이해와 구축하기',
+    summary:
+      '여러 프로젝트를 만들다 보면 패키지 버전이 서로 충돌할 수 있습니다. 프로젝트마다 독립된 작업 공간을 만들어 주는 가상환경의 원리와 구축 방법을 배웁니다.',
+    readingTime: '8분',
+    difficulty: '기초',
+    goals: [
+      '가상환경이 왜 필요한지(프로젝트별 패키지 충돌 방지) 쉬운 비유로 이해합니다.',
+      'Python(.venv), Node.js(node_modules), 안티그래비티 샌드박스의 차이를 구분합니다.',
+      '직접 터미널 명령어 또는 안티그래비티에게 요청해 가상환경을 만들고 관리할 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 가상환경이란? — 프로젝트마다 따로 쓰는 "독립된 작업 주방"' },
+      {
+        type: 'paragraph',
+        text: '가상환경(Virtual Environment)은 하나의 컴퓨터 안에 프로젝트별로 완전히 분리된 실행 환경과 패키지 보관함을 따로 만들어 주는 기능입니다. 예를 들어 A 프로젝트는 구버전 도구(1.0)가 필요하고 B 프로젝트는 최신 도구(2.0)가 필요할 때, 컴퓨터 전체에 한 번만 설치하면 서로 충돌해 오류가 납니다. 가상환경을 쓰면 각 프로젝트 폴더 안에 자기만의 도구를 담아 안전하게 따로 돌릴 수 있습니다.'
+      },
+      {
+        type: 'comparison',
+        left: {
+          badge: '가상환경 없이 전역(Global) 설치',
+          title: '모든 프로젝트가 한 창고 공유',
+          items: [
+            '새 프로젝트를 위해 패키지 버전을 올리면 예전 프로젝트가 갑자기 고장 날 수 있음',
+            '컴퓨터가 점점 지저분해지고 무슨 패키지가 꼭 필요한지 파악하기 어려움',
+            '다른 컴퓨터나 배포 서버로 옮길 때 똑같은 환경을 재현하기 힘듦'
+          ]
+        },
+        right: {
+          badge: '가상환경(.venv 등) 사용',
+          title: '프로젝트마다 독립된 보관함 사용',
+          highlight: true,
+          items: [
+            '프로젝트 A와 프로젝트 B가 서로 다른 패키지 버전을 써도 전혀 충돌하지 않음',
+            '이 폴더를 지우면 관련 패키지도 깔끔하게 함께 정리됨',
+            '설계도(requirements.txt / package.json)로 어디서든 똑같은 환경 복원 가능'
+          ]
+        }
+      },
+      { type: 'heading', level: 2, text: '2. 언어·도구별 가상환경 개념 정리' },
+      {
+        type: 'table',
+        headers: ['대상', '가상환경 / 격리 방식', '초보자가 알아둘 핵심'],
+        rows: [
+          ['Python (파이썬)', '.venv (또는 uv / conda)', 'Python은 기본적으로 패키지를 컴퓨터 전체에 설치하려 하므로, 프로젝트마다 ".venv" 가상환경을 만드는 것이 필수 습관입니다!'],
+          ['Node.js / React', '폴더 안 node_modules/ + package.json', 'npm install을 실행하면 자동으로 현재 프로젝트 폴더 안 node_modules에 격리 설치됩니다. (Node 자체 버전 전환이 필요할 때만 nvm 사용)'],
+          ['Antigravity 샌드박스', 'Terminal Sandbox (실행 보안 격리)', '에이전트가 명령어를 돌릴 때 프로젝트 폴더 바깥의 내 PC 중요 파일을 건드리지 못하게 막아주는 안전 울타리입니다.']
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. Python 가상환경(.venv) 구축하기 4단계' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '1단계: 프로젝트 폴더 안에 가상환경(.venv) 생성하기',
+            description:
+              '작업할 프로젝트 폴더에서 터미널을 열고 "python -m venv .venv" (macOS는 python3 -m venv .venv)를 입력하면 ".venv"라는 숨김 폴더가 생깁니다.'
+          },
+          {
+            title: '2단계: 가상환경 켜기 (활성화 · Activate)',
+            description:
+              '만들기만 하면 아직 켜지지 않습니다. 활성화 명령어를 실행했을 때 터미널 줄 맨 앞에 "(.venv)" 표시가 붙어야 가상환경 안으로 들어온 것입니다!'
+          },
+          {
+            title: '3단계: 가상환경 안에서 패키지 설치하기 (pip install)',
+            description:
+              '앞에 (.venv)가 떠 있는 상태에서 "pip install requests"처럼 필요한 도구를 설치하면 이 프로젝트 전용 .venv 폴더 안에만 조용히 설치됩니다.'
+          },
+          {
+            title: '4단계: 작업 끝나고 나오기 (deactivate)',
+            description:
+              '작업을 마치고 기본 터미널 상태로 빠져나오고 싶을 때는 "deactivate"만 입력하면 됩니다.'
+          }
+        ]
+      },
+      {
+        type: 'code',
+        label: '운영체제별 Python 가상환경(.venv) 명령어 모음',
+        code: `# [macOS / Linux]
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+
+# [Windows PowerShell]
+python -m venv .venv
+.\\.venv\\Scripts\\Activate.ps1
+
+# (만약 Windows에서 "스크립트를 실행할 수 없습니다" 오류가 나면 아래 1줄 실행 후 다시 시도)
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+# [작업 종료 시 공통]
+deactivate`
+      },
+      { type: 'heading', level: 2, text: '4. 안티그래비티에서는 말로 시켜도 됩니다!' },
+      {
+        type: 'code',
+        label: '안티그래비티 가상환경 자동 구축 프롬프트',
+        code: `이 프로젝트 폴더에 Python .venv 가상환경을 생성하고 활성화한 뒤, 필요한 패키지들을 설치해줘.
+설치가 끝나면 패키지 목록을 requirements.txt로 저장해주고, .gitignore 파일에 .venv/ 가 포함되도록 설정해줘.`
+      },
+      { type: 'heading', level: 2, text: '5. [보충] 초보자가 꼭 챙겨야 할 가상환경 관리 노하우' },
+      {
+        type: 'cards',
+        columns: 3,
+        items: [
+          {
+            tag: '목록 기록 & 복원',
+            title: 'requirements.txt 활용',
+            description:
+              '"pip freeze > requirements.txt"로 현재 설치된 도구 목록을 저장해 두면, 다른 PC에서도 "pip install -r requirements.txt" 한 줄로 똑같은 환경을 만듭니다.'
+          },
+          {
+            tag: 'GitHub 업로드 주의',
+            title: '.gitignore에 .venv/ 넣기',
+            description:
+              'node_modules/와 마찬가지로 .venv/ 폴더는 수천 개의 파일이 들어 있어 무겁습니다. GitHub에는 .venv 대신 가벼운 requirements.txt만 올리세요.'
+          },
+          {
+            tag: '더 빠른 대안',
+            title: '차세대 도구 uv 알아두기',
+            description:
+              '최근에는 pip보다 10배 이상 빠르게 가상환경과 패키지를 설치해 주는 "uv" 도구도 많이 쓰입니다. MCP 서버 실행 명령어에서 자주 보이는 "uvx"가 바로 uv의 도구입니다.'
+          }
+        ]
+      },
+      {
+        type: 'checklist',
+        title: '가상환경 문제 해결 체크리스트',
+        items: [
+          '패키지를 분명 깔았는데 "ModuleNotFoundError"가 뜬다면 터미널 맨 앞에 (.venv)가 켜져 있는지 확인했나요?',
+          'Windows PowerShell에서 활성화가 막힌다면 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned를 적용했나요?',
+          '프로젝트 폴더 이름을 바꾸거나 이동했다면 기존 .venv 폴더를 지우고 python -m venv .venv로 새로 만드세요 (1분이면 복구됩니다).'
+        ]
+      }
+    ]
+  },
+  {
+    id: '16-antigravity-first-app',
+    number: '16',
     partId: 'part-3',
     title: '안티그래비티로 간단한 앱 만들기 체험',
     summary:

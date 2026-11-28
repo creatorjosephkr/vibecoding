@@ -166,8 +166,8 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
 
         <div className="hero-stats-grid">
           <div className="hero-stat-box">
-            <div className="hero-stat-value">6개 파트 · 33강</div>
-            <div className="hero-stat-label">기본 19 + 실전 6 + MCP 5 + 보충 3강</div>
+            <div className="hero-stat-value">6개 파트 · 34강</div>
+            <div className="hero-stat-label">기본 20 + 실전 6 + MCP 5 + 보충 3강</div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">6종 실습 도구</div>
