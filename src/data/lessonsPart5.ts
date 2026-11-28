@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_5: Lesson[] = [
   {
-    id: '18-developer-certificates',
-    number: '18',
+    id: '24-developer-certificates',
+    number: '24',
     partId: 'part-5',
     title: '개발자 등록 및 인증서 발급 방법 알아보기 (애플, 마이크로소프트)',
     summary:
@@ -82,8 +82,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '19-build-and-deploy',
-    number: '19',
+    id: '25-build-and-deploy',
+    number: '25',
     partId: 'part-5',
     title: '빌드(Build) 후 배포(Deploy) 방법 총정리',
     summary:
@@ -121,8 +121,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '20-debugging-guide',
-    number: '20',
+    id: '26-debugging-guide',
+    number: '26',
     partId: 'part-5',
     title: '[보충] 에러가 났을 때 당황하지 않는 디버깅 노하우',
     summary:
@@ -182,8 +182,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '21-security-cost-license',
-    number: '21',
+    id: '27-security-cost-license',
+    number: '27',
     partId: 'part-5',
     title: '[보충] 보안 · API 키 · 비용 · 저작권 기초 가이드',
     summary:
@@ -219,7 +219,7 @@ export const LESSONS_PART_5: Lesson[] = [
             tag: '안티그래비티 설정',
             title: 'Credit Overages 확인',
             description:
-              '6강에서 배운 것처럼 안티그래비티의 AI Credit Overages 설정을 "Never"로 두면 할당량이 찼을 때 자동으로 유료 크레딧이 결제되는 것을 막을 수 있습니다.'
+              '11강에서 배운 것처럼 안티그래비티의 AI Credit Overages 설정을 "Never"로 두면 할당량이 찼을 때 자동으로 유료 크레딧이 결제되는 것을 막을 수 있습니다.'
           },
           {
             tag: '로그인·요청 제한',

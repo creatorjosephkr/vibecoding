@@ -1,0 +1,533 @@
+import { Lesson } from '../types/curriculum';
+
+export const LESSONS_PART_3_PROJECTS: Lesson[] = [
+  {
+    id: '15-practice-webpage',
+    number: '15',
+    partId: 'part-3',
+    title: '앱 제작 실전.1: 나 만의 웹페이지 만들기',
+    summary:
+      '복잡한 빌드 도구 없이 순수 HTML과 CSS만으로 나를 소개하는 디지털 명함 & 링크트리 웹페이지를 안티그래비티로 완성합니다.',
+    readingTime: '10분',
+    difficulty: '입문',
+    goals: [
+      '별도의 패키지 설치 없이 바로 열리는 정적 웹페이지 구조를 이해합니다.',
+      '안티그래비티에게 프로필·SNS 링크·문의 버튼이 담긴 웹페이지를 제작 요청할 수 있습니다.',
+      '만든 index.html 파일을 이후 GitHub Pages(23강)로 바로 공개할 준비를 마칩니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 실전 프로젝트 주제: 나만의 디지털 명함 & 링크 모음 페이지' },
+      {
+        type: 'paragraph',
+        text: '첫 번째 실전 프로젝트는 인스타그램이나 명함에 주소 하나만 적어 공유할 수 있는 "나만의 링크트리(Link-in-Bio) & 자기소개 웹페이지"입니다. 서버나 Node.js 설치 없이 index.html과 style.css만으로 만들어서 어떤 컴퓨터에서나 1초 만에 열리고, 깃허브에 올리기도 가장 쉽습니다.'
+      },
+      {
+        type: 'cards',
+        columns: 3,
+        items: [
+          {
+            tag: '추천 기술',
+            title: '순수 HTML + CSS (+ 가벼운 JS)',
+            description: '패키지 설치(npm install)가 필요 없어 오류가 거의 없고 로딩이 매우 빠릅니다.'
+          },
+          {
+            tag: '핵심 구성',
+            title: '프로필 · 소개 · 링크 카드',
+            description: '원형 프로필 영역, 한 줄 소개, 블로그·유튜브·이메일 연결 버튼으로 구성합니다.'
+          },
+          {
+            tag: '공개 방법',
+            title: 'GitHub Pages 무료 호스팅',
+            description: 'Part 4(23강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 안티그래비티로 5단계 따라하기' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '새 폴더 만들기 ("my-profile-page")',
+            description:
+              '문서 폴더 등에 영문 이름의 빈 폴더 "my-profile-page"를 만들고 Antigravity에서 Projects로 엽니다.'
+          },
+          {
+            title: '아래 프롬프트 붙여넣기',
+            description:
+              '원하는 닉네임, 직업/관심사, 넣고 싶은 링크 3~4개만 내 정보로 바꿔 안티그래비티 채팅창에 전송합니다.'
+          },
+          {
+            title: '생성된 index.html 열어 확인하기',
+            description:
+              '에이전트가 index.html과 style.css를 만들면, 에이전트에게 "로컬 브라우저로 띄워줘"라고 하거나 폴더 안 index.html 파일을 더블클릭해 열어봅니다.'
+          },
+          {
+            title: '마음에 들 때까지 대화로 다듬기',
+            description:
+              '"배경색을 따뜻한 베이지 톤으로 바꿔줘", "이메일 버튼 누르면 주소가 클립보드에 복사되면서 알림창이 뜨게 해줘"처럼 1~2번 수정 요청을 해봅니다.'
+          },
+          {
+            title: '모바일 화면 크기 확인하기',
+            description:
+              '브라우저 창 폭을 좁혀 스마트폰에서도 버튼과 글자가 잘리지 않고 깔끔하게 세로 정렬되는지 확인합니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.1 나만의 웹페이지 제작 프롬프트',
+        code: `이 폴더에 별도 설치 없이 바로 열리는 순수 HTML + CSS + JavaScript 기반의 "나만의 디지털 명함 & 링크 모음 웹페이지(index.html)"를 만들어줘.
+
+포함할 내용:
+- 이름/닉네임: [예: 홍길동 / 바이브 크리에이터]
+- 한 줄 소개: [예: AI와 함께 작은 웹 도구를 만드는 직장인입니다]
+- 주요 링크 카드 4개: [블로그, 유튜브, 포트폴리오, 이메일]
+- 연락하기 섹션: 내 이메일 주소를 한 번 클릭하면 클립보드에 복사되고 "이메일 주소가 복사되었습니다!" 안내가 뜨게 해줘.
+
+디자인 조건:
+- 밝고 깔끔한 라이트 테마(화이트 카드 + 부드러운 블루 포인트)
+- 최소 글자 크기 14px 이상, 모바일(390px)과 PC(1200px) 모두에서 가운데 정렬된 반응형 레이아웃
+- 외부 이미지 파일이 없어도 예쁘게 보이도록 깔끔한 아바타 이니셜 원형 배지를 만들어줘.`
+      },
+      {
+        type: 'checklist',
+        title: '완성 후 점검 체크리스트',
+        items: [
+          '파일 이름이 소문자 index.html로 저장되어 있나요?',
+          '각 링크 버튼을 눌렀을 때 새 탭으로 정상 이동하나요?',
+          '이메일 복사 버튼을 누르면 복사와 안내 문구가 잘 뜨나요?',
+          '스마트폰 화면 너비(390px)로 줄였을 때 글자가 겹치거나 가로 스크롤이 생기지 않나요?'
+        ]
+      }
+    ]
+  },
+  {
+    id: '16-practice-webapp',
+    number: '16',
+    partId: 'part-3',
+    title: '앱 제작 실전.2: 웹앱 (Web App) 만들기',
+    summary:
+      '단순 읽기 페이지를 넘어 사용자가 데이터를 입력·필터링·저장할 수 있는 진짜 웹 애플리케이션(스마트 가계부)을 만듭니다.',
+    readingTime: '12분',
+    difficulty: '기초',
+    goals: [
+      '정적 웹페이지와 상태가 변하는 웹앱(Web App)의 차이를 이해합니다.',
+      'React + TypeScript + localStorage 조합으로 새로고침해도 유지되는 가계부 웹앱을 제작합니다.',
+      '실사용 중 원하는 통계나 내보내기 기능을 추가로 붙이는 감각을 익힙니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 웹페이지 vs 웹앱, 무엇이 다를까요?' },
+      {
+        type: 'comparison',
+        left: {
+          badge: '실전.1 형태',
+          title: '정적 웹페이지 (읽기 중심)',
+          items: [
+            '주로 정보를 보여주고 링크를 눌러 이동하는 목적',
+            '방문자마다 화면에 새로운 데이터를 입력해 저장할 일이 적음',
+            'HTML + CSS만으로도 충분히 제작 가능'
+          ]
+        },
+        right: {
+          badge: '실전.2 형태',
+          title: '웹앱 (상호작용·데이터 관리)',
+          highlight: true,
+          items: [
+            '사용자가 입력창에 값을 넣고, 버튼을 눌러 계산·필터·삭제를 수행',
+            '입력한 기록이 브라우저(localStorage)나 데이터베이스에 계속 남아있음',
+            'React 같은 프레임워크를 쓰면 복잡한 화면 상태 변화를 깔끔하게 처리 가능'
+          ]
+        }
+      },
+      { type: 'heading', level: 2, text: '2. 실전 프로젝트 주제: 나만의 스마트 월간 가계부 웹앱' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '프로젝트 폴더 열기 ("my-budget-webapp")',
+            description:
+              '새 폴더 "my-budget-webapp"를 만들어 Antigravity에서 엽니다. (Node.js가 설치되어 있어야 합니다.)'
+          },
+          {
+            title: '가계부 웹앱 프롬프트 실행하기',
+            description:
+              '아래 프롬프트를 입력하면 에이전트가 Vite + React + TypeScript 프로젝트를 세팅하고 필요한 패키지를 설치합니다.'
+          },
+          {
+            title: '개발 서버 실행 승인 및 localhost 접속',
+            description:
+              '에이전트가 "npm install"과 "npm run dev" 실행 승인을 요청하면 확인 후 승인하고, 안내된 http://localhost:5173 주소를 엽니다.'
+          },
+          {
+            title: '실제로 지출 3건 입력하고 새로고침 테스트하기',
+            description:
+              '식비·교통·쇼핑 내역을 몇 개 입력한 뒤 브라우저 새로고침(F5 / Cmd+R)을 눌러 데이터가 사라지지 않고 그대로 유지되는지 꼭 확인합니다.'
+          },
+          {
+            title: '후속 프롬프트로 기능 업그레이드하기',
+            description:
+              '"이번 달 목표 예산 초과 시 빨간색 경고 배지를 띄워줘" 또는 "엑셀에서 열 수 있게 CSV 파일 다운로드 버튼 추가해줘"를 요청해 보세요.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.2 가계부 웹앱 제작 프롬프트',
+        code: `이 폴더에 Vite + React + TypeScript로 동작하는 "나만의 월간 가계부 웹앱"을 만들어줘.
+
+핵심 기능:
+1. 상단 요약 카드: 이번 달 목표 예산 설정, 총 지출 금액, 남은 예산과 진행률 막대 바 표시
+2. 지출 입력 폼: 날짜, 항목명, 금액(원), 카테고리(식비/교통/쇼핑/고정비/기타) 입력 후 추가
+3. 내역 목록 & 필터: 카테고리별 필터 버튼, 월 선택, 항목 삭제 기능
+4. 데이터 저장: 브라우저 localStorage에 자동 저장되어 새로고침해도 기록이 유지되게 해줘.
+5. 카테고리별 지출 합계를 한눈에 보는 간단한 가로 막대 차트도 넣어줘.
+
+디자인 및 검증:
+- 밝은 화이트/그레이 배경 테마, 최소 글자 크기 12px 이상
+- 금액은 1,000단위 쉼표(원) 표시
+- 완성 후 개발 서버를 실행해 접속 주소를 알려줘.`
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '백엔드 없이도 충분히 쓸 수 있을까요?',
+        text: '혼자 쓰는 가계부는 localStorage만으로도 아주 빠르고 무료로 배포(Vercel / GitHub Pages)할 수 있습니다. 만약 집 PC와 스마트폰에서 데이터를 동기화하고 싶다면 7강·9강에서 배운 Supabase나 Firebase를 연결해 달라고 요청하면 됩니다.'
+      }
+    ]
+  },
+  {
+    id: '17-practice-pwa',
+    number: '17',
+    partId: 'part-3',
+    title: '앱 제작 실전.3: PWA (프로그레시브 웹앱) 만들기',
+    summary:
+      '앱스토어 심사나 $99 개발자 비용 없이, 내 스마트폰 홈 화면에 앱 아이콘처럼 설치해 오프라인에서도 실행하는 PWA를 만들어 봅니다.',
+    readingTime: '11분',
+    difficulty: '기초',
+    goals: [
+      'PWA가 일반 웹앱에 어떤 3가지 요소(매니페스트, 아이콘, 서비스 워커)를 더해 만들어지는지 이해합니다.',
+      '안티그래비티로 설치 가능한 "일일 물 마시기 & 습관 트래커 PWA"를 완성합니다.',
+      '아이폰(Safari)과 안드로이드(Chrome)에서 실제로 홈 화면에 설치하는 법을 익힙니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. PWA(Progressive Web App)를 만드는 3가지 핵심 부품' },
+      {
+        type: 'table',
+        headers: ['필수 요소', '역할', '사람으로 비유하면'],
+        rows: [
+          ['웹 매니페스트 (manifest.webmanifest)', '앱 이름, 시작 주소, 배경색, 전체화면 모드(standalone) 정의', '앱의 신분증 & 명찰'],
+          ['앱 아이콘 (192×192, 512×512 PNG)', '스마트폰 홈 화면과 실행 스플래시 화면에 표시될 아이콘', '앱의 얼굴 이미지'],
+          ['서비스 워커 (Service Worker)', '화면 파일들을 기기에 저장(캐시)해 인터넷이 끊겨도 열리게 함', '오프라인용 비상 배낭']
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 실전 프로젝트 주제: 물 마시기 & 일일 습관 트래커 PWA' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '프로젝트 폴더 열기 ("my-habit-pwa")',
+            description:
+              '새 폴더 "my-habit-pwa"를 만들고 Antigravity에서 엽니다.'
+          },
+          {
+            title: 'PWA 설정이 포함된 프롬프트 실행하기',
+            description:
+              '아래 프롬프트를 보내면 에이전트가 Vite + React 프로젝트에 "vite-plugin-pwa" 설정과 SVG/PNG 아이콘, 매니페스트, 서비스 워커까지 자동으로 구성합니다.'
+          },
+          {
+            title: '빌드 후 Preview 모드로 PWA 동작 확인하기',
+            description:
+              'PWA 서비스 워커는 보통 "npm run build" 후 "npm run preview" 상태에서 가장 정확히 동작합니다. 에이전트에게 "프로덕션 빌드 후 프리뷰 서버로 띄워줘"라고 요청하세요.'
+          },
+          {
+            title: '브라우저 개발자 도구에서 설치 가능 여부 점검',
+            description:
+              '크롬 주소창 오른쪽에 "앱 설치(모니터+화살표)" 아이콘이 뜨거나, F12 > Application > Manifest 메뉴에서 에러가 없으면 성공입니다!'
+          },
+          {
+            title: 'HTTPS로 배포 후 내 스마트폰 홈 화면에 설치하기',
+            description:
+              'Vercel이나 GitHub Pages(23강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.3 PWA 습관 트래커 제작 프롬프트',
+        code: `이 폴더에 스마트폰 홈 화면에 설치할 수 있는 PWA(Progressive Web App) 형태의 "물 마시기 & 일일 습관 트래커" 웹앱을 만들어줘.
+
+기술 및 PWA 필수 조건:
+1. Vite + React + TypeScript + vite-plugin-pwa를 사용해줘.
+2. manifest 설정(앱 이름: 오늘습관, display: standalone, 밝은 테마 색상 #ffffff / #2563eb)과 192x192, 512x512 앱 아이콘 이미지를 실제로 생성해서 연결해줘.
+3. 오프라인에서도 마지막 상태가 열리도록 Service Worker 캐싱을 설정해줘.
+
+앱 기능:
+- 물 마시기 버튼(+250ml)을 누르면 오늘 목표(2,000ml) 대비 달성률이 올라가고 컵 그림이 채워지게 해줘.
+- 내가 정한 데일리 습관 3~5개를 체크하고 오늘 달성률을 볼 수 있게 해줘.
+- 날짜별로 기록을 localStorage에 저장하고, 상단에 모바일 설치 안내 배너("홈 화면에 앱처럼 추가하는 방법")도 닫기 버튼과 함께 넣어줘.
+
+디자인:
+- 밝은 화이트/민트/블루 라이트 테마, 모든 글자 12px 이상, 스마트폰 한 손 조작에 편한 큰 터치 버튼.`
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'PWA가 설치 버튼이 안 뜰 때 가장 흔한 이유',
+        text: 'PWA는 보안상 반드시 "localhost" 또는 "https://" 주소에서만 작동합니다. 일반 http://IP주소 로 접속하면 설치 기능이 막히므로, 스마트폰에서 테스트할 때는 꼭 GitHub Pages나 Vercel 같은 HTTPS 주소로 배포한 뒤 열어보세요.'
+      }
+    ]
+  },
+  {
+    id: '18-practice-desktop',
+    number: '18',
+    partId: 'part-3',
+    title: '앱 제작 실전.4: 데스크톱 앱 (Desktop) 만들기',
+    summary:
+      '웹 기술(React)에 Electron을 결합해 macOS와 Windows에서 독립 창으로 열리고 내 컴퓨터 폴더에 직접 파일을 저장하는 데스크톱 앱을 만듭니다.',
+    readingTime: '12분',
+    difficulty: '실전',
+    goals: [
+      'Electron 데스크톱 앱이 Main(컴퓨터 제어)과 Renderer(화면)로 나뉘는 구조를 이해합니다.',
+      '안티그래비티로 내 컴퓨터 폴더에 실제 .md 파일을 저장하고 불러오는 메모장 앱을 만듭니다.',
+      '개발 실행부터 .dmg / .exe 설치 파일 패키징 흐름까지 파악합니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 웹앱과 다른 데스크톱 앱만의 강력한 무기' },
+      {
+        type: 'paragraph',
+        text: '웹앱은 보안 때문에 내 컴퓨터의 "문서" 폴더 파일을 마음대로 읽고 덮어쓸 수 없습니다. 반면 Electron으로 만든 데스크톱 앱은 내 PC의 파일 시스템에 직접 접근할 수 있어, 브라우저가 닫혀도 내 하드디스크에 직접 문서가 저장되는 진짜 PC 프로그램을 만들 수 있습니다.'
+      },
+      {
+        type: 'diagram',
+        caption: '초보자도 알아두면 좋은 Electron 앱의 3단 구조',
+        nodes: [
+          { title: 'Renderer (React 화면)', sub: '버튼·목록·메모 편집창' },
+          { title: 'Preload (안전 다리)', sub: '허용된 기능만 안전하게 연결' },
+          { title: 'Main (Node.js 엔진)', sub: '실제 PC 폴더에 .md 파일 저장' }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 실전 프로젝트 주제: 내 폴더에 바로 저장되는 마크다운 메모장' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '프로젝트 폴더 열기 ("my-desktop-notes")',
+            description:
+              '새 폴더 "my-desktop-notes"를 만들어 Antigravity에서 엽니다.'
+          },
+          {
+            title: 'Electron + React 메모장 프롬프트 입력',
+            description:
+              '아래 프롬프트를 실행하면 에이전트가 Electron, Vite, React 구조와 안전한 Preload 통신(IPC)까지 자동으로 연결해 줍니다.'
+          },
+          {
+            title: '데스크톱 앱 창 직접 띄워보기',
+            description:
+              '에이전트가 실행한 개발 명령어(예: npm run dev)가 성공하면 크롬 브라우저가 아니라 Mac/Windows의 독립된 프로그램 창이 새로 뜹니다!'
+          },
+          {
+            title: '실제 파일 저장 확인하기',
+            description:
+              '앱에서 "새 메모"를 적고 저장 버튼을 누른 뒤, 내 컴퓨터의 문서/VibeNotes 폴더(또는 지정한 폴더)에 실제 .md 파일이 생겼는지 Finder/탐색기에서 확인해 보세요.'
+          },
+          {
+            title: '(심화) 설치 파일(.dmg / .exe)로 굽기 맛보기',
+            description:
+              '앱이 만족스럽게 작동하면 "electron-builder 설정을 추가해서 내 OS용 설치 파일로 빌드하는 방법 알려줘"라고 요청해 볼 수 있습니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.4 Electron 데스크톱 메모장 제작 프롬프트',
+        code: `이 폴더에 Electron + Vite + React + TypeScript 기반의 "내 컴퓨터 폴더 저장 마크다운 메모장" 데스크톱 앱을 만들어줘.
+
+기능 요구사항:
+1. 왼쪽 사이드바: 사용자가 선택한 로컬 폴더(기본값: 문서/VibeNotes 자동 생성) 안의 .md 파일 목록 표시 및 "폴더 변경", "새 메모" 버튼 제공
+2. 가운데/오른쪽 영역: 제목과 본문을 적는 깔끔한 에디터 + 마크다운 미리보기 전환 토글
+3. 실제 파일 저장: "저장(Cmd/Ctrl+S)"을 누르면 브라우저 저장소가 아니라 실제 내 컴퓨터 폴더에 .md 파일로 생성·수정되고, 삭제 버튼도 동작하게 해줘.
+4. 보안 구조: contextIsolation을 켜고 preload.ts(contextBridge)를 통해 안전하게 파일 읽기/쓰기만 노출해줘.
+
+디자인 및 실행:
+- 밝은 화이트/슬레이트 라이트 테마, 최소 글자 크기 12px 이상
+- package.json에 "npm run dev"로 앱 창을 바로 띄울 수 있는 스크립트를 넣고 실행 확인까지 해줘.`
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '다른 사람에게 배포할 때는 인증서가 필요해요',
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 24강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+      }
+    ]
+  },
+  {
+    id: '19-practice-native',
+    number: '19',
+    partId: 'part-3',
+    title: '앱 제작 실전.5: 네이티브 앱 (Native) 만들기',
+    summary:
+      '애플의 SwiftUI(iOS)와 구글의 Kotlin(Android)으로 스마트폰 제조사의 공식 디자인과 속도를 그대로 살린 네이티브 앱을 만드는 방법을 익힙니다.',
+    readingTime: '11분',
+    difficulty: '실전',
+    goals: [
+      '네이티브 앱 개발 시 웹 브라우저 대신 Xcode(Mac) 또는 Android Studio가 왜 필요한지 이해합니다.',
+      '안티그래비티로 코드를 작성·수정하고 Xcode/Android Studio 시뮬레이터에서 바로 실행하는 협업 루틴을 익힙니다.',
+      'iOS SwiftUI 기반의 "오늘의 기분 & 3줄 감사 일기" 네이티브 앱을 만들어 봅니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 네이티브 앱 개발 준비물 (iOS vs Android)' },
+      {
+        type: 'table',
+        headers: ['구분', '아이폰(iOS) 네이티브', '안드로이드(Android) 네이티브'],
+        rows: [
+          ['필수 컴퓨터', 'Mac 컴퓨터 필수 (macOS)', 'Windows · Mac · Linux 모두 가능'],
+          ['공식 개발 프로그램', 'Xcode (Mac App Store 무료 설치)', 'Android Studio (무료 설치)'],
+          ['사용 언어 & UI', 'Swift + SwiftUI', 'Kotlin + Jetpack Compose'],
+          ['실행 테스트 방법', 'Xcode 내장 iPhone 시뮬레이터 (Cmd + R)', 'Android 에뮬레이터 또는 USB 폰 연결']
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 안티그래비티 + Xcode(또는 Android Studio) 협업 흐름' },
+      {
+        type: 'diagram',
+        caption: '네이티브 앱은 "코드 작성(Antigravity)"과 "화면 실행(Xcode/Android Studio)"을 나란히 두고 진행합니다',
+        nodes: [
+          { title: '1. 빈 앱 프로젝트 생성', sub: 'Xcode에서 SwiftUI App 생성' },
+          { title: '2. 폴더를 Antigravity로 열기', sub: '동일한 프로젝트 폴더 지정' },
+          { title: '3. 프롬프트로 화면·기능 작성', sub: 'Antigravity가 .swift 파일 수정' },
+          { title: '4. Xcode에서 Cmd + R 실행', sub: 'iPhone 시뮬레이터 즉시 확인' }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 실전 프로젝트 주제: 오늘의 기분 & 3줄 감사 일기 앱' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '공식 IDE로 기본 뼈대 프로젝트 먼저 만들기',
+            description:
+              'Mac 사용자라면 Xcode를 열어 "Create New Project → iOS App(Interface: SwiftUI)"로 MoodDiary 프로젝트를 만듭니다. (윈도우 사용자라면 Android Studio에서 Empty Activity(Kotlin Compose)로 생성하세요.)'
+          },
+          {
+            title: '방금 만든 프로젝트 폴더를 Antigravity에서 열기',
+            description:
+              '안티그래비티 Projects에서 Xcode/Android Studio가 만들어준 프로젝트 폴더를 열어줍니다. (안티그래비티 IDE 확장으로 Xcode/Android Studio와 함께 쓸 수도 있습니다.)'
+          },
+          {
+            title: '아래 프롬프트로 화면과 저장 기능 구현하기',
+            description:
+              '기분 이모지 선택, 3줄 감사 일기 입력, 기기 내부 저장(SwiftData/UserDefaults)을 한 번에 작성해 달라고 요청합니다.'
+          },
+          {
+            title: 'Xcode에서 재생 버튼(Cmd + R) 눌러 시뮬레이터 확인',
+            description:
+              '시뮬레이터 아이폰 화면에 앱이 뜹니다. 만약 빨간 빌드 에러가 나면 에러 문장을 복사해 안티그래비티에 붙여넣으면 바로 수정해 줍니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '4. 복사해서 쓰는 안티그래비티 프롬프트 (iOS SwiftUI 기준)' },
+      {
+        type: 'code',
+        label: '실전.5 네이티브 감사 일기 앱 프롬프트 (Android는 SwiftUI를 Kotlin Compose로 바꿔 요청)',
+        code: `이 Xcode iOS(SwiftUI) 프로젝트에 밝고 따뜻한 디자인의 "오늘의 기분 & 3줄 감사 일기" 네이티브 앱을 구현해줘.
+
+요구사항:
+1. 홈 화면: 오늘 날짜, 기분 이모지 5개(😊 😌 🤩 😴 🌧️) 중 선택 버튼, 감사한 일 3줄 입력 칸과 "오늘 기록 저장" 버튼
+2. 기록 탭(TabView): 지난 날짜별 감사 일기 목록을 카드 형태로 보여주고, 기분별 필터링 및 스와이프 삭제 지원
+3. 데이터 저장: 앱을 껐다 켜도 기록이 남도록 SwiftData 또는 AppStorage/파일 저장(Codable JSON)으로 안전하게 저장해줘.
+4. 디자인: iOS 기본 라이트 모드에 맞춘 화이트/연한 크림·블루 카드 UI, 최소 폰트 크기 12pt 이상(Caption 이상)으로 읽기 쉽게 구성해줘.
+
+주의:
+- 기존 프로젝트의 빌드 설정과 Info.plist를 깨뜨리지 말고, 어떤 파일을 수정했는지 요약해줘.`
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: 'Mac이 없는 Windows 사용자는 어떻게 하나요?',
+        text: 'Windows PC에서는 iOS Xcode를 실행할 수 없으므로, Android Studio로 안드로이드 네이티브(Kotlin)를 실습하거나 바로 다음 강의인 "실전.6 크로스플랫폼 앱(Expo)"으로 넘어가시면 윈도우에서도 내 아이폰으로 앱을 실행해 볼 수 있습니다!'
+      }
+    ]
+  },
+  {
+    id: '20-practice-crossplatform',
+    number: '20',
+    partId: 'part-3',
+    title: '앱 제작 실전.6: 크로스플랫폼 앱 만들기',
+    summary:
+      '코드 한 번 작성으로 아이폰(iOS)과 안드로이드(Android)에서 동시에 돌아가는 "나만의 카페·맛집 스탬프북" 앱을 React Native(Expo)로 만들고 내 폰에서 QR코드로 바로 실행합니다.',
+    readingTime: '12분',
+    difficulty: '실전',
+    goals: [
+      'React Native(Expo)와 Flutter가 어떻게 한 코드로 iOS·Android를 동시에 지원하는지 이해합니다.',
+      'Mac이 없어도 Expo Go 앱과 QR코드만으로 내 스마트폰 화면에 만든 앱을 즉시 띄워 봅니다.',
+      '네이티브 스토어 빌드(EAS Build)로 이어지는 전체 흐름을 파악합니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 왜 초보자에게 크로스플랫폼(특히 Expo)이 인기일까요?' },
+      {
+        type: 'table',
+        headers: ['대표 도구', '사용 언어', '초보자 장점', '추천 상황'],
+        rows: [
+          ['React Native + Expo (추천)', 'TypeScript / JavaScript (React 문법)', '앞에서 배운 React 지식 그대로 재사용 + 스마트폰 Expo Go 앱으로 QR 스캔 10초 만에 실행', '웹개발 경험을 모바일로 바로 확장하고 싶을 때'],
+          ['Flutter', 'Dart', '구글 제작 프레임워크, 화려한 UI와 빠른 성능, 위젯 구성이 일관됨', '애니메이션이 많은 깔끔한 모바일 앱에 집중할 때']
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 실전 프로젝트 주제: 나만의 카페·맛집 스탬프북 앱' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '내 스마트폰에 "Expo Go" 무료 앱 미리 설치하기',
+            description:
+              '아이폰 App Store 또는 안드로이드 Play Store에서 "Expo Go"를 검색해 설치해 둡니다. (PC와 스마트폰은 같은 와이파이에 연결하는 것이 좋습니다.)'
+          },
+          {
+            title: '빈 폴더 열기 ("my-cafe-app")',
+            description:
+              '컴퓨터에 "my-cafe-app" 폴더를 만들고 Antigravity에서 엽니다.'
+          },
+          {
+            title: '아래 Expo 프롬프트 실행 및 서버 시작',
+            description:
+              '에이전트가 Expo 프로젝트를 만들고 "npx expo start"를 실행하면 터미널에 커다란 QR코드가 나타납니다.'
+          },
+          {
+            title: '내 스마트폰으로 QR코드 찍어 즉시 실행하기!',
+            description:
+              '안드로이드는 Expo Go 앱 안의 스캐너로, 아이폰은 기본 카메라 앱으로 QR코드를 비추면 방금 AI가 만든 모바일 앱이 내 스마트폰에서 진짜 앱처럼 열립니다!'
+          },
+          {
+            title: '실시간 반영(Fast Refresh) 체험하기',
+            description:
+              '안티그래비티에게 "상단 제목 색상을 따뜻한 커피 브라운으로 바꿔줘"라고 시키면 스마트폰 화면이 1초 만에 자동으로 바뀝니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.6 크로스플랫폼 카페 스탬프북 프롬프트',
+        code: `이 폴더에 React Native + Expo(TypeScript) 기반으로 아이폰과 안드로이드에서 동시에 동작하는 "나만의 카페·맛집 스탬프북" 모바일 앱을 만들어줘.
+
+핵심 기능:
+1. 방문 리스트 화면: 내가 다녀온 카페/맛집 이름, 지역, 별점(1~5점), 한 줄 메모, 방문 날짜를 카드로 표시
+2. 스탬프/새 장소 추가 모달: 새 장소 등록 및 "재방문 +1 스탬프" 찍기 버튼
+3. 검색 & 필터: 상단 검색창과 "재방문 의사 있음" 필터 토글
+4. 기기 저장: AsyncStorage를 사용해 앱을 껐다 켜도 기록이 유지되게 해줘.
+
+디자인 및 실행 조건:
+- 밝은 크림 화이트 배경, 따뜻한 브라운/블루 포인트, 최소 글자 크기 12px 이상
+- 모바일 노치/상태바 영역이 겹치지 않도록 SafeAreaView 적용
+- 완성 후 내가 스마트폰 Expo Go 앱으로 QR코드를 스캔해 테스트할 수 있도록 실행 명령어(npx expo start)를 안내해줘.`
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '앱스토어 정식 파일로 만들고 싶을 때는?',
+        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 Part 4·5에서 GitHub 관리와 배포를 마무리해 봅시다!'
+      }
+    ]
+  }
+];

@@ -14,22 +14,22 @@ const QUICK_LABS = [
     lessonId: '02-chatgpt-html-game'
   },
   {
-    tag: '8강 추천기',
-    title: '내 상황에 맞는 안티그래비티 모델 찾기',
-    desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
-    lessonId: '08-antigravity-models'
-  },
-  {
-    tag: '10강 용어 사전',
+    tag: '5강 용어 사전',
     title: '바이브 코딩 필수 용어 30선 검색',
     desc: '프롬프트, 로컬호스트, API, 커밋, 빌드 등 헷갈리는 개발 용어를 쉬운 비유로 찾아보세요.',
-    lessonId: '10-glossary'
+    lessonId: '05-glossary'
   },
   {
-    tag: '13강 실습장',
+    tag: '8강 실습장',
     title: '마크다운(Markdown) 실시간 연습장',
     desc: 'README나 AI 프롬프트 양식을 직접 적으면서 오른쪽 화면에 어떻게 변환되는지 바로 확인하세요.',
-    lessonId: '13-markdown'
+    lessonId: '08-markdown'
+  },
+  {
+    tag: '13강 추천기',
+    title: '내 상황에 맞는 안티그래비티 모델 찾기',
+    desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
+    lessonId: '13-antigravity-models'
   }
 ];
 
@@ -81,8 +81,8 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
 
         <div className="hero-stats-grid">
           <div className="hero-stat-box">
-            <div className="hero-stat-value">5개 파트 · 21강</div>
-            <div className="hero-stat-label">필수 18주제 + 보충 3강 완비</div>
+            <div className="hero-stat-value">5개 파트 · 27강</div>
+            <div className="hero-stat-label">기본 18 + 실전 6 + 보충 3강 완비</div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">6종 실습 도구</div>

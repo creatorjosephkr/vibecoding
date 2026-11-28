@@ -202,7 +202,7 @@ export const LESSONS_PART_1: Lesson[] = [
         type: 'callout',
         variant: 'tip',
         title: '이 교육 사이트에서는 어떤 흐름으로 배우나요?',
-        text: 'Part 1에서는 ChatGPT로 가볍게 바이브 코딩을 맛본 뒤, Part 2부터는 내 컴퓨터에서 진짜 프로젝트를 파일 단위로 만들고 테스트까지 해볼 수 있는 "Google Antigravity"를 중심으로 본격적인 앱 제작을 배웁니다.'
+        text: 'Part 1에서는 ChatGPT로 가볍게 바이브 코딩을 맛보고, Part 2에서 앱 개발의 필수 기초 용어와 원리를 익힌 뒤, Part 3부터 "Google Antigravity"를 설치해 웹페이지부터 모바일 앱까지 총 6가지 실전 앱을 직접 만들어 봅니다.'
       }
     ]
   },

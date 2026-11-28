@@ -2,6 +2,7 @@ import { Lesson, PartInfo } from '../types/curriculum';
 import { LESSONS_PART_1 } from './lessonsPart1';
 import { LESSONS_PART_2 } from './lessonsPart2';
 import { LESSONS_PART_3 } from './lessonsPart3';
+import { LESSONS_PART_3_PROJECTS } from './lessonsPart3Projects';
 import { LESSONS_PART_4 } from './lessonsPart4';
 import { LESSONS_PART_5 } from './lessonsPart5';
 
@@ -17,15 +18,15 @@ export const PARTS: PartInfo[] = [
     id: 'part-2',
     badge: 'Part 2',
     colorIndex: 2,
-    title: '구글 안티그래비티 마스터',
-    description: '설치부터 Google AI Pro 가입, 계정 설정, 지원 모델, 첫 앱 제작 체험까지 한 번에 익힙니다.'
+    title: '앱 개발 기초 지식 & 기술',
+    description: '필수 용어, 앱 형태, 프론트/백엔드, 마크다운, 그리고 Swift·Electron·Node.js·Python을 먼저 쉽게 배웁니다.'
   },
   {
     id: 'part-3',
     badge: 'Part 3',
     colorIndex: 3,
-    title: '앱 개발 기초 지식 & 기술',
-    description: '필수 용어, 앱 형태, 프론트/백엔드, 마크다운, 그리고 Swift·Electron·Node.js·Python을 쉽게 배웁니다.'
+    title: '구글 안티그래비티 마스터',
+    description: '안티그래비티 설치·요금제·모델 설정부터 웹페이지·웹앱·PWA·데스크톱·네이티브·크로스플랫폼 실전 앱 제작까지 익힙니다.'
   },
   {
     id: 'part-4',
@@ -47,6 +48,7 @@ export const ALL_LESSONS: Lesson[] = [
   ...LESSONS_PART_1,
   ...LESSONS_PART_2,
   ...LESSONS_PART_3,
+  ...LESSONS_PART_3_PROJECTS,
   ...LESSONS_PART_4,
   ...LESSONS_PART_5
 ];
