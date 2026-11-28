@@ -85,6 +85,12 @@ export const LESSONS_PART_2: Lesson[] = [
     blocks: [
       { type: 'heading', level: 2, text: '1. 식당으로 이해하는 웹·앱의 구조' },
       {
+        type: 'image',
+        src: './images/part2-08-frontend-backend.jpg',
+        alt: '프론트엔드(홀), API(웨이터), 백엔드(주방), DB(창고)로 나누어 설명하는 식당 비유 일러스트',
+        caption: '한눈에 보는 식당 비유: 손님 주문(프론트엔드) → 웨이터 전달(API) → 조리(백엔드) → 재료 보관(DB)'
+      },
+      {
         type: 'diagram',
         caption: '사용자의 클릭이 데이터로 처리되어 돌아오는 흐름',
         nodes: [
@@ -211,6 +217,12 @@ export const LESSONS_PART_2: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '4. 절대 규칙: API Key는 ".env"와 "백엔드"에 숨기세요' },
       {
+        type: 'image',
+        src: './images/part2-09-api-key-security.jpg',
+        alt: 'GitHub Public 공개 코드에 API KEY를 올리면 도용되지만 백엔드 서버와 .env 금고에 보관하면 안전하다는 2컷 비교 웹툰',
+        caption: 'API 키 보안 비교: 공개 코드에 노출 금지 vs 백엔드 서버의 .env 금고에 안전하게 보관'
+      },
+      {
         type: 'diagram',
         caption: '초보자도 꼭 지켜야 하는 안전한 API Key 호출 구조',
         nodes: [
@@ -298,6 +310,12 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 웹 화면을 만드는 기본 재료' },
+      {
+        type: 'image',
+        src: './images/part2-11-web-trio.jpg',
+        alt: '1단계 HTML 뼈대 세우기, 2단계 CSS 예쁜 색과 옷 입히기, 3단계 JS 클릭 동작 넣기를 보여주는 3컷 웹툰',
+        caption: '웹 화면 3총사 역할: HTML로 뼈대를 세우고 → CSS로 꾸미고 → JavaScript로 움직이게 만듭니다'
+      },
       {
         type: 'cards',
         columns: 3,
