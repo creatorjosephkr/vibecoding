@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { ReactNode, useState } from 'react';
 import { Check, Copy, ExternalLink, KeyRound, Sparkles } from 'lucide-react';
 
 type AppCategory = 'all' | 'webapp' | 'media' | 'display' | 'productivity';
@@ -12,6 +12,196 @@ interface CreatorAppItem {
   url: string;
   linkLabel: '웹앱 바로 열기' | '블로그 소개 보기' | 'GitHub 저장소';
   password?: string;
+  logoSrc?: string;
+}
+
+const LOGO_GRADIENTS: Record<string, [string, string]> = {
+  examstaff: ['#b45309', '#f59e0b'],
+  serogochim: ['#4338ca', '#3b82f6'],
+  soridam: ['#e11d48', '#fb7185'],
+  boida: ['#0284c7', '#22d3ee'],
+  geulsaegimi: ['#7c3aed', '#a855f7'],
+  ieum: ['#0f766e', '#10b981'],
+  modori: ['#1d4ed8', '#38bdf8'],
+  sorisup: ['#15803d', '#22c55e'],
+  'sorisup-mv': ['#c026d3', '#6366f1'],
+  ieodama: ['#ea580c', '#f59e0b'],
+  meok: ['#1e293b', '#475569'],
+  kkachi: ['#0369a1', '#60a5fa'],
+  'pdf-eolgae': ['#dc2626', '#f97316'],
+  bocaboa: ['#78350f', '#d97706'],
+  ladder: ['#059669', '#06b6d4']
+};
+
+function renderLogoGlyph(id: string): ReactNode {
+  switch (id) {
+    case 'examstaff':
+      return (
+        <>
+          <path d="M13 21h16v9a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7v-9z" fill="#ffffff" />
+          <path d="M29 23h3a3 3 0 0 1 0 6h-3" fill="none" stroke="#ffffff" strokeWidth="2.4" />
+          <circle cx="33" cy="14" r="6" fill="#fef3c7" stroke="#92400e" strokeWidth="1.6" />
+          <path d="M33 11v3l2 1.5" fill="none" stroke="#92400e" strokeWidth="1.7" strokeLinecap="round" />
+        </>
+      );
+    case 'serogochim':
+      return (
+        <>
+          <rect x="13" y="10" width="14" height="22" rx="3" fill="rgba(255,255,255,0.28)" stroke="#ffffff" strokeWidth="2" />
+          <rect x="19" y="20" width="18" height="14" rx="3" fill="#ffffff" />
+          <path d="M31 12a6 6 0 0 1 5 5M36 17l-2.5-1.5M36 17l1-2.5" fill="none" stroke="#fde047" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+          <polygon points="26,24 26,30 31,27" fill="#4338ca" />
+        </>
+      );
+    case 'soridam':
+      return (
+        <>
+          <rect x="19" y="11" width="10" height="16" rx="5" fill="#ffffff" />
+          <path d="M14 23a10 10 0 0 0 20 0M24 33v5M19 38h10" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M11 17c-1.5 2-1.5 5 0 7M37 17c1.5 2 1.5 5 0 7" fill="none" stroke="#fecdd3" strokeWidth="2" strokeLinecap="round" />
+        </>
+      );
+    case 'boida':
+      return (
+        <>
+          <rect x="16" y="10" width="16" height="28" rx="4" fill="#ffffff" />
+          <rect x="19" y="14" width="10" height="19" rx="1.5" fill="#0284c7" />
+          <path d="M11 18a9 9 0 0 0 0 12M37 18a9 9 0 0 1 0 12" fill="none" stroke="#e0f2fe" strokeWidth="2.2" strokeLinecap="round" />
+        </>
+      );
+    case 'geulsaegimi':
+      return (
+        <>
+          <rect x="10" y="12" width="28" height="20" rx="4" fill="rgba(255,255,255,0.25)" stroke="#ffffff" strokeWidth="2" />
+          <polygon points="21,17 21,25 28,21" fill="#ffffff" />
+          <rect x="13" y="29" width="22" height="7" rx="2.5" fill="#ffffff" />
+          <line x1="17" y1="32.5" x2="31" y2="32.5" stroke="#7c3aed" strokeWidth="2.4" strokeLinecap="round" />
+        </>
+      );
+    case 'ieum':
+      return (
+        <>
+          <rect x="10" y="12" width="28" height="19" rx="3.5" fill="#ffffff" />
+          <rect x="13" y="15" width="22" height="13" rx="1.5" fill="#0f766e" />
+          <path d="M24 31v6M17 37h14" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M17 21.5h14M27 18.5l4 3-4 3" fill="none" stroke="#6ee7b7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      );
+    case 'modori':
+      return (
+        <>
+          <rect x="13" y="14" width="22" height="20" rx="3" fill="#ffffff" />
+          <rect x="13" y="14" width="22" height="6" rx="2" fill="#bfdbfe" />
+          <path d="M10 17v-5h5M33 12h5v5M10 31v5h5M33 36h5v-5" fill="none" stroke="#fde047" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      );
+    case 'sorisup':
+      return (
+        <>
+          <polygon points="24,10 13,26 35,26" fill="#bbf7d0" />
+          <polygon points="24,17 11,32 37,32" fill="#ffffff" />
+          <rect x="22" y="32" width="4" height="6" rx="1" fill="#dcfce7" />
+          <circle cx="31" cy="24" r="3" fill="#15803d" />
+          <path d="M33.5 24v-8l4-1.5v3l-4 1.5" fill="none" stroke="#15803d" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      );
+    case 'sorisup-mv':
+      return (
+        <>
+          <rect x="10" y="12" width="28" height="24" rx="4" fill="#ffffff" />
+          <rect x="14" y="16" width="20" height="16" rx="2" fill="#701a75" />
+          <circle cx="21" cy="27" r="2.6" fill="#f0abfc" />
+          <path d="M23.5 27v-7l5-1.5v7" fill="none" stroke="#f0abfc" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="26.5" cy="25.5" r="2.6" fill="#f0abfc" />
+        </>
+      );
+    case 'ieodama':
+      return (
+        <>
+          <rect x="14" y="10" width="20" height="12" rx="2.5" fill="#ffffff" />
+          <rect x="14" y="26" width="20" height="12" rx="2.5" fill="#ffedd5" />
+          <path d="M20 24h8M24 20v8" fill="none" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" />
+          <circle cx="20" cy="15" r="2" fill="#ea580c" />
+          <path d="M16 20l5-4 4 3 3-2 4 3" fill="none" stroke="#ea580c" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      );
+    case 'meok':
+      return (
+        <>
+          <rect x="13" y="10" width="22" height="28" rx="3.5" fill="#ffffff" />
+          <path d="M18 19l4-4 4 4M22 15v8" fill="none" stroke="#1e293b" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M17 29h14M17 33h10" fill="none" stroke="#475569" strokeWidth="2.2" strokeLinecap="round" />
+          <path d="M31 24c2.8 3.6 2.8 6.4 0 8a3.2 3.2 0 0 1-3.2-3.2c0-2 1.4-3.6 3.2-4.8z" fill="#38bdf8" />
+        </>
+      );
+    case 'kkachi':
+      return (
+        <>
+          <rect x="10" y="15" width="28" height="19" rx="3.5" fill="#ffffff" />
+          <path d="M11 16l13 10 13-10" fill="none" stroke="#0369a1" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M28 12l7-3-3 7" fill="#fde047" />
+        </>
+      );
+    case 'pdf-eolgae':
+      return (
+        <>
+          <rect x="11" y="11" width="13" height="18" rx="2.5" fill="#fee2e2" />
+          <rect x="24" y="19" width="13" height="18" rx="2.5" fill="#ffffff" />
+          <path d="M27 25h7M27 29h7M29 23v8M32 23v8" fill="none" stroke="#dc2626" strokeWidth="1.7" strokeLinecap="round" />
+          <path d="M26 14l4 3-3 2" fill="none" stroke="#fef08a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </>
+      );
+    case 'bocaboa':
+      return (
+        <>
+          <ellipse cx="19" cy="20" rx="6.5" ry="9" transform="rotate(-22 19 20)" fill="#fef3c7" />
+          <path d="M16 14c3 3.5 2 8 5.5 11.5" fill="none" stroke="#78350f" strokeWidth="2" strokeLinecap="round" />
+          <path d="M13 35l7-6 6 3 10-12" fill="none" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="36" cy="20" r="2.6" fill="#fde047" />
+        </>
+      );
+    case 'ladder':
+    default:
+      return (
+        <>
+          <line x1="15" y1="11" x2="15" y2="37" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="24" y1="11" x2="24" y2="37" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="33" y1="11" x2="33" y2="37" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="15" y1="18" x2="24" y2="18" stroke="#fde047" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="24" y1="26" x2="33" y2="26" stroke="#fde047" strokeWidth="2.8" strokeLinecap="round" />
+          <line x1="15" y1="32" x2="24" y2="32" stroke="#fde047" strokeWidth="2.8" strokeLinecap="round" />
+          <circle cx="33" cy="36" r="3" fill="#fde047" />
+        </>
+      );
+  }
+}
+
+function AppLogo({ id, name, logoSrc }: { id: string; name: string; logoSrc?: string }) {
+  if (logoSrc) {
+    return (
+      <div className="showcase-logo-wrap">
+        <img src={logoSrc} alt={`${name} 로고`} className="showcase-logo-img" />
+      </div>
+    );
+  }
+
+  const [c1, c2] = LOGO_GRADIENTS[id] ?? ['#2563eb', '#4f46e5'];
+  const gradId = `logo-grad-${id}`;
+
+  return (
+    <div className="showcase-logo-wrap" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="48" height="48">
+        <defs>
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor={c1} />
+            <stop offset="100%" stopColor={c2} />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="48" height="48" rx="12" fill={`url(#${gradId})`} />
+        {renderLogoGlyph(id)}
+      </svg>
+    </div>
+  );
 }
 
 const CREATOR_APPS: CreatorAppItem[] = [
@@ -220,14 +410,19 @@ export function CreatorAppsShowcase() {
         {visibleApps.map((app) => (
           <div key={app.id} className="showcase-card">
             <div className="showcase-card-top">
-              <span
-                className={`showcase-cat-badge ${
-                  app.category === 'webapp' ? 'is-live' : ''
-                }`}
-              >
-                {app.categoryLabel}
-              </span>
-              <h3 className="showcase-title">{app.name}</h3>
+              <div className="showcase-card-head">
+                <AppLogo id={app.id} name={app.name} logoSrc={app.logoSrc} />
+                <div className="showcase-head-meta">
+                  <span
+                    className={`showcase-cat-badge ${
+                      app.category === 'webapp' ? 'is-live' : ''
+                    }`}
+                  >
+                    {app.categoryLabel}
+                  </span>
+                  <h3 className="showcase-title">{app.name}</h3>
+                </div>
+              </div>
               <p className="showcase-desc">{app.description}</p>
 
               {app.password && (
