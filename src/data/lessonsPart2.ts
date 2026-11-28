@@ -7,20 +7,20 @@ export const LESSONS_PART_2: Lesson[] = [
     partId: 'part-2',
     title: '바이브 코딩 관련 용어 알아보기',
     summary:
-      'AI와 대화하거나 오류 메시지를 읽을 때 자꾸 튀어나오는 필수 개발·AI 용어 30가지를 일상 비유와 함께 정리했습니다.',
+      'AI와 대화하거나 오류 메시지를 읽을 때 자꾸 튀어나오는 필수 개발·AI 용어를 일상 비유와 함께 정리했습니다.',
     readingTime: '8분',
     difficulty: '입문',
     goals: [
-      'AI가 자주 말하는 "컨텍스트, 의존성, 로컬호스트, API, 커밋, 빌드" 등의 뜻을 감으로 이해합니다.',
+      'AI가 자주 말하는 "컨텍스트, 의존성, 로컬호스트, API, API 키, 커밋, 빌드" 등의 뜻을 감으로 이해합니다.',
       '아래 검색 가능한 용어 사전에서 모르는 단어를 언제든 찾아볼 수 있습니다.'
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 용어를 조금만 알아도 AI 소통이 쉬워지는 이유' },
       {
         type: 'paragraph',
-        text: '바이브 코딩에서는 영어 코드를 직접 외울 필요가 없지만, AI가 "로컬호스트에서 확인해 보세요", "의존성 패키지를 설치할게요", "환경 변수(.env)에 키를 넣으세요"라고 말할 때 무슨 뜻인지 알아들을 수는 있어야 합니다. 핵심 단어 30개만 익혀두면 AI와의 대화가 막힘없이 이어집니다.'
+        text: '바이브 코딩에서는 영어 코드를 직접 외울 필요가 없지만, AI가 "로컬호스트에서 확인해 보세요", "의존성 패키지를 설치할게요", "환경 변수(.env)에 API 키를 넣으세요"라고 말할 때 무슨 뜻인지 알아들을 수는 있어야 합니다. 핵심 단어들만 익혀두면 AI와의 대화가 막힘없이 이어집니다.'
       },
-      { type: 'heading', level: 2, text: '2. 인터랙티브 바이브 코딩 용어 사전 (30선)' },
+      { type: 'heading', level: 2, text: '2. 인터랙티브 바이브 코딩 필수 용어 사전' },
       { type: 'interactive', widgetId: 'glossary' },
       {
         type: 'callout',
@@ -140,8 +140,110 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '08-markdown',
+    id: '08-api-key-guide',
     number: '08',
+    partId: 'part-2',
+    title: 'API Key(API 키) 완벽 이해하기 (개념 · 발급 · 무료/유료 · 보안)',
+    summary:
+      '내 앱 안에서 Gemini, 나노 바나나, K-EXAONE이나 공공데이터를 직접 불러오려면 꼭 필요한 "API Key"의 뜻과 무료·유료 차이, 안전한 보관법을 쉽게 배웁니다.',
+    readingTime: '8분',
+    difficulty: '입문',
+    goals: [
+      'API와 API Key의 관계를 쉬운 비유로 설명할 수 있습니다.',
+      '무료 API Key와 유료 API Key의 차이(호출 제한·지원 기능·과금 방식)를 구분합니다.',
+      'API Key를 브라우저 코드에 직접 적으면 왜 위험한지 알고 .env + 백엔드 구조로 안전하게 지킵니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. API Key란 무엇인가요?' },
+      {
+        type: 'paragraph',
+        text: '7강에서 API가 "주문을 전달하고 음식을 가져오는 웨이터"라고 배웠습니다. 그렇다면 API Key는 내 앱이 외부 서비스(구글 Gemini, LG K-EXAONE, 공공데이터포털 등)에 "나 정식으로 허락받은 사용자야!"라고 신원을 증명하는 비밀 출입증이자, 사용한 만큼 횟수·요금을 계산하는 카드 번호입니다.'
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '한 줄 비유: 나만 쓰는 식당 VIP 출입증 겸 법인카드',
+        text: 'AIza... 나 sk-... 처럼 길고 알 수 없는 영문·숫자 문자열이 바로 API Key입니다. 이 키를 남에게 들키면 내 카드를 길바닥에 떨어뜨린 것과 같아서, 다른 사람이 내 이름으로 AI를 마음껏 쓰고 요금은 내가 내게 됩니다.'
+      },
+      { type: 'heading', level: 2, text: '2. 무료 API Key vs 유료 API Key 차이' },
+      {
+        type: 'table',
+        headers: ['구분', '무료 API Key (Free Tier)', '유료 API Key (Pay-as-you-go)'],
+        rows: [
+          ['결제 카드 등록', '불필요 (구글/국내 플랫폼 계정 로그인만으로 바로 발급)', '결제 카드 또는 선불 크레딧 등록 필요'],
+          ['사용 한도 (Rate Limit)', '분당·일일 호출 횟수 제한이 엄격함 (예: 1분에 몇 번)', '훨씬 넉넉한 호출 한도와 빠른 응답 속도 제공'],
+          ['사용 가능 기능', '기본 텍스트 대화·가벼운 테스트·공공데이터 조회에 적합', '이미지(나노 바나나 대량)·영상 생성·실시간 스트리밍 등 고급 모델 전체'],
+          ['추천 용도', '혼자 테스트하고 배우는 입문 실습 단계', '친구·고객에게 실제로 공개하는 앱 운영 단계 (반드시 월 한도 설정!)']
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 초보자가 자주 쓰는 대표 API Key 발급처 4곳' },
+      {
+        type: 'cards',
+        columns: 2,
+        items: [
+          {
+            tag: 'Google AI (제미나이 · 나노 바나나 · 영상)',
+            title: 'Google AI Studio (aistudio.google.com)',
+            description:
+              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (24강 실전 참고)'
+          },
+          {
+            tag: '국내 대표 AI',
+            title: 'EXAONE API Platform · FriendliAI',
+            description:
+              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (25강 실전 참고)'
+          },
+          {
+            tag: '무료 공공 정보',
+            title: '공공데이터포털 (data.go.kr)',
+            description:
+              '날씨, 미세먼지, 교통, 관광, 사업자 정보 등 국가 공공 데이터를 무료 인증키(Service Key) 신청으로 받아올 수 있습니다.'
+          },
+          {
+            tag: '글로벌 AI 플랫폼',
+            title: 'OpenAI · Anthropic Console',
+            description:
+              'ChatGPT(GPT)나 Claude API를 내 앱에 직접 넣을 때 사용하며, 보통 소액($5~$10) 선불 크레딧을 충전해 테스트합니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '4. 절대 규칙: API Key는 ".env"와 "백엔드"에 숨기세요' },
+      {
+        type: 'diagram',
+        caption: '초보자도 꼭 지켜야 하는 안전한 API Key 호출 구조',
+        nodes: [
+          { title: '1. 브라우저 화면 (React)', sub: '사용자가 질문 입력 (API Key 없음!)' },
+          { title: '2. 내 백엔드 서버 (Node/Python)', sub: '.env 파일에서 몰래 API Key 꺼냄' },
+          { title: '3. 외부 AI 서버 (Gemini/EXAONE)', sub: '비밀 키 확인 후 답변 생성' }
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: '왜 React나 index.html 코드에 API Key를 직접 적으면 안 되나요?',
+        text: '웹 브라우저(프론트엔드)에서 실행되는 코드는 누구나 F12 개발자 도구를 열면 100% 그대로 읽을 수 있습니다. 또한 API Key가 적힌 파일을 GitHub Public 저장소에 올리면 자동화 봇이 몇 분 만에 키를 훔쳐 갑니다. 항상 내 컴퓨터/서버의 ".env" 파일에 넣고 ".gitignore"에 ".env"를 적어 유출을 막으세요.'
+      },
+      {
+        type: 'code',
+        label: '.env 파일 및 .gitignore 보관 예시',
+        code: `# [1] 프로젝트 폴더의 .env 파일 (내 컴퓨터에만 보관)
+GEMINI_API_KEY="AIzaSy...여기에_발급받은_키"
+EXAONE_API_KEY="exa_...여기에_발급받은_키"
+
+# [2] .gitignore 파일 안에 반드시 아래 한 줄 추가!
+.env
+.env.*`
+      },
+      { type: 'heading', level: 2, text: '5. MCP와 API Key는 어떤 관계인가요?' },
+      {
+        type: 'paragraph',
+        text: 'Part 5에서 배울 MCP(Model Context Protocol)는 안티그래비티나 클로드 같은 AI 에이전트가 외부 도구를 쓰기 위한 연결 다리이고, API Key는 그 다리 너머의 유료·인증 서비스(예: 공공데이터, OpenDART, 유료 클라우드) 문을 열기 위해 mcp_config.json의 env나 headers 칸에 끼워 넣는 "열쇠"입니다. 개념만 구분해 두면 Part 3 실전과 Part 5 MCP 모두 훨씬 쉽게 이해됩니다!'
+      }
+    ]
+  },
+  {
+    id: '09-markdown',
+    number: '09',
     partId: 'part-2',
     title: '마크다운(Markdown) 이해하기',
     summary:
@@ -179,8 +281,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '09-tech-stack',
-    number: '09',
+    id: '10-tech-stack',
+    number: '10',
     partId: 'part-2',
     title: '앱 제작에 필요한 기술과 도구 (Swift, Electron, Node.js, Python 등)',
     summary:
@@ -277,8 +379,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '10-dev-tools-install',
-    number: '10',
+    id: '11-dev-tools-install',
+    number: '11',
     partId: 'part-2',
     title: '필수 개발 도구 설치 가이드 (Node.js, Python, Git 등)',
     summary:
@@ -305,7 +407,7 @@ export const LESSONS_PART_2: Lesson[] = [
           ['Git', '필수', '내 코드 변경 이력 저장 및 GitHub 업로드·배포 연결', 'git-scm.com/downloads'],
           ['Google Chrome', '필수/권장', '개발자 도구(F12) 확인 및 Antigravity 브라우저 검증 연동', 'google.com/chrome'],
           ['VS Code', '선택', '안티그래비티 외에 가볍게 코드나 설정 파일을 열어볼 때 유용한 편집기', 'code.visualstudio.com'],
-          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(21강) 또는 스마트폰 QR 테스트(22강) 시에만 설치', '각 스토어 및 공식 사이트']
+          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(22강) 또는 스마트폰 QR 테스트(23강) 시에만 설치', '각 스토어 및 공식 사이트']
         ]
       },
       { type: 'heading', level: 2, text: '1. Node.js (LTS) 설치하기' },

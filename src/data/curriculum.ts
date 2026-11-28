@@ -20,14 +20,14 @@ export const PARTS: PartInfo[] = [
     badge: 'Part 2',
     colorIndex: 2,
     title: '앱 개발 기초 지식 & 기술',
-    description: '필수 용어, 앱 형태, 프론트/백엔드, 마크다운, 기술 도구, 그리고 Node.js·Python·Git 설치를 먼저 배웁니다.'
+    description: '필수 용어, 앱 형태, 프론트/백엔드, API Key 보안, 마크다운, 기술 도구, Node.js·Python·Git 설치를 먼저 배웁니다.'
   },
   {
     id: 'part-3',
     badge: 'Part 3',
     colorIndex: 3,
     title: '구글 안티그래비티 마스터',
-    description: '안티그래비티 설치·요금제·모델·가상환경 구축부터 웹페이지·웹앱·PWA·데스크톱·네이티브·크로스플랫폼 실전 앱 제작까지 익힙니다.'
+    description: '안티그래비티 설치·요금제·모델·가상환경 구축부터 웹·데스크톱·모바일 및 AI API(Gemini·K-EXAONE) 실전 앱 제작까지 익힙니다.'
   },
   {
     id: 'part-4',

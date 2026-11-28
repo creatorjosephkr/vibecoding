@@ -30,21 +30,21 @@ const QUICK_LABS = [
   },
   {
     tag: '5강 용어 사전',
-    title: '바이브 코딩 필수 용어 30선 검색',
-    desc: '프롬프트, 로컬호스트, API, 커밋, 빌드 등 헷갈리는 개발 용어를 쉬운 비유로 찾아보세요.',
+    title: '바이브 코딩 필수 용어 검색',
+    desc: '프롬프트, 로컬호스트, API 키, 커밋, 빌드 등 헷갈리는 개발 용어를 쉬운 비유로 찾아보세요.',
     lessonId: '05-glossary'
   },
   {
-    tag: '8강 실습장',
+    tag: '9강 실습장',
     title: '마크다운(Markdown) 실시간 연습장',
     desc: 'README나 AI 프롬프트 양식을 직접 적으면서 오른쪽 화면에 어떻게 변환되는지 바로 확인하세요.',
-    lessonId: '08-markdown'
+    lessonId: '09-markdown'
   },
   {
-    tag: '14강 추천기',
+    tag: '15강 추천기',
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
-    lessonId: '14-antigravity-models'
+    lessonId: '15-antigravity-models'
   }
 ];
 
@@ -166,8 +166,8 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
 
         <div className="hero-stats-grid">
           <div className="hero-stat-box">
-            <div className="hero-stat-value">6개 파트 · 34강</div>
-            <div className="hero-stat-label">기본 20 + 실전 6 + MCP 5 + 보충 3강</div>
+            <div className="hero-stat-value">6개 파트 · 37강</div>
+            <div className="hero-stat-label">기본 21 + 실전 8 + MCP 5 + 보충 3강</div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">6종 실습 도구</div>

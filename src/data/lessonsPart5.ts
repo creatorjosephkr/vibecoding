@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_5: Lesson[] = [
   {
-    id: '26-mcp-definition',
-    number: '26',
+    id: '29-mcp-definition',
+    number: '29',
     partId: 'part-5',
     title: 'MCP(Model Context Protocol) 정의와 원리',
     summary:
@@ -89,8 +89,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '27-korean-free-mcp',
-    number: '27',
+    id: '30-korean-free-mcp',
+    number: '30',
     partId: 'part-5',
     title: '국내 무료 MCP 종류 및 제공처',
     summary:
@@ -150,13 +150,13 @@ export const LESSONS_PART_5: Lesson[] = [
         type: 'callout',
         variant: 'warning',
         title: '이용 전 꼭 확인하세요: API 키 발급 & 플랫폼 이용약관',
-        text: '1) 공공데이터포털(data.go.kr)이나 OpenDART 기반 오픈소스 MCP는 프로그램 자체는 무료지만, 내 컴퓨터에서 돌릴 때 각 사이트에서 무료 "인증키(API Key)"를 발급받아 넣어야 하는 경우가 많습니다. 2) 네이버 검색 API 등 일부 국내 서비스는 약관상 검색 결과를 생성형 AI 입력·학습에 쓰는 것을 제한하고 있으므로, 외부 MCP를 연결하거나 서비스에 넣기 전 반드시 제공처의 최신 API 약관을 확인하세요.'
+        text: '1) 공공데이터포털(data.go.kr)이나 OpenDART 기반 오픈소스 MCP는 프로그램 자체는 무료지만, 내 컴퓨터에서 돌릴 때 각 사이트에서 무료 "인증키(API Key)"를 발급받아 넣어야 하는 경우가 많습니다. (API Key 개념과 보안 수칙은 8강 참고!) 2) 네이버 검색 API 등 일부 국내 서비스는 약관상 검색 결과를 생성형 AI 입력·학습에 쓰는 것을 제한하고 있으므로, 외부 MCP를 연결하거나 서비스에 넣기 전 반드시 제공처의 최신 API 약관을 확인하세요.'
       }
     ]
   },
   {
-    id: '28-mcp-how-to-use',
-    number: '28',
+    id: '31-mcp-how-to-use',
+    number: '31',
     partId: 'part-5',
     title: 'MCP 사용하는 방법 (안티그래비티 연결 및 설정)',
     summary:
@@ -249,8 +249,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '29-mcp-app-dev-basics',
-    number: '29',
+    id: '32-mcp-app-dev-basics',
+    number: '32',
     partId: 'part-5',
     title: 'MCP를 활용한 앱 개발 기초',
     summary:
@@ -331,8 +331,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '30-mcp-app-dev-practice',
-    number: '30',
+    id: '33-mcp-app-dev-practice',
+    number: '33',
     partId: 'part-5',
     title: 'MCP를 활용한 앱 제작 실무 (4가지 예시)',
     summary:

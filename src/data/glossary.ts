@@ -128,6 +128,13 @@ export const GLOSSARY_ITEMS: GlossaryItem[] = [
     analogy: '홀(프론트엔드)의 주문을 주방(백엔드)에 정확히 전달하고 음식을 가져오는 웨이터예요.'
   },
   {
+    term: 'API 키',
+    english: 'API Key',
+    category: '웹·앱 구조',
+    definition: '외부 AI나 데이터 서비스에 내 앱이 정당한 사용자인지 증명하고 사용량·요금을 기록하기 위해 발급받는 비밀 문자열 비밀번호.',
+    analogy: '단골 식당 주방에 주문을 넣을 때 내 신분과 결제 한도를 확인시켜 주는 VIP 출입증 겸 후불 결제 카드예요.'
+  },
+  {
     term: '데이터베이스',
     english: 'Database (DB)',
     category: '웹·앱 구조',

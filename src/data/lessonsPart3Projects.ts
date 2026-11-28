@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3_PROJECTS: Lesson[] = [
   {
-    id: '17-practice-webpage',
-    number: '17',
+    id: '18-practice-webpage',
+    number: '18',
     partId: 'part-3',
     title: '앱 제작 실전.1: 나 만의 웹페이지 만들기',
     summary:
@@ -13,7 +13,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     goals: [
       '별도의 패키지 설치 없이 바로 열리는 정적 웹페이지 구조를 이해합니다.',
       '안티그래비티에게 프로필·SNS 링크·문의 버튼이 담긴 웹페이지를 제작 요청할 수 있습니다.',
-      '만든 index.html 파일을 이후 GitHub Pages(25강)로 바로 공개할 준비를 마칩니다.'
+      '만든 index.html 파일을 이후 GitHub Pages(28강)로 바로 공개할 준비를 마칩니다.'
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 실전 프로젝트 주제: 나만의 디지털 명함 & 링크 모음 페이지' },
@@ -38,7 +38,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             tag: '공개 방법',
             title: 'GitHub Pages 무료 호스팅',
-            description: 'Part 4(25강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
+            description: 'Part 4(28강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
           }
         ]
       },
@@ -103,8 +103,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '18-practice-webapp',
-    number: '18',
+    id: '19-practice-webapp',
+    number: '19',
     partId: 'part-3',
     title: '앱 제작 실전.2: 웹앱 (Web App) 만들기',
     summary:
@@ -193,13 +193,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'tip',
         title: '백엔드 없이도 충분히 쓸 수 있을까요?',
-        text: '혼자 쓰는 가계부는 localStorage만으로도 아주 빠르고 무료로 배포(Vercel / GitHub Pages)할 수 있습니다. 만약 집 PC와 스마트폰에서 데이터를 동기화하고 싶다면 7강·9강에서 배운 Supabase나 Firebase를 연결해 달라고 요청하면 됩니다.'
+        text: '혼자 쓰는 가계부는 localStorage만으로도 아주 빠르고 무료로 배포(Vercel / GitHub Pages)할 수 있습니다. 만약 집 PC와 스마트폰에서 데이터를 동기화하고 싶다면 7강·10강에서 배운 Supabase나 Firebase를 연결해 달라고 요청하면 됩니다.'
       }
     ]
   },
   {
-    id: '19-practice-pwa',
-    number: '19',
+    id: '20-practice-pwa',
+    number: '20',
     partId: 'part-3',
     title: '앱 제작 실전.3: PWA (프로그레시브 웹앱) 만들기',
     summary:
@@ -249,7 +249,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             title: 'HTTPS로 배포 후 내 스마트폰 홈 화면에 설치하기',
             description:
-              'Vercel이나 GitHub Pages(25강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
+              'Vercel이나 GitHub Pages(28강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
           }
         ]
       },
@@ -281,8 +281,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '20-practice-desktop',
-    number: '20',
+    id: '21-practice-desktop',
+    number: '21',
     partId: 'part-3',
     title: '앱 제작 실전.4: 데스크톱 앱 (Desktop) 만들기',
     summary:
@@ -360,13 +360,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '다른 사람에게 배포할 때는 인증서가 필요해요',
-        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 31강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 34강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
       }
     ]
   },
   {
-    id: '21-practice-native',
-    number: '21',
+    id: '22-practice-native',
+    number: '22',
     partId: 'part-3',
     title: '앱 제작 실전.5: 네이티브 앱 (Native) 만들기',
     summary:
@@ -451,8 +451,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '22-practice-crossplatform',
-    number: '22',
+    id: '23-practice-crossplatform',
+    number: '23',
     partId: 'part-3',
     title: '앱 제작 실전.6: 크로스플랫폼 앱 만들기',
     summary:
@@ -526,7 +526,191 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '앱스토어 정식 파일로 만들고 싶을 때는?',
-        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 Part 4·5·6에서 GitHub 관리, MCP 활용, 배포를 마무리해 봅시다!'
+        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 24~25강 AI API 실전과 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
+      }
+    ]
+  },
+  {
+    id: '24-practice-gemini-api',
+    number: '24',
+    partId: 'part-3',
+    title: '앱 제작 실전.7: Google AI Studio API Key로 제미나이·나노바나나·영상 생성 앱 만들기',
+    summary:
+      'Google AI Studio에서 발급받은 API Key 1개로 텍스트(Gemini)·이미지(나노 바나나)·영상(Gemini Omni)까지 생성하는 나만의 AI 스튜디오 웹앱을 만듭니다.',
+    readingTime: '12분',
+    difficulty: '실전',
+    goals: [
+      'Google AI Studio(aistudio.google.com)에서 API Key를 발급받고 무료·유료 요금 차이를 이해합니다.',
+      '최신 공식 @google/genai SDK를 이용해 Gemini, 나노 바나나, 영상 생성 모델을 호출하는 구조를 익힙니다.',
+      '.env와 백엔드 서버를 통해 API Key를 노출하지 않고 안전하게 AI 앱을 구현합니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. Google AI Studio API Key 발급 3단계' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: 'aistudio.google.com 접속 후 Google 계정 로그인',
+            description:
+              'Google AI Studio 홈페이지에 개인 Google 계정으로 로그인합니다.'
+          },
+          {
+            title: 'Get API key → Create API key 클릭',
+            description:
+              '왼쪽 메뉴의 "Get API key"에서 새 키를 생성합니다. 처음에는 카드 연결 없이 무료 티어(Free Tier)로 테스트가 가능하며, 더 높은 한도나 영상·대량 이미지 생성이 필요할 때 Google Cloud 결제를 연결(Pay-as-you-go)하면 됩니다.'
+          },
+          {
+            title: '프로젝트 폴더의 .env 파일에 보관하기',
+            description:
+              '발급된 키를 복사해 내 프로젝트 폴더의 .env 파일에 GEMINI_API_KEY="발급받은_키" 형태로 저장합니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. API Key 하나로 부르는 최신 Google AI 모델 3총사' },
+      {
+        type: 'table',
+        headers: ['기능', '추천 모델명', '특징 및 무료/유료 참고'],
+        rows: [
+          ['텍스트 대화 · 기획 · 요약', 'gemini-4-hydrogen', '빠르고 균형 잡힌 최신 Gemini 모델 (무료 티어 테스트에 가장 좋음)'],
+          ['이미지 생성 · 편집 (나노 바나나)', 'gemini-nano-banana-2.1 (또는 gemini-3-pro-image)', '고품질 이미지 생성 및 "배경을 노을로 바꿔줘" 같은 대화형 이미지 편집 지원'],
+          ['짧은 영상 생성 · 편집', 'gemini-omni-1.2-flash', '3~15초 길이의 텍스트-투-비디오, 첫 프레임 기반 영상 생성·확장 지원 (고비용 작업이므로 유료 한도 확인 권장)']
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 안전한 AI API 웹앱 구조' },
+      {
+        type: 'diagram',
+        caption: '브라우저에 API Key를 숨기기 위해 반드시 작은 백엔드(프록시)를 거칩니다',
+        nodes: [
+          { title: '1. React 화면', sub: '프롬프트 입력 & 결과 이미지/영상 표시' },
+          { title: '2. Node.js 백엔드 (.env)', sub: 'GEMINI_API_KEY 보관 & 요청 전달' },
+          { title: '3. Google Gemini API', sub: '@google/genai SDK (interactions.create)' }
+        ]
+      },
+      { type: 'heading', level: 2, text: '4. 복사해서 쓰는 안티그래비티 실전 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.7 나만의 AI 콘텐츠 스튜디오 (제미나이 + 나노바나나 + 영상) 프롬프트',
+        code: `이 폴더에 Google AI Studio API Key를 사용하는 "나만의 AI 콘텐츠 스튜디오" 풀스택 웹앱을 만들어줘.
+
+기술 및 보안 조건:
+1. 프론트엔드: Vite + React + TypeScript (밝은 화이트 테마, 최소 글자 크기 12px 이상)
+2. 백엔드: Node.js + Express (API Key 보호를 위해 반드시 백엔드에서 .env의 process.env.GEMINI_API_KEY를 읽어 호출할 것. 프론트엔드에 키를 절대 노출하지 마!)
+3. SDK: 반드시 최신 공식 "@google/genai" 패키지(client.interactions.create)를 사용해줘. 구버전 "@google/generative-ai"는 쓰지 마.
+4. .env.example 파일과 .gitignore(.env 포함)를 함께 만들어줘.
+
+핵심 기능 (상단 3개 탭):
+- 탭 1 [제미나이 글쓰기]: 모델 "gemini-4-hydrogen"으로 블로그 글·기획안 생성
+- 탭 2 [나노 바나나 이미지]: 모델 "gemini-nano-banana-2.1"로 이미지 생성 후 화면에 바로 표시 및 다운로드 버튼 제공
+- 탭 3 [영상 만들기]: 모델 "gemini-omni-1.2-flash"로 5초~10초 짧은 영상 생성 요청 및 완료된 영상 플레이어 재생 (무료/할당량 제한 시 친절한 한국어 안내 메시지 표시)
+
+완료 후 백엔드와 프론트엔드 실행 방법 및 .env에 내 API Key 넣는 법을 알려줘.`
+      },
+      {
+        type: 'code',
+        label: '참고: 최신 @google/genai 공식 SDK 호출 예시 (TypeScript)',
+        code: `import { GoogleGenAI } from '@google/genai';
+
+const ai = new GoogleGenAI({}); // 자동으로 process.env.GEMINI_API_KEY 사용
+
+// 1) Gemini 텍스트 생성
+const textRes = await ai.interactions.create({
+  model: 'gemini-4-hydrogen',
+  input: '초보자를 위한 바이브 코딩 3줄 요약해줘.'
+});
+console.log(textRes.output_text);
+
+// 2) 나노 바나나 이미지 생성
+const imgRes = await ai.interactions.create({
+  model: 'gemini-nano-banana-2.1',
+  input: '밝고 따뜻한 햇살이 드는 작업실 일러스트'
+});
+// imgRes.output_image?.data (base64) 로 이미지 표시 가능`
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: '유료 API Key 사용 시 비용 주의사항',
+        text: '특히 이미지와 영상 생성은 텍스트보다 사용량 단가가 높습니다. Google Cloud 결제 계정을 연결했다면 반드시 "예산 및 알림(Budgets & alerts)"에서 월 상한선 알림을 걸어두고, 테스트할 때는 짧은 문장과 작은 횟수로 먼저 확인하세요.'
+      }
+    ]
+  },
+  {
+    id: '25-practice-kexaone-chatbot',
+    number: '25',
+    partId: 'part-3',
+    title: '앱 제작 실전.8: K-EXAONE(국내 AI) API Key로 한국어 챗봇 만들기',
+    summary:
+      'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받고, OpenAI 호환 규격을 이용해 깔끔한 한국어 AI 튜터 챗봇 웹앱을 만듭니다.',
+    readingTime: '11분',
+    difficulty: '실전',
+    goals: [
+      'K-EXAONE이 왜 한국어 문맥과 국내 환경 챗봇에 유리한지 이해합니다.',
+      'OpenAI 호환 API 규격(base_url + api_key + model만 바꿔 끼우기)의 편리함을 익힙니다.',
+      '안티그래비티로 .env 기반의 안전한 K-EXAONE 한국어 챗봇 웹앱을 완성합니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. K-EXAONE과 OpenAI 호환 규격이 좋은 이유' },
+      {
+        type: 'paragraph',
+        text: 'LG AI연구원의 K-EXAONE(케이 엑사원)은 한국어 뉘앙스와 국내 문화·문서 이해에 강점을 가진 대표적인 국내 파운데이션 모델입니다. 특히 공식 EXAONE API Platform(docs.exaone.ai)과 파트너 플랫폼(FriendliAI 등)에서 "OpenAI 호환 API 규격"을 지원하므로, 표준 openai 라이브러리에서 주소(base_url)와 API Key만 바꾸면 챗봇을 아주 쉽게 붙일 수 있습니다.'
+      },
+      { type: 'heading', level: 2, text: '2. K-EXAONE API Key 발급 및 준비 4단계' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: 'EXAONE API Platform(docs.exaone.ai) 또는 FriendliAI 접속',
+            description:
+              '공식 API 포털이나 파트너 플랫폼에 접속해 이메일 인증으로 회원가입 및 로그인을 완료합니다.'
+          },
+          {
+            title: 'My Profile / API Key 메뉴에서 키 발급하기',
+            description:
+              '"API Key 생성하기" 버튼을 눌러 키를 발급받고 즉시 안전한 메모에 복사해 둡니다. (플랫폼 정책에 따라 무료 체험 크레딧과 키 유효기간이 정해져 있으니 함께 확인하세요.)'
+          },
+          {
+            title: '엔드포인트(base_url)와 모델명 확인하기',
+            description:
+              '플랫폼 문서에 적힌 최신 Base URL(예: https://api.exaone.ai/v1 또는 FriendliAI 엔드포인트)과 모델명(예: k-exaone_v2.5 등)을 확인해 .env 파일에 적어둡니다.'
+          },
+          {
+            title: '안티그래비티에서 챗봇 프로젝트 생성하기',
+            description:
+              '빈 폴더 "my-kexaone-chatbot"을 열고 아래 프롬프트를 입력해 챗봇 UI와 안전한 백엔드 서버를 한 번에 생성합니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 실전 프롬프트' },
+      {
+        type: 'code',
+        label: '실전.8 K-EXAONE 한국어 AI 튜터 챗봇 프롬프트',
+        code: `이 폴더에 K-EXAONE(또는 OpenAI 호환 국내 AI) API Key를 사용하는 "나만의 한국어 AI 튜터 챗봇" 웹앱을 만들어줘.
+
+보안 및 설정 구조:
+1. 프론트엔드: Vite + React + TypeScript (밝은 화이트/블루 메신저 스타일 채팅 화면, 최소 글자 크기 12px 이상)
+2. 백엔드: Node.js + Express + 공식 "openai" SDK 사용
+   - .env에서 EXAONE_API_KEY, EXAONE_BASE_URL, EXAONE_MODEL 값을 읽어 OpenAI 클라이언트를 초기화할 것
+   - 절대 프론트엔드 코드에 API Key를 노출하지 마.
+3. .env.example 파일과 .gitignore(.env 포함)도 함께 만들어줘.
+
+챗봇 기능:
+- 왼쪽/상단에서 대화 모드(페르소나) 선택 가능: "친절한 코딩 선생님", "비즈니스 이메일 다듬기", "한국어 맞춤법/문서 요약가"
+- 대화 내역이 이어지도록 최근 대화 히스토리를 함께 전달해 문맥 유지
+- 답변 중에는 "생각 중..." 로딩 표시를 보여주고, 코드 블록이나 마크다운이 깔끔하게 표시되게 해줘.
+- API Key 미설정 또는 한도 초과 에러 시 초보자가 이해할 수 있는 한국어 안내 문구를 띄워줘.`
+      },
+      {
+        type: 'code',
+        label: '참고: .env 설정 예시 (사용하는 플랫폼 안내에 맞게 값만 채우세요)',
+        code: `EXAONE_API_KEY="발급받은_K_EXAONE_API_KEY"
+EXAONE_BASE_URL="https://api.exaone.ai/v1"
+EXAONE_MODEL="k-exaone_v2.5"`
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '보너스 팁: OpenAI 호환 구조의 강력한 장점!',
+        text: '이처럼 .env의 API_KEY, BASE_URL, MODEL 이름만 외부로 빼두면, 나중에 K-EXAONE 외에 다른 국내 AI나 OpenAI 호환 API를 써보고 싶을 때도 코드를 한 줄도 고치지 않고 .env 값 3개만 바꿔서 바로 갈아탈 수 있습니다.'
       }
     ]
   }

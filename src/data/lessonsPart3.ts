@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3: Lesson[] = [
   {
-    id: '11-antigravity-install',
-    number: '11',
+    id: '12-antigravity-install',
+    number: '12',
     partId: 'part-3',
     title: '안티그래비티(Antigravity) 소개 및 설치하기',
     summary:
@@ -80,8 +80,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '12-google-ai-pro',
-    number: '12',
+    id: '13-google-ai-pro',
+    number: '13',
     partId: 'part-3',
     title: 'Google AI Pro 요금제 가입 방법',
     summary:
@@ -147,8 +147,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '13-antigravity-setup',
-    number: '13',
+    id: '14-antigravity-setup',
+    number: '14',
     partId: 'part-3',
     title: '안티그래비티 계정 등록 및 기본 설정',
     summary:
@@ -227,8 +227,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '14-antigravity-models',
-    number: '14',
+    id: '15-antigravity-models',
+    number: '15',
     partId: 'part-3',
     title: '안티그래비티에서 지원하는 모델에 대한 설명',
     summary:
@@ -299,8 +299,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '15-virtual-environment',
-    number: '15',
+    id: '16-virtual-environment',
+    number: '16',
     partId: 'part-3',
     title: '가상환경(Virtual Environment) 이해와 구축하기',
     summary:
@@ -355,7 +355,7 @@ export const LESSONS_PART_3: Lesson[] = [
         type: 'callout',
         variant: 'tip',
         title: '어렵게 느껴진다면 이 단계는 일단 넘어가도 괜찮아요!',
-        text: '터미널 명령어가 낯설고 어렵다면 지금 당장 외우거나 직접 따라 하지 않고 바로 다음 강의(16강)로 넘어가셔도 전혀 문제없습니다. HTML·React·웹앱 실습은 가상환경을 따로 만들지 않아도 자동으로 폴더 안에 격리되어 작동하며, 나중에 Python 프로젝트를 만들 때가 오면 안티그래비티에게 말로 부탁하거나(아래 4번) 그때 이 페이지를 다시 펼쳐 보시면 됩니다.'
+        text: '터미널 명령어가 낯설고 어렵다면 지금 당장 외우거나 직접 따라 하지 않고 바로 다음 강의(17강)로 넘어가셔도 전혀 문제없습니다. HTML·React·웹앱 실습은 가상환경을 따로 만들지 않아도 자동으로 폴더 안에 격리되어 작동하며, 나중에 Python 프로젝트를 만들 때가 오면 안티그래비티에게 말로 부탁하거나(아래 4번) 그때 이 페이지를 다시 펼쳐 보시면 됩니다.'
       },
       {
         type: 'steps',
@@ -444,8 +444,8 @@ deactivate`
     ]
   },
   {
-    id: '16-antigravity-first-app',
-    number: '16',
+    id: '17-antigravity-first-app',
+    number: '17',
     partId: 'part-3',
     title: '안티그래비티로 간단한 앱 만들기 체험',
     summary:
