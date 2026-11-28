@@ -117,6 +117,12 @@ export const LESSONS_PART_4: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '2. 코드 저장 & 업로드 4단계 흐름' },
       {
+        type: 'image',
+        src: './images/part4-29-git-flow.jpg',
+        alt: '1. git add 저장할 파일 담기, 2. git commit 내 PC에 세이브 포인트 만들기, 3. git push GitHub 클라우드에 업로드하기를 보여주는 3컷 웹툰',
+        caption: 'Git 기본 저장 흐름: git add(담기) → git commit(내 PC 세이브) → git push(GitHub 업로드)'
+      },
+      {
         type: 'diagram',
         caption: '내 컴퓨터에서 GitHub 클라우드까지 코드가 올라가는 과정',
         nodes: [

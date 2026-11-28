@@ -101,6 +101,12 @@ export const LESSONS_PART_6: Lesson[] = [
         text: '우리가 개발할 때 쓰는 React, TypeScript, 여러 개로 나뉜 CSS 파일들은 사람이 읽고 고치기에는 좋지만, 일반 웹 브라우저가 그대로 이해하지는 못합니다. "npm run build" 같은 빌드 명령어를 실행하면 이 파일들을 브라우저가 빠르게 읽을 수 있는 순수 HTML·CSS·JS 묶음(보통 dist/ 또는 build/ 폴더)으로 압축·변환해 줍니다.'
       },
       {
+        type: 'image',
+        src: './images/part6-37-build-deploy.jpg',
+        alt: '1. 내 PC에서 개발(src/), 2. npm run build로 완제품(dist/) 포장, 3. 전 세계 링크 공개(Deploy) 3컷 웹툰',
+        caption: '개발에서 공개까지 3단계: 코드 작성(src/) → npm run build 포장(dist/) → 웹사이트 배포(Deploy)'
+      },
+      {
         type: 'diagram',
         caption: '개발에서 세상에 공개(배포)되기까지의 4단계',
         nodes: [
@@ -141,6 +147,12 @@ export const LESSONS_PART_6: Lesson[] = [
       {
         type: 'paragraph',
         text: '전문 개발자도 하루에 수십 번씩 에러를 만납니다. 초보자가 가장 자주 하는 실수는 "안 돼요, 고쳐주세요"라고만 말하는 것입니다. 에러 메시지 안에는 정확히 "어느 파일 몇 번째 줄이 왜 멈췄는지"가 적혀 있으므로, 그 문장을 그대로 복사해 AI에게 건네주면 대부분 1~2번 만에 해결됩니다.'
+      },
+      {
+        type: 'image',
+        src: './images/part6-38-debugging.jpg',
+        alt: '1. 빨간 에러 발생, 2. F12 Console에서 복사, 3. AI가 원인 분석, 4. 해결 완료를 보여주는 4컷 디버깅 웹툰',
+        caption: '당황하지 않는 디버깅 4컷: 에러가 뜨면 F12 콘솔에서 빨간 문장을 복사해 AI에게 건네세요!'
       },
       { type: 'heading', level: 2, text: '2. 초보자 4단계 디버깅 루틴' },
       {

@@ -22,6 +22,12 @@ export const LESSONS_PART_5: Lesson[] = [
         text: 'MCP(Model Context Protocol)는 AI 모델(안티그래비티, 클로드 등)이 외부의 데이터베이스, 로컬 폴더, 지도, 결제 문서, 사내 메신저 등과 표준화된 한 가지 규격으로 데이터를 주고받게 해주는 개방형 연결 규칙입니다.'
       },
       {
+        type: 'image',
+        src: './images/part5-31-mcp-hub.jpg',
+        alt: 'Antigravity AI가 MCP(USB-C 공용 단자) 허브 하나를 통해 카카오·지도, 공공데이터, DB·파일, GitHub에 모두 연결되는 개념도 웹툰',
+        caption: 'AI 시대의 USB-C: Antigravity와 카카오·공공데이터·DB·GitHub를 한 규격으로 잇는 MCP 허브'
+      },
+      {
         type: 'callout',
         variant: 'info',
         title: '쉬운 비유: 예전 충전기 vs USB-C 표준',
