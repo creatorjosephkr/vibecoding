@@ -1,4 +1,4 @@
-import { BookOpen, Menu, Search, Sparkles, X } from 'lucide-react';
+import { BookOpen, Code2, Menu, Search, X } from 'lucide-react';
 
 interface HeaderProps {
   isHome: boolean;
@@ -38,7 +38,7 @@ export function Header({
 
           <button type="button" className="brand-btn" onClick={onGoHome}>
             <span className="brand-icon" aria-hidden="true">
-              <Sparkles size={19} />
+              <Code2 size={20} strokeWidth={2.25} />
             </span>
             <span>
               <span className="brand-title">바이브 코딩 교실</span>

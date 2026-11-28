@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, Circle, PlayCircle, Sparkles } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Circle, Code2, PlayCircle } from 'lucide-react';
 import { ALL_LESSONS, PARTS } from '../data/curriculum';
 
 interface HomeViewProps {
@@ -42,7 +42,7 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
     <div>
       <section className="hero-card">
         <div className="hero-eyebrow">
-          <Sparkles size={14} />
+          <Code2 size={15} />
           <span>완전 초보자를 위한 밝은 테마 학습 사이트</span>
         </div>
         <h1 className="hero-title">
