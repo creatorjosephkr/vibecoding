@@ -108,6 +108,18 @@ export const LESSONS_PART_3: Lesson[] = [
       '무료 체험(Trial)과 유료 구독(Paid)의 모델·할당량 차이를 헷갈리지 않고 구분합니다.'
     ],
     blocks: [
+      {
+        type: 'image',
+        src: './images/part3-15-free-then-pro.jpg',
+        alt: '1단계 무료 계정으로 먼저 충분히 연습한 뒤, 2단계 익숙해졌을 때 유료 Google AI Pro 요금제 가입을 권장하는 2컷 웹툰 안내 일러스트',
+        caption: '입문자 권장 순서: 처음부터 유료 요금제에 가입하지 말고 무료 계정으로 충분히 연습한 뒤 필요할 때 유료 가입을 권장합니다.'
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '처음부터 유료 요금제에 가입하지 않아도 괜찮아요!',
+        text: '입문자 단계에서는 무료 계정(Free)만으로도 안티그래비티 설치부터 기본 웹앱 제작까지 충분히 연습할 수 있습니다. 먼저 무료 계정으로 손에 익힌 뒤, 더 높은 성능의 모델이나 넉넉한 사용량이 필요해졌을 때 유료 요금제(Google AI Pro) 가입을 권장합니다.'
+      },
       { type: 'heading', level: 2, text: '1. 요금제별 안티그래비티 혜택 비교' },
       {
         type: 'table',
