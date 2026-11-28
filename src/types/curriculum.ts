@@ -70,6 +70,7 @@ export interface Lesson {
   readingTime: string;
   difficulty: '입문' | '기초' | '실전';
   isSupplement?: boolean;
+  isEssential?: boolean;
   goals: string[];
   blocks: ContentBlock[];
 }

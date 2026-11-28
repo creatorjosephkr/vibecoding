@@ -2,14 +2,15 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_2: Lesson[] = [
   {
-    id: '05-glossary',
-    number: '05',
+    id: '06-glossary',
+    number: '06',
     partId: 'part-2',
     title: '바이브 코딩 관련 용어 알아보기',
     summary:
       'AI와 대화하거나 오류 메시지를 읽을 때 자꾸 튀어나오는 필수 개발·AI 용어를 일상 비유와 함께 정리했습니다.',
     readingTime: '8분',
     difficulty: '입문',
+    isEssential: true,
     goals: [
       'AI가 자주 말하는 "컨텍스트, 의존성, 로컬호스트, API, API 키, 커밋, 빌드" 등의 뜻을 감으로 이해합니다.',
       '아래 검색 가능한 용어 사전에서 모르는 단어를 언제든 찾아볼 수 있습니다.'
@@ -31,8 +32,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '06-app-types',
-    number: '06',
+    id: '07-app-types',
+    number: '07',
     partId: 'part-2',
     title: '앱 형태 이해하기 (웹앱, 데스크톱앱, 네이티브 앱 등)',
     summary:
@@ -67,14 +68,15 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '07-frontend-backend',
-    number: '07',
+    id: '08-frontend-backend',
+    number: '08',
     partId: 'part-2',
     title: '백엔드, 프론트엔드 이해하기',
     summary:
       '앱 개발에서 가장 많이 듣는 프론트엔드·백엔드·API·데이터베이스의 역할을 식당 비유로 단번에 이해합니다.',
     readingTime: '6분',
     difficulty: '입문',
+    isEssential: true,
     goals: [
       '프론트엔드와 백엔드가 각각 어떤 일을 맡는지 식당 구조로 설명할 수 있습니다.',
       'API와 데이터베이스가 왜 필요한지 이해합니다.',
@@ -140,8 +142,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '08-api-key-guide',
-    number: '08',
+    id: '09-api-key-guide',
+    number: '09',
     partId: 'part-2',
     title: 'API Key(API 키) 완벽 이해하기 (개념 · 발급 · 무료/유료 · 보안)',
     summary:
@@ -157,7 +159,7 @@ export const LESSONS_PART_2: Lesson[] = [
       { type: 'heading', level: 2, text: '1. API Key란 무엇인가요?' },
       {
         type: 'paragraph',
-        text: '7강에서 API가 "주문을 전달하고 음식을 가져오는 웨이터"라고 배웠습니다. 그렇다면 API Key는 내 앱이 외부 서비스(구글 Gemini, LG K-EXAONE, 공공데이터포털 등)에 "나 정식으로 허락받은 사용자야!"라고 신원을 증명하는 비밀 출입증이자, 사용한 만큼 횟수·요금을 계산하는 카드 번호입니다.'
+        text: '8강에서 API가 "주문을 전달하고 음식을 가져오는 웨이터"라고 배웠습니다. 그렇다면 API Key는 내 앱이 외부 서비스(구글 Gemini, LG K-EXAONE, 공공데이터포털 등)에 "나 정식으로 허락받은 사용자야!"라고 신원을 증명하는 비밀 출입증이자, 사용한 만큼 횟수·요금을 계산하는 카드 번호입니다.'
       },
       {
         type: 'callout',
@@ -185,13 +187,13 @@ export const LESSONS_PART_2: Lesson[] = [
             tag: 'Google AI (제미나이 · 나노 바나나 · 영상)',
             title: 'Google AI Studio (aistudio.google.com)',
             description:
-              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (24강 실전 참고)'
+              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (26강 실전 참고)'
           },
           {
             tag: '국내 대표 AI',
             title: 'EXAONE API Platform · FriendliAI',
             description:
-              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (25강 실전 참고)'
+              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (27강 실전 참고)'
           },
           {
             tag: '무료 공공 정보',
@@ -242,8 +244,8 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '09-markdown',
-    number: '09',
+    id: '10-markdown',
+    number: '10',
     partId: 'part-2',
     title: '마크다운(Markdown) 이해하기',
     summary:
@@ -281,8 +283,8 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '10-tech-stack',
-    number: '10',
+    id: '11-tech-stack',
+    number: '11',
     partId: 'part-2',
     title: '앱 제작에 필요한 기술과 도구 (Swift, Electron, Node.js, Python 등)',
     summary:
@@ -379,14 +381,120 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '11-dev-tools-install',
-    number: '11',
+    id: '12-computer-basics',
+    number: '12',
+    partId: 'part-2',
+    title: '[입문 징검다리] 터미널 열기 · 폴더 경로 · 숨김 파일(.env) · JSON 읽기',
+    summary:
+      '개발 강의를 따라 하다 가장 먼저 막히는 컴퓨터 기초 4가지(터미널 실행, 숨김 파일과 .txt 함정, 폴더 경로 기호, JSON 괄호 규칙)를 쉽게 짚고 넘어갑니다.',
+    readingTime: '7분',
+    difficulty: '입문',
+    isSupplement: true,
+    isEssential: true,
+    goals: [
+      'Windows(PowerShell)와 macOS(터미널)에서 명령 창을 여는 방법을 압니다.',
+      '메모장 .txt 중복 확장자 함정과 숨김 파일(.env, .gitignore)을 화면에 표시하는 법을 익힙니다.',
+      '경로 기호(~, ./, ../)와 JSON 설정 파일의 기본 규칙을 읽어낼 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 터미널(명령 창) 도대체 어디서 여나요?' },
+      {
+        type: 'comparison',
+        left: {
+          badge: 'Windows 사용자',
+          title: 'PowerShell 또는 명령 프롬프트',
+          items: [
+            '키보드 Windows 키 누른 뒤 "PowerShell" 입력 후 실행',
+            '특정 폴더에서 바로 열기: 폴더 빈 곳에서 Shift + 우클릭 → "터미널에서 열기"',
+            '참고: 안티그래비티 앱 안에서도 내장 터미널을 자동으로 열어 실행해 줍니다'
+          ]
+        },
+        right: {
+          badge: 'macOS (맥) 사용자',
+          title: '터미널 (Terminal)',
+          highlight: true,
+          items: [
+            'Cmd + Space(Spotlight 검색) 누른 뒤 "터미널" 입력 후 Enter',
+            '특정 폴더에서 바로 열기: Finder에서 폴더 우클릭 → 서비스 → "폴더에서 새로운 터미널 열기"',
+            '참고: 붙여넣기는 Cmd + V, 실행 중단은 Ctrl + C 입니다'
+          ]
+        }
+      },
+      { type: 'heading', level: 2, text: '2. 가장 흔한 함정: 파일 확장자(.txt)와 숨김 파일(.env)' },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'game.html을 저장했는데 메모장 아이콘으로 열리나요?',
+        text: 'Windows 기본 설정에서는 파일 뒤의 ".txt"나 ".html"이 숨겨져 있어서, "game.html"로 저장해도 실제론 "game.html.txt"가 되는 일이 매우 많습니다. 파일 탐색기 상단 [보기] → [표시] → [파일 확장명]을 꼭 체크해 두세요!'
+      },
+      {
+        type: 'cards',
+        columns: 2,
+        items: [
+          {
+            tag: 'macOS 숨김 파일 보기',
+            title: 'Cmd + Shift + . (마침표)',
+            description:
+              '".env"나 ".gitignore"처럼 이름 맨 앞에 점(.)이 붙은 파일은 컴퓨터가 실수로 지우지 않게 기본적으로 숨겨져 있습니다. Finder에서 단축키를 누르면 나타납니다.'
+          },
+          {
+            tag: 'Windows 숨김 파일 보기',
+            title: '보기 → 표시 → 숨긴 항목',
+            description:
+              'Windows 탐색기 상단 메뉴에서 [보기] → [표시] → [숨긴 항목]을 체크하면 ".env", ".agents", ".git" 폴더를 눈으로 직접 확인할 수 있습니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. AI가 자주 쓰는 폴더 경로 기호 4가지' },
+      {
+        type: 'table',
+        headers: ['기호 / 명령어', '뜻', '예시 및 설명'],
+        rows: [
+          ['~ (물결표)', '내 사용자 홈 폴더', '~/.gemini/config/ → 내 계정 폴더 안의 .gemini 폴더'],
+          ['./ (점 하나)', '지금 내가 열려 있는 현재 폴더', './images/pic.png → 지금 폴더 안의 images 폴더'],
+          ['../ (점 두 개)', '지금보다 한 단계 바깥(상위) 폴더', 'cd .. → 한 칸 위 폴더로 빠져나오기'],
+          ['cd 폴더이름', '해당 폴더 안으로 들어가기', 'cd my-pomodoro → my-pomodoro 폴더로 이동']
+        ]
+      },
+      { type: 'heading', level: 2, text: '4. JSON 설정 파일 볼 때 실수하지 않는 3가지 규칙' },
+      {
+        type: 'paragraph',
+        text: 'package.json이나 mcp_config.json처럼 ".json"으로 끝나는 파일은 프로그램 설정을 적어두는 표준 문서입니다. 사람 눈엔 간단해 보이지만 아래 3가지 문법 중 하나만 틀려도 에러가 납니다.'
+      },
+      {
+        type: 'comparison',
+        left: {
+          badge: '에러 나는 JSON 예시',
+          title: '초보자가 자주 하는 실수 3가지',
+          items: [
+            '작은따옴표(\'...\') 사용 금지 → 반드시 큰따옴표("...")만 사용',
+            '마지막 항목 뒤에 쉼표(,) 남기기 (Trailing comma) 금지',
+            '여는 중괄호 { 와 닫는 중괄호 } 짝이 안 맞음'
+          ]
+        },
+        right: {
+          badge: '올바른 JSON 예시',
+          title: '항상 큰따옴표 & 쉼표 위치 확인',
+          highlight: true,
+          items: [
+            '{ "name": "vibe-app", "version": "1.0.0" }',
+            '항목 사이에는 쉼표(,)가 들어가고, 맨 마지막 항목 뒤에는 쉼표 없음',
+            '직접 고치기 불안하다면 안티그래비티에게 "JSON 형식 맞게 고쳐줘"라고 맡기세요!'
+          ]
+        }
+      }
+    ]
+  },
+  {
+    id: '13-dev-tools-install',
+    number: '13',
     partId: 'part-2',
     title: '필수 개발 도구 설치 가이드 (Node.js, Python, Git 등)',
     summary:
       '본격적인 안티그래비티 실습에 들어가기 전, 내 컴퓨터에 꼭 깔아두어야 할 Node.js·Python·Git·Chrome 등 기본 개발 도구를 공식 사이트 화면과 함께 차근차근 설치합니다.',
     readingTime: '10분',
     difficulty: '입문',
+    isEssential: true,
     goals: [
       '바이브 코딩에서 왜 Node.js, Python, Git이 기본 준비물인지 이해합니다.',
       '공식 사이트에서 내 운영체제(Windows / macOS)에 맞는 LTS·안정 버전을 내려받아 설치합니다.',
@@ -407,7 +515,7 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
           ['Git', '필수', '내 코드 변경 이력 저장 및 GitHub 업로드·배포 연결', 'git-scm.com/downloads'],
           ['Google Chrome', '필수/권장', '개발자 도구(F12) 확인 및 Antigravity 브라우저 검증 연동', 'google.com/chrome'],
           ['VS Code', '선택', '안티그래비티 외에 가볍게 코드나 설정 파일을 열어볼 때 유용한 편집기', 'code.visualstudio.com'],
-          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(22강) 또는 스마트폰 QR 테스트(23강) 시에만 설치', '각 스토어 및 공식 사이트']
+          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(24강) 또는 스마트폰 QR 테스트(25강) 시에만 설치', '각 스토어 및 공식 사이트']
         ]
       },
       { type: 'heading', level: 2, text: '1. Node.js (LTS) 설치하기' },

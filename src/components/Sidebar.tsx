@@ -18,6 +18,7 @@ export function Sidebar({
   onSelectLesson
 }: SidebarProps) {
   const [collapsedParts, setCollapsedParts] = useState<Record<string, boolean>>({});
+  const [essentialOnly, setEssentialOnly] = useState(false);
   const completedSet = new Set(completedIds);
   const totalCount = ALL_LESSONS.length;
   const pct = totalCount > 0 ? Math.round((completedIds.length / totalCount) * 100) : 0;
@@ -42,10 +43,29 @@ export function Sidebar({
           <Home size={15} />
           <span>커리큘럼 홈으로</span>
         </button>
+        <div className="sidebar-filter-row" role="group" aria-label="사이드바 코스 필터">
+          <button
+            type="button"
+            className={`sidebar-filter-btn ${!essentialOnly ? 'is-active' : ''}`}
+            onClick={() => setEssentialOnly(false)}
+          >
+            전체 ({totalCount})
+          </button>
+          <button
+            type="button"
+            className={`sidebar-filter-btn ${essentialOnly ? 'is-active' : ''}`}
+            onClick={() => setEssentialOnly(true)}
+          >
+            입문자 필수만
+          </button>
+        </div>
       </div>
 
       {PARTS.map((part) => {
-        const lessons = ALL_LESSONS.filter((l) => l.partId === part.id);
+        const lessons = ALL_LESSONS.filter(
+          (l) => l.partId === part.id && (!essentialOnly || l.isEssential)
+        );
+        if (lessons.length === 0) return null;
         const isCollapsed = Boolean(collapsedParts[part.id]);
 
         return (

@@ -29,28 +29,32 @@ const QUICK_LABS = [
     lessonId: '02-chatgpt-html-game'
   },
   {
-    tag: '5강 용어 사전',
+    tag: '6강 용어 사전',
     title: '바이브 코딩 필수 용어 검색',
     desc: '프롬프트, 로컬호스트, API 키, 커밋, 빌드 등 헷갈리는 개발 용어를 쉬운 비유로 찾아보세요.',
-    lessonId: '05-glossary'
+    lessonId: '06-glossary'
   },
   {
-    tag: '9강 실습장',
+    tag: '10강 실습장',
     title: '마크다운(Markdown) 실시간 연습장',
     desc: 'README나 AI 프롬프트 양식을 직접 적으면서 오른쪽 화면에 어떻게 변환되는지 바로 확인하세요.',
-    lessonId: '09-markdown'
+    lessonId: '10-markdown'
   },
   {
-    tag: '15강 추천기',
+    tag: '17강 추천기',
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
-    lessonId: '15-antigravity-models'
+    lessonId: '17-antigravity-models'
   }
 ];
 
 export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
   const [qrModalOpen, setQrModalOpen] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState(false);
+  const [trackFilter, setTrackFilter] = useState<'all' | 'essential' | 'optional'>('all');
+
+  const essentialCount = ALL_LESSONS.filter((l) => l.isEssential).length;
+  const optionalCount = ALL_LESSONS.length - essentialCount;
 
   const completedSet = new Set(completedIds);
   const nextLesson =
@@ -166,8 +170,10 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
 
         <div className="hero-stats-grid">
           <div className="hero-stat-box">
-            <div className="hero-stat-value">6개 파트 · 37강</div>
-            <div className="hero-stat-label">기본 21 + 실전 8 + MCP 5 + 보충 3강</div>
+            <div className="hero-stat-value">6개 파트 · {ALL_LESSONS.length}강</div>
+            <div className="hero-stat-label">
+              입문자 필수 {essentialCount}강 + 선택 심화 {optionalCount}강
+            </div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">6종 실습 도구</div>
@@ -206,12 +212,48 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
       <section className="home-section">
         <div className="home-section-header">
           <h2 className="home-section-title">전체 커리큘럼 로드맵</h2>
-          <span className="home-section-sub">원하는 강의를 클릭해 바로 학습할 수 있습니다</span>
+          <span className="home-section-sub">완전 초보자는 &quot;입문자 필수 코스&quot;만 먼저 따라와도 충분합니다</span>
         </div>
+
+        <div className="roadmap-filter-bar" role="tablist" aria-label="난이도 코스 필터">
+          <button
+            type="button"
+            className={`tab-btn ${trackFilter === 'all' ? 'is-active' : ''}`}
+            onClick={() => setTrackFilter('all')}
+          >
+            전체 커리큘럼 ({ALL_LESSONS.length}강)
+          </button>
+          <button
+            type="button"
+            className={`tab-btn ${trackFilter === 'essential' ? 'is-active' : ''}`}
+            onClick={() => setTrackFilter('essential')}
+          >
+            입문자 필수 코스 ({essentialCount}강 · 0원 완주)
+          </button>
+          <button
+            type="button"
+            className={`tab-btn ${trackFilter === 'optional' ? 'is-active' : ''}`}
+            onClick={() => setTrackFilter('optional')}
+          >
+            선택 심화 · 실전 ({optionalCount}강)
+          </button>
+        </div>
+
+        {trackFilter === 'essential' && (
+          <div className="essential-guide-banner">
+            <strong>0원으로 완주하는 입문자 필수 코스 ({essentialCount}강):</strong> 결제나 복잡한 모바일·데스크톱·MCP 설정 없이, 무료 도구만으로 AI와 기획하고 웹앱을 만들어 GitHub Pages로 공개하는 핵심 경로만 모았습니다.
+          </div>
+        )}
 
         <div className="roadmap-parts">
           {PARTS.map((part) => {
-            const partLessons = ALL_LESSONS.filter((l) => l.partId === part.id);
+            const partLessons = ALL_LESSONS.filter((l) => {
+              if (l.partId !== part.id) return false;
+              if (trackFilter === 'essential') return Boolean(l.isEssential);
+              if (trackFilter === 'optional') return !l.isEssential;
+              return true;
+            });
+            if (partLessons.length === 0) return null;
             const partDoneCount = partLessons.filter((l) => completedSet.has(l.id)).length;
 
             return (
@@ -242,9 +284,13 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
                         onClick={() => onSelectLesson(lesson.id)}
                       >
                         <div>
-                          <div className="roadmap-lesson-num">
-                            {lesson.number}강 · {lesson.difficulty} · {lesson.readingTime}
-                            {lesson.isSupplement ? ' · 보충' : ''}
+                          <div className="roadmap-lesson-num" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '6px' }}>
+                            <span>
+                              {lesson.number}강 · {lesson.difficulty} · {lesson.readingTime}
+                            </span>
+                            <span className={lesson.isEssential ? 'track-badge-essential' : 'track-badge-optional'}>
+                              {lesson.isEssential ? '입문자 필수' : '선택 심화'}
+                            </span>
                           </div>
                           <div className="roadmap-lesson-title">{lesson.title}</div>
                           <p className="roadmap-lesson-sub">{lesson.summary}</p>

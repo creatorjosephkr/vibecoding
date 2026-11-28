@@ -2,14 +2,15 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_4: Lesson[] = [
   {
-    id: '26-github-intro-signup',
-    number: '26',
+    id: '28-github-intro-signup',
+    number: '28',
     partId: 'part-4',
     title: '깃허브(GitHub) 알아보기 및 가입하기',
     summary:
       '코드를 안전하게 보관하는 타임머신 "Git"과 전 세계 개발자의 클라우드 저장소 "GitHub"의 차이를 알고 계정을 만듭니다.',
     readingTime: '6분',
     difficulty: '입문',
+    isEssential: true,
     goals: [
       'Git(내 컴퓨터 도구)과 GitHub(웹사이트 서비스)의 차이를 구별합니다.',
       'GitHub 계정을 만들고 2단계 인증(2FA)까지 안전하게 설정할 수 있습니다.'
@@ -73,14 +74,15 @@ export const LESSONS_PART_4: Lesson[] = [
     ]
   },
   {
-    id: '27-github-repo-manage',
-    number: '27',
+    id: '29-github-repo-manage',
+    number: '29',
     partId: 'part-4',
     title: '깃허브 저장소(Repository) 만들고 관리하기',
     summary:
       '프로젝트를 담는 보관함(Repository)을 만들고, Commit · Push · Pull 흐름으로 코드를 안전하게 관리하는 법을 배웁니다.',
     readingTime: '8분',
     difficulty: '기초',
+    isEssential: true,
     goals: [
       'GitHub에서 새 저장소(Public / Private)를 생성할 수 있습니다.',
       'Add → Commit → Push의 3단계 저장 흐름을 이해합니다.',
@@ -155,14 +157,15 @@ git push origin main`
     ]
   },
   {
-    id: '28-github-pages',
-    number: '28',
+    id: '30-github-pages',
+    number: '30',
     partId: 'part-4',
     title: '깃허브에 웹페이지 만들고 접속 설정하기',
     summary:
       '내가 만든 HTML 페이지나 React 웹앱을 GitHub Pages를 통해 전 세계 누구나 접속할 수 있는 무료 HTTPS 웹사이트로 공개합니다.',
     readingTime: '8분',
     difficulty: '기초',
+    isEssential: true,
     goals: [
       'GitHub Pages가 무료로 웹사이트를 호스팅해 주는 원리를 이해합니다.',
       '저장소 Settings → Pages 설정으로 내 웹사이트 주소를 발급받을 수 있습니다.',
@@ -181,7 +184,7 @@ git push origin main`
           {
             title: 'Public 저장소에 첫 페이지 파일 올리기',
             description:
-              '가장 중요한 파일 이름은 반드시 소문자 "index.html"이어야 합니다. 2강 게임이나 18강(앱 제작 실전.1)에서 만든 웹페이지 파일을 index.html로 저장소에 Push하거나, React/Vite 프로젝트라면 빌드 결과(dist 폴더)를 배포하도록 설정합니다.'
+              '가장 중요한 파일 이름은 반드시 소문자 "index.html"이어야 합니다. 2강 게임이나 20강(앱 제작 실전.1)에서 만든 웹페이지 파일을 index.html로 저장소에 Push하거나, React/Vite 프로젝트라면 빌드 결과(dist 폴더)를 배포하도록 설정합니다.'
           },
           {
             title: '저장소 상단 Settings → 왼쪽 메뉴 Pages 이동',

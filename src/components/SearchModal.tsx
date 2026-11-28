@@ -57,7 +57,7 @@ export function SearchModal({ isOpen, onClose, onSelectLesson }: SearchModalProp
             g.definition.toLowerCase().includes(q)
         ).map((g) => ({
           kind: '용어' as const,
-          id: '05-glossary',
+          id: '06-glossary',
           title: `${g.term} (${g.english})`,
           sub: g.definition
         }))

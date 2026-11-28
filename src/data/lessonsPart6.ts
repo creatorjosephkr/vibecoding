@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_6: Lesson[] = [
   {
-    id: '34-developer-certificates',
-    number: '34',
+    id: '36-developer-certificates',
+    number: '36',
     partId: 'part-6',
     title: '개발자 등록 및 인증서 발급 방법 알아보기 (애플, 마이크로소프트)',
     summary:
@@ -82,8 +82,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '35-build-and-deploy',
-    number: '35',
+    id: '37-build-and-deploy',
+    number: '37',
     partId: 'part-6',
     title: '빌드(Build) 후 배포(Deploy) 방법 총정리',
     summary:
@@ -121,8 +121,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '36-debugging-guide',
-    number: '36',
+    id: '38-debugging-guide',
+    number: '38',
     partId: 'part-6',
     title: '[보충] 에러가 났을 때 당황하지 않는 디버깅 노하우',
     summary:
@@ -130,6 +130,7 @@ export const LESSONS_PART_6: Lesson[] = [
     readingTime: '6분',
     difficulty: '입문',
     isSupplement: true,
+    isEssential: true,
     goals: [
       '에러 메시지를 두려워하지 않고 AI에게 줄 가장 정확한 힌트로 활용합니다.',
       '브라우저 개발자 도구(Console)를 열어 빨간 오류 문장을 복사할 수 있습니다.',
@@ -182,8 +183,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '37-security-cost-license',
-    number: '37',
+    id: '39-security-cost-license',
+    number: '39',
     partId: 'part-6',
     title: '[보충] 보안 · API 키 · 비용 · 저작권 기초 가이드',
     summary:
@@ -191,6 +192,7 @@ export const LESSONS_PART_6: Lesson[] = [
     readingTime: '7분',
     difficulty: '기초',
     isSupplement: true,
+    isEssential: true,
     goals: [
       'API 키를 코드나 공개 GitHub에 직접 올리면 안 되는 이유와 안전한 보관법을 압니다.',
       '클라우드·AI 과금 폭탄을 막는 한도 알림 설정을 이해합니다.',
@@ -219,7 +221,7 @@ export const LESSONS_PART_6: Lesson[] = [
             tag: '안티그래비티 설정',
             title: 'Credit Overages 확인',
             description:
-              '13강에서 배운 것처럼 안티그래비티의 AI Credit Overages 설정을 "Never"로 두면 할당량이 찼을 때 자동으로 유료 크레딧이 결제되는 것을 막을 수 있습니다.'
+              '15강에서 배운 것처럼 안티그래비티의 AI Credit Overages 설정을 "Never"로 두면 할당량이 찼을 때 자동으로 유료 크레딧이 결제되는 것을 막을 수 있습니다.'
           },
           {
             tag: '로그인·요청 제한',

@@ -2,14 +2,15 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3: Lesson[] = [
   {
-    id: '12-antigravity-install',
-    number: '12',
+    id: '14-antigravity-install',
+    number: '14',
     partId: 'part-3',
     title: '안티그래비티(Antigravity) 소개 및 설치하기',
     summary:
       '구글의 AI 에이전트 기반 개발 플랫폼 Antigravity가 무엇인지 알아보고, macOS·Windows·Linux에 직접 설치합니다.',
     readingTime: '7분',
     difficulty: '입문',
+    isEssential: true,
     goals: [
       'Antigravity App, Antigravity IDE, CLI 등 구성 요소를 구분해 이해합니다.',
       '내 운영체제(macOS / Windows / Linux)에 맞는 설치 파일을 받아 설치할 수 있습니다.'
@@ -80,8 +81,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '13-google-ai-pro',
-    number: '13',
+    id: '15-google-ai-pro',
+    number: '15',
     partId: 'part-3',
     title: 'Google AI Pro 요금제 가입 방법',
     summary:
@@ -147,14 +148,15 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '14-antigravity-setup',
-    number: '14',
+    id: '16-antigravity-setup',
+    number: '16',
     partId: 'part-3',
     title: '안티그래비티 계정 등록 및 기본 설정',
     summary:
       '첫 실행 시 로그인, 작업 유형 선택, 그리고 초보자가 안전하게 바이브 코딩을 할 수 있는 핵심 권한 설정 방법을 익힙니다.',
     readingTime: '7분',
     difficulty: '입문',
+    isEssential: true,
     goals: [
       '개인 Google 계정으로 Antigravity 로그인 및 초기 온보딩을 마칠 수 있습니다.',
       '명령어 실행 정책과 샌드박스 등 안전 설정을 초보자에게 알맞게 맞출 수 있습니다.',
@@ -227,8 +229,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '15-antigravity-models',
-    number: '15',
+    id: '17-antigravity-models',
+    number: '17',
     partId: 'part-3',
     title: '안티그래비티에서 지원하는 모델에 대한 설명',
     summary:
@@ -299,8 +301,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '16-virtual-environment',
-    number: '16',
+    id: '18-virtual-environment',
+    number: '18',
     partId: 'part-3',
     title: '가상환경(Virtual Environment) 이해와 구축하기',
     summary:
@@ -355,7 +357,7 @@ export const LESSONS_PART_3: Lesson[] = [
         type: 'callout',
         variant: 'tip',
         title: '어렵게 느껴진다면 이 단계는 일단 넘어가도 괜찮아요!',
-        text: '터미널 명령어가 낯설고 어렵다면 지금 당장 외우거나 직접 따라 하지 않고 바로 다음 강의(17강)로 넘어가셔도 전혀 문제없습니다. HTML·React·웹앱 실습은 가상환경을 따로 만들지 않아도 자동으로 폴더 안에 격리되어 작동하며, 나중에 Python 프로젝트를 만들 때가 오면 안티그래비티에게 말로 부탁하거나(아래 4번) 그때 이 페이지를 다시 펼쳐 보시면 됩니다.'
+        text: '터미널 명령어가 낯설고 어렵다면 지금 당장 외우거나 직접 따라 하지 않고 바로 다음 강의(19강)로 넘어가셔도 전혀 문제없습니다. HTML·React·웹앱 실습은 가상환경을 따로 만들지 않아도 자동으로 폴더 안에 격리되어 작동하며, 나중에 Python 프로젝트를 만들 때가 오면 안티그래비티에게 말로 부탁하거나(아래 4번) 그때 이 페이지를 다시 펼쳐 보시면 됩니다.'
       },
       {
         type: 'steps',
@@ -444,14 +446,15 @@ deactivate`
     ]
   },
   {
-    id: '17-antigravity-first-app',
-    number: '17',
+    id: '19-antigravity-first-app',
+    number: '19',
     partId: 'part-3',
     title: '안티그래비티로 간단한 앱 만들기 체험',
     summary:
       '안티그래비티 프로젝트를 열고 첫 프롬프트를 입력해 실제로 작동하는 "나만의 뽀모도로 집중 타이머 앱"을 완성해 봅니다.',
     readingTime: '12분',
     difficulty: '기초',
+    isEssential: true,
     goals: [
       '빈 폴더를 만들어 Antigravity 프로젝트로 열 수 있습니다.',
       '에이전트가 계획하고 파일을 만들고 로컬 서버를 띄우는 과정을 직접 지켜보고 승인합니다.',

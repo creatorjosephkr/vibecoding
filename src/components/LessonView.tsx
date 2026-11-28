@@ -47,6 +47,9 @@ export function LessonView({
               {part.badge} · {part.title}
             </span>
           )}
+          <span className={lesson.isEssential ? 'track-badge-essential' : 'track-badge-optional'}>
+            {lesson.isEssential ? '입문자 필수 (0원 완주)' : '선택 심화'}
+          </span>
           <span className="meta-pill">난이도: {lesson.difficulty}</span>
           <span className="meta-pill">
             <Clock size={13} />
