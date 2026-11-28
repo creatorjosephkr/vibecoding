@@ -214,7 +214,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
       '한국커피바리스타협회 커피바리스타2급 실기시험 현장에서 시간을 정확히 측정하고 기록하기 위해 만든 웹앱입니다.',
     url: 'https://examstaff.com',
     linkLabel: '웹앱 바로 열기',
-    password: '1010'
+    password: '1010',
+    logoSrc: './images/apps/examstaff.png'
   },
   {
     id: 'serogochim',
@@ -223,7 +224,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '영상 · 오디오 · AI',
     description: '세로·가로 등 원하는 형태로 간편하게 동영상을 변환하는 동영상 코덱변환 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224282176634?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/serogochim.png'
   },
   {
     id: 'soridam',
@@ -232,7 +234,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '영상 · 오디오 · AI',
     description: '텍스트를 자연스러운 목소리 파일로 만들어 주는 음성 생성 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224297262296?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/soridam.png'
   },
   {
     id: 'boida',
@@ -241,7 +244,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '화면 · 캡처 · 이미지',
     description: '강의나 시연 시 아이폰 화면을 컴퓨터에 깔끔하게 띄워 보여주는 아이폰 화면 미러링 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224301169543?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/boida.png'
   },
   {
     id: 'geulsaegimi',
@@ -250,7 +254,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '영상 · 오디오 · AI',
     description: '영상 편집 시간을 크게 줄여 주는 동영상 자막 추가 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224308339410?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/geulsaegimi.png'
   },
   {
     id: 'ieum',
@@ -259,7 +264,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '화면 · 캡처 · 이미지',
     description: '카메라·외부 기기를 PC나 태블릿 화면으로 바로 출력해 확인하는 HDMI 모니터 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224315878390?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/ieum.png'
   },
   {
     id: 'modori',
@@ -268,7 +274,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '화면 · 캡처 · 이미지',
     description: '원하는 프로그램 창만 깔끔하게 골라 찍을 수 있는 윈도우용 창 캡처 전문 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224320422302?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/modori.png'
   },
   {
     id: 'sorisup',
@@ -277,7 +284,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '영상 · 오디오 · AI',
     description: '내 컴퓨터(로컬)에서 음악·노래·효과음을 직접 만들어 내는 로컬 오디오 생성 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224468563026?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/sorisoop.png'
   },
   {
     id: 'sorisup-mv',
@@ -286,7 +294,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '영상 · 오디오 · AI',
     description: '만든 음악에 어울리는 장면과 영상 흐름을 엮어 주는 뮤직비디오 생성 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224478473146?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/sorisoop-mv-studio.png'
   },
   {
     id: 'ieodama',
@@ -295,7 +304,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '화면 · 캡처 · 이미지',
     description: '여러 장의 사진을 간편하게 붙여 긴 이미지를 만드는 쇼핑몰 상세페이지용 이미지 이어붙이기 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224485619499?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/ieodama.png'
   },
   {
     id: 'meok',
@@ -304,7 +314,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '문서 · 메일 · 취미',
     description: '마크다운 문서를 깔끔하게 읽고 PDF 파일로 내보낼 수 있는 마크다운 문서 뷰어/PDF 변환 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224486952430?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/meok.png'
   },
   {
     id: 'kkachi',
@@ -313,7 +324,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '문서 · 메일 · 취미',
     description: '내 작업 흐름에 맞게 직접 설계해 만든 깔끔한 이메일 클라이언트 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224490635719?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/kkachi.png'
   },
   {
     id: 'pdf-eolgae',
@@ -322,7 +334,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '문서 · 메일 · 취미',
     description: 'AI 활용과 문서 정리를 돕기 위해 PDF 문서를 구조화된 마크다운으로 변환해 주는 앱입니다.',
     url: 'https://m.blog.naver.com/josephk1010/224491487108?referrerCode=1',
-    linkLabel: '블로그 소개 보기'
+    linkLabel: '블로그 소개 보기',
+    logoSrc: './images/apps/pdf-eolgae.png'
   },
   {
     id: 'bocaboa',
@@ -331,7 +344,8 @@ const CREATOR_APPS: CreatorAppItem[] = [
     categoryLabel: '문서 · 메일 · 취미',
     description: '보카보카250 커피 로스팅 과정을 기록하고 프로파일을 관리하는 커피 로스팅 프로파일러 앱입니다.',
     url: 'https://github.com/creatorjosephkr/bocaboa-coffee-roasting-profiler',
-    linkLabel: 'GitHub 저장소'
+    linkLabel: 'GitHub 저장소',
+    logoSrc: './images/apps/bocaboa.png'
   },
   {
     id: 'ladder',
