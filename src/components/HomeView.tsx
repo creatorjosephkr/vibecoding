@@ -9,6 +9,7 @@ import {
   Maximize2,
   PlayCircle,
   Smartphone,
+  Sparkles,
   X
 } from 'lucide-react';
 import { QRCodeSVG } from 'qrcode.react';
@@ -50,6 +51,7 @@ const QUICK_LABS = [
 
 export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
   const [qrModalOpen, setQrModalOpen] = useState(false);
+  const [webtoonModalOpen, setWebtoonModalOpen] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState(false);
   const [trackFilter, setTrackFilter] = useState<'all' | 'essential' | 'optional'>('all');
 
@@ -61,13 +63,16 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
     ALL_LESSONS.find((l) => !completedSet.has(l.id)) ?? ALL_LESSONS[0];
 
   useEffect(() => {
-    if (!qrModalOpen) return;
+    if (!qrModalOpen && !webtoonModalOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setQrModalOpen(false);
+      if (e.key === 'Escape') {
+        setQrModalOpen(false);
+        setWebtoonModalOpen(false);
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [qrModalOpen]);
+  }, [qrModalOpen, webtoonModalOpen]);
 
   const handleCopyUrl = async () => {
     try {
@@ -184,6 +189,55 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
               {completedIds.length} / {ALL_LESSONS.length} 완료
             </div>
             <div className="hero-stat-label">학습 완료 체크가 브라우저에 자동 저장</div>
+          </div>
+        </div>
+      </section>
+
+      <section className="home-section webtoon-section">
+        <div className="home-section-header">
+          <h2 className="home-section-title">4컷 웹툰으로 보는 바이브 코딩</h2>
+          <span className="home-section-sub">
+            코드를 몰라도 괜찮아요! AI와 대화하며 앱이 완성되는 과정을 한눈에 보세요
+          </span>
+        </div>
+
+        <div className="webtoon-card">
+          <button
+            type="button"
+            className="webtoon-image-btn"
+            onClick={() => setWebtoonModalOpen(true)}
+            aria-label="바이브 코딩 4컷 웹툰 크게 보기"
+            title="클릭하면 큰 화면으로 볼 수 있습니다"
+          >
+            <img
+              src="./images/vibe-coding-webtoon.jpg"
+              alt="바이브 코딩 소개 4컷 웹툰: 1컷 코딩이 어렵게 느껴져도, 2컷 AI가 말로 설명하라고 안내하고, 3컷 원하는 앱을 말로 주문하면, 4컷 내 첫 앱이 완성됩니다"
+              className="webtoon-img"
+            />
+          </button>
+
+          <div className="webtoon-footer">
+            <p className="webtoon-caption">
+              말로 설명하고(프롬프트) → AI가 코드를 만들고 → 내 손으로 첫 앱을 완성하는 과정이 바로 바이브 코딩입니다.
+            </p>
+            <div className="webtoon-actions">
+              <button
+                type="button"
+                className="qr-mini-btn"
+                onClick={() => setWebtoonModalOpen(true)}
+              >
+                <Maximize2 size={14} />
+                <span>크게 보기</span>
+              </button>
+              <button
+                type="button"
+                className="qr-mini-btn webtoon-start-btn"
+                onClick={() => onSelectLesson(ALL_LESSONS[0].id)}
+              >
+                <span>1강에서 자세히 보기</span>
+                <ArrowRight size={14} />
+              </button>
+            </div>
           </div>
         </div>
       </section>
@@ -352,6 +406,41 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
                 <span>{copiedUrl ? '주소가 복사되었습니다!' : '사이트 주소 복사하기'}</span>
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {webtoonModalOpen && (
+        <div
+          className="modal-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label="바이브 코딩 4컷 웹툰 크게 보기"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setWebtoonModalOpen(false);
+          }}
+        >
+          <div className="webtoon-modal-panel">
+            <div className="qr-modal-header">
+              <div className="qr-modal-title">
+                <Sparkles size={18} color="#2563eb" />
+                <span>4컷 웹툰으로 보는 바이브 코딩</span>
+              </div>
+              <button
+                type="button"
+                className="copy-btn"
+                onClick={() => setWebtoonModalOpen(false)}
+                aria-label="웹툰 창 닫기"
+              >
+                <X size={15} />
+                <span>닫기</span>
+              </button>
+            </div>
+            <img
+              src="./images/vibe-coding-webtoon.jpg"
+              alt="바이브 코딩 소개 4컷 웹툰 확대 화면"
+              className="webtoon-modal-img"
+            />
           </div>
         </div>
       )}

@@ -795,6 +795,90 @@ select:focus-visible {
   color: var(--text-secondary);
 }
 
+/* Home Webtoon Intro */
+.webtoon-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.webtoon-image-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: #f8fafc;
+  overflow: hidden;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.webtoon-image-btn:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-md);
+}
+
+.webtoon-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.webtoon-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-default);
+}
+
+.webtoon-caption {
+  font-size: var(--font-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  flex: 1;
+  min-width: 240px;
+}
+
+.webtoon-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.webtoon-start-btn {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.webtoon-modal-panel {
+  width: 100%;
+  max-width: 820px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-lg);
+  padding: 20px;
+}
+
+.webtoon-modal-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+}
+
 .quick-labs-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2025,5 +2109,29 @@ select:focus-visible {
 
   .hero-qr-actions {
     flex-wrap: wrap;
+  }
+
+  .webtoon-card {
+    padding: 12px;
+  }
+
+  .webtoon-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .webtoon-caption {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .webtoon-modal-panel {
+    padding: 14px;
+  }
+
+  .home-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
   }
 }
