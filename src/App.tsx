@@ -129,6 +129,13 @@ export function App() {
                 onSelectLesson={navigateLesson}
               />
             )}
+
+            <footer className="site-footer">
+              <p className="site-footer-text">
+                Copyright Ⓒ 2026 CREATOR JOSEPH (
+                <a href="mailto:creatorjoseph@kakao.com">creatorjoseph@kakao.com</a>)
+              </p>
+            </footer>
           </div>
         </main>
       </div>

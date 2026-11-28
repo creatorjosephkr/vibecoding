@@ -1866,6 +1866,30 @@ select:focus-visible {
   display: none;
 }
 
+.site-footer {
+  margin-top: 40px;
+  padding: 20px 0 8px;
+  border-top: 1px solid var(--border-default);
+  text-align: center;
+}
+
+.site-footer-text {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.site-footer-text a {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.site-footer-text a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .mobile-menu-btn {
