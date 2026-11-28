@@ -440,6 +440,12 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
       },
       { type: 'heading', level: 2, text: '2. 가장 흔한 함정: 파일 확장자(.txt)와 숨김 파일(.env)' },
       {
+        type: 'image',
+        src: './images/part2-12-computer-basics.jpg',
+        alt: '1. .html.txt 확장자 함정, 2. 숨김 파일(.env, .git) 찾기, 3. 폴더 경로 기호(~, .., ./)를 한눈에 정리한 3컷 웹툰',
+        caption: '초보자 단골 함정 3가지: .txt 중복 확장자 주의, 점(.) 숨김 파일 표시, 폴더 경로 기호 익히기'
+      },
+      {
         type: 'callout',
         variant: 'warning',
         title: 'game.html을 저장했는데 메모장 아이콘으로 열리나요?',
