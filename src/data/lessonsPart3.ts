@@ -352,6 +352,12 @@ export const LESSONS_PART_3: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '3. Python 가상환경(.venv) 구축하기 4단계' },
       {
+        type: 'callout',
+        variant: 'tip',
+        title: '어렵게 느껴진다면 이 단계는 일단 넘어가도 괜찮아요!',
+        text: '터미널 명령어가 낯설고 어렵다면 지금 당장 외우거나 직접 따라 하지 않고 바로 다음 강의(16강)로 넘어가셔도 전혀 문제없습니다. HTML·React·웹앱 실습은 가상환경을 따로 만들지 않아도 자동으로 폴더 안에 격리되어 작동하며, 나중에 Python 프로젝트를 만들 때가 오면 안티그래비티에게 말로 부탁하거나(아래 4번) 그때 이 페이지를 다시 펼쳐 보시면 됩니다.'
+      },
+      {
         type: 'steps',
         items: [
           {
