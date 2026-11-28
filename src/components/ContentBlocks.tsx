@@ -16,6 +16,7 @@ import { GlossaryExplorer } from './interactive/GlossaryExplorer';
 import { AppTypeChooser } from './interactive/AppTypeChooser';
 import { MarkdownPlayground } from './interactive/MarkdownPlayground';
 import { DeployPathFinder } from './interactive/DeployPathFinder';
+import { CreatorAppsShowcase } from './interactive/CreatorAppsShowcase';
 
 function CopyableCodeBlock({ label, code }: { label: string; code: string }) {
   const [copied, setCopied] = useState(false);
@@ -58,6 +59,8 @@ function renderInteractive(widgetId: InteractiveWidgetId) {
       return <MarkdownPlayground />;
     case 'deploy-path-finder':
       return <DeployPathFinder />;
+    case 'creator-apps-showcase':
+      return <CreatorAppsShowcase />;
   }
 }
 

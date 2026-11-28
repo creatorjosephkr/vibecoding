@@ -13,7 +13,7 @@ export const PARTS: PartInfo[] = [
     badge: 'Part 1',
     colorIndex: 1,
     title: '바이브 코딩 첫걸음',
-    description: '바이브 코딩의 원리를 이해하고 ChatGPT로 HTML 미니 게임을 직접 만들어 봅니다.'
+    description: '바이브 코딩의 원리를 이해하고 ChatGPT 미니 게임 제작부터 크리에이터 요셉의 실전 앱 15선 쇼케이스까지 둘러봅니다.'
   },
   {
     id: 'part-2',

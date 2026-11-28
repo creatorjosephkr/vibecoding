@@ -4,7 +4,8 @@ export type InteractiveWidgetId =
   | 'glossary'
   | 'app-type-chooser'
   | 'markdown-playground'
-  | 'deploy-path-finder';
+  | 'deploy-path-finder'
+  | 'creator-apps-showcase';
 
 export type ContentBlock =
   | { type: 'heading'; level: 2 | 3; text: string }
