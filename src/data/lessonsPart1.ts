@@ -30,6 +30,12 @@ export const LESSONS_PART_1: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '2. 텍스트 코딩 vs 바이브 코딩 한눈에 비교' },
       {
+        type: 'image',
+        src: './images/part1-01-director-vs-coder.jpg',
+        alt: '기존 텍스트 코딩은 문법과 도구를 혼자 감당하지만, 바이브 코딩은 감독처럼 AI에게 방향을 지시하는 2컷 비교 웹툰',
+        caption: '그림으로 이해하기: 기존 텍스트 코딩(직접 문법 작성) vs 바이브 코딩(감독 역할)'
+      },
+      {
         type: 'comparison',
         left: {
           badge: '기존 방식',
@@ -98,6 +104,12 @@ export const LESSONS_PART_1: Lesson[] = [
         type: 'paragraph',
         text: '웹페이지의 뼈대(HTML), 디자인(CSS), 움직임(JavaScript)은 놀랍게도 메모장 파일 딱 하나(.html) 안에 모두 담을 수 있습니다. 이렇게 만든 파일은 별도의 개발 프로그램을 깔지 않아도 크롬, 사파리, 엣지 같은 웹 브라우저에서 더블클릭만으로 즉시 실행됩니다.'
       },
+      {
+        type: 'image',
+        src: './images/part1-02-html-game-flow.jpg',
+        alt: 'ChatGPT에 요청해 game.html 단일 파일을 받고 더블클릭만으로 브라우저에서 별똥별 게임을 실행하는 3컷 웹툰',
+        caption: '한눈에 보기: HTML + CSS + JS가 파일 하나(game.html)에 담겨 더블클릭으로 바로 실행됩니다'
+      },
       { type: 'heading', level: 2, text: '2. ChatGPT로 게임 만드는 5단계 따라하기' },
       {
         type: 'steps',
@@ -159,6 +171,12 @@ export const LESSONS_PART_1: Lesson[] = [
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 바이브 코딩 도구의 4가지 유형' },
+      {
+        type: 'image',
+        src: './images/part1-03-tools-map.jpg',
+        alt: '바이브 코딩 도구 4가지 유형: 1. AI 챗봇, 2. 웹 앱 빌더, 3. AI 코드 에디터, 4. 에이전트 플랫폼(Antigravity)',
+        caption: '바이브 코딩 도구 지도: 가벼운 맛보기부터 기획·코딩·배포 통합 플랫폼까지'
+      },
       {
         type: 'cards',
         columns: 2,
@@ -238,6 +256,12 @@ export const LESSONS_PART_1: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '2. 나쁜 요청 vs 좋은 요청 비교' },
       {
+        type: 'image',
+        src: './images/part1-04-prompt-compare.jpg',
+        alt: '아쉬운 요청("멋진 가계부 만들어 줘")과 잘 쓴 요청("식비 가계부, 밝은 화면으로!")의 결과물 차이를 보여주는 2컷 비교 웹툰',
+        caption: '프롬프트 한 줄 차이가 결과물을 바꿉니다: 막연한 주문 vs 구체적인 4요소 주문'
+      },
+      {
         type: 'comparison',
         left: {
           badge: '아쉬운 요청',
@@ -309,6 +333,12 @@ export const LESSONS_PART_1: Lesson[] = [
       {
         type: 'paragraph',
         text: '처음부터 완벽한 요구사항을 혼자 적으려고 하면 한 줄도 못 쓰고 멈추게 됩니다. 바이브 코딩에서는 기획조차 AI와 대화로 시작할 수 있습니다. 아래 3단계 순서만 따라 해보세요.'
+      },
+      {
+        type: 'image',
+        src: './images/part1-05-plan-and-iterate.jpg',
+        alt: '1. 종이에 그려서 사진 찍기, 2. AI가 5가지 질문하기, 3. 뼈대→기능→디자인 순서로 쌓아 올려 대화가 꼬이지 않게 만드는 3컷 웹툰',
+        caption: '안 꼬이는 비결: 스케치 사진으로 시작하고, 뼈대 → 기능 → 디자인 순으로 차근차근 쌓아 올리세요'
       },
       {
         type: 'steps',
