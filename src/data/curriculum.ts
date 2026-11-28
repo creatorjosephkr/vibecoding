@@ -48,7 +48,7 @@ export const PARTS: PartInfo[] = [
     badge: 'Part 6',
     colorIndex: 6,
     title: '세상에 배포 & 실전 가이드',
-    description: '애플·MS 개발자 인증서, 빌드 후 배포 방법, 디버깅 및 보안 수칙을 마무리합니다.'
+    description: '애플·MS 개발자 인증서, 빌드 후 배포 방법, 디버깅·보안 수칙, 개인정보처리방침 고지까지 마무리합니다.'
   }
 ];
 
