@@ -26,7 +26,7 @@ export const LESSONS_PART_3: Lesson[] = [
         columns: 3,
         items: [
           {
-            tag: '초보자 추천',
+            tag: '이 과정 사용 · 입문자 추천',
             title: 'Antigravity App (2.0)',
             description:
               '깔끔한 채팅 캔버스와 프로젝트 관리, 예약 작업, 산출물(Artifact) 검토 화면을 갖춘 독립 데스크톱 앱입니다. 코드를 직접 많이 안 보고 대화로 앱을 만들기 가장 좋습니다.'
@@ -45,14 +45,27 @@ export const LESSONS_PART_3: Lesson[] = [
           }
         ]
       },
-      { type: 'heading', level: 2, text: '2. 운영체제별 설치 방법' },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '이 교육 과정은 입문 과정이므로 "Antigravity App"을 설치하고 사용합니다',
+        text: '안티그래비티에는 개발자용 코드 에디터(Antigravity IDE)와 터미널 도구(CLI)도 있지만, 이 교육 과정은 바이브 코딩 입문 과정이므로 복잡한 코드 창 대신 대화 중심으로 쉽게 앱을 만들 수 있는 "Antigravity App"을 설치해 사용합니다. 다운로드 페이지에서도 반드시 "Antigravity App"을 선택해 설치해 주세요.'
+      },
+      { type: 'heading', level: 2, text: '2. 운영체제별 Antigravity App 설치 방법' },
+      {
+        type: 'image',
+        src: './images/install-antigravity-app.png',
+        alt: 'Google Antigravity 공식 다운로드 페이지 — Antigravity App 설치 선택 화면',
+        caption: 'Google Antigravity 공식 다운로드 페이지 — 입문 과정에서는 "Antigravity App"을 선택해 내 운영체제(macOS · Windows · Linux)에 맞는 파일을 내려받으세요.',
+        url: 'https://antigravity.google/download'
+      },
       {
         type: 'steps',
         items: [
           {
-            title: '공식 다운로드 페이지 접속하기',
+            title: '공식 다운로드 페이지 접속 및 Antigravity App 선택하기',
             description:
-              '웹 브라우저에서 antigravity.google/download 로 이동합니다. 사용 중인 컴퓨터 운영체제에 맞는 설치 파일을 선택하세요.'
+              '웹 브라우저에서 antigravity.google/download 로 이동한 뒤, 상단 탭에서 내 운영체제(macOS / Windows / Linux)를 고르고 "Antigravity App" 영역의 다운로드 버튼을 누릅니다. (아래쪽에 있는 Antigravity CLI나 IDE와 헷갈리지 마세요!)'
           },
           {
             title: 'macOS 설치 (macOS 13 Ventura 이상)',
