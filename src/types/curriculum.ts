@@ -52,6 +52,13 @@ export type ContentBlock =
   | {
       type: 'interactive';
       widgetId: InteractiveWidgetId;
+    }
+  | {
+      type: 'image';
+      src: string;
+      alt: string;
+      caption: string;
+      url?: string;
     };
 
 export interface Lesson {

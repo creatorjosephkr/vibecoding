@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_5: Lesson[] = [
   {
-    id: '24-mcp-definition',
-    number: '24',
+    id: '25-mcp-definition',
+    number: '25',
     partId: 'part-5',
     title: 'MCP(Model Context Protocol) 정의와 원리',
     summary:
@@ -89,8 +89,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '25-korean-free-mcp',
-    number: '25',
+    id: '26-korean-free-mcp',
+    number: '26',
     partId: 'part-5',
     title: '국내 무료 MCP 종류 및 제공처',
     summary:
@@ -155,8 +155,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '26-mcp-how-to-use',
-    number: '26',
+    id: '27-mcp-how-to-use',
+    number: '27',
     partId: 'part-5',
     title: 'MCP 사용하는 방법 (안티그래비티 연결 및 설정)',
     summary:
@@ -249,8 +249,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '27-mcp-app-dev-basics',
-    number: '27',
+    id: '28-mcp-app-dev-basics',
+    number: '28',
     partId: 'part-5',
     title: 'MCP를 활용한 앱 개발 기초',
     summary:
@@ -331,8 +331,8 @@ export const LESSONS_PART_5: Lesson[] = [
     ]
   },
   {
-    id: '28-mcp-app-dev-practice',
-    number: '28',
+    id: '29-mcp-app-dev-practice',
+    number: '29',
     partId: 'part-5',
     title: 'MCP를 활용한 앱 제작 실무 (4가지 예시)',
     summary:

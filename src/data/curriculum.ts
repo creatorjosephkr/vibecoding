@@ -20,7 +20,7 @@ export const PARTS: PartInfo[] = [
     badge: 'Part 2',
     colorIndex: 2,
     title: '앱 개발 기초 지식 & 기술',
-    description: '필수 용어, 앱 형태, 프론트/백엔드, 마크다운, 그리고 Swift·Electron·Node.js·Python을 먼저 쉽게 배웁니다.'
+    description: '필수 용어, 앱 형태, 프론트/백엔드, 마크다운, 기술 도구, 그리고 Node.js·Python·Git 설치를 먼저 배웁니다.'
   },
   {
     id: 'part-3',

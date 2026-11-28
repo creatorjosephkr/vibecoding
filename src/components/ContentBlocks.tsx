@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   Compass,
   Copy,
+  ExternalLink,
   Info,
   Lightbulb
 } from 'lucide-react';
@@ -225,6 +226,27 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
 
           case 'interactive':
             return <div key={index}>{renderInteractive(block.widgetId)}</div>;
+
+          case 'image':
+            return (
+              <figure key={index} className="lesson-figure">
+                <img src={block.src} alt={block.alt} loading="lazy" />
+                <figcaption className="lesson-figcaption">
+                  <span>{block.caption}</span>
+                  {block.url && (
+                    <a
+                      href={block.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="lesson-fig-link"
+                    >
+                      <span>공식 사이트 열기</span>
+                      <ExternalLink size={13} />
+                    </a>
+                  )}
+                </figcaption>
+              </figure>
+            );
         }
       })}
     </div>

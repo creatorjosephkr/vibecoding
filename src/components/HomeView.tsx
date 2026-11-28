@@ -41,10 +41,10 @@ const QUICK_LABS = [
     lessonId: '08-markdown'
   },
   {
-    tag: '13강 추천기',
+    tag: '14강 추천기',
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
-    lessonId: '13-antigravity-models'
+    lessonId: '14-antigravity-models'
   }
 ];
 
@@ -166,8 +166,8 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
 
         <div className="hero-stats-grid">
           <div className="hero-stat-box">
-            <div className="hero-stat-value">6개 파트 · 32강</div>
-            <div className="hero-stat-label">기본 18 + 실전 6 + MCP 5 + 보충 3강</div>
+            <div className="hero-stat-value">6개 파트 · 33강</div>
+            <div className="hero-stat-label">기본 19 + 실전 6 + MCP 5 + 보충 3강</div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">6종 실습 도구</div>

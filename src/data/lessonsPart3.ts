@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3: Lesson[] = [
   {
-    id: '10-antigravity-install',
-    number: '10',
+    id: '11-antigravity-install',
+    number: '11',
     partId: 'part-3',
     title: '안티그래비티(Antigravity) 소개 및 설치하기',
     summary:
@@ -80,8 +80,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '11-google-ai-pro',
-    number: '11',
+    id: '12-google-ai-pro',
+    number: '12',
     partId: 'part-3',
     title: 'Google AI Pro 요금제 가입 방법',
     summary:
@@ -147,8 +147,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '12-antigravity-setup',
-    number: '12',
+    id: '13-antigravity-setup',
+    number: '13',
     partId: 'part-3',
     title: '안티그래비티 계정 등록 및 기본 설정',
     summary:
@@ -227,8 +227,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '13-antigravity-models',
-    number: '13',
+    id: '14-antigravity-models',
+    number: '14',
     partId: 'part-3',
     title: '안티그래비티에서 지원하는 모델에 대한 설명',
     summary:
@@ -299,8 +299,8 @@ export const LESSONS_PART_3: Lesson[] = [
     ]
   },
   {
-    id: '14-antigravity-first-app',
-    number: '14',
+    id: '15-antigravity-first-app',
+    number: '15',
     partId: 'part-3',
     title: '안티그래비티로 간단한 앱 만들기 체험',
     summary:

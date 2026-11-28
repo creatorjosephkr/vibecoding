@@ -275,5 +275,165 @@ export const LESSONS_PART_2: Lesson[] = [
         ]
       }
     ]
+  },
+  {
+    id: '10-dev-tools-install',
+    number: '10',
+    partId: 'part-2',
+    title: '필수 개발 도구 설치 가이드 (Node.js, Python, Git 등)',
+    summary:
+      '본격적인 안티그래비티 실습에 들어가기 전, 내 컴퓨터에 꼭 깔아두어야 할 Node.js·Python·Git·Chrome 등 기본 개발 도구를 공식 사이트 화면과 함께 차근차근 설치합니다.',
+    readingTime: '10분',
+    difficulty: '입문',
+    goals: [
+      '바이브 코딩에서 왜 Node.js, Python, Git이 기본 준비물인지 이해합니다.',
+      '공식 사이트에서 내 운영체제(Windows / macOS)에 맞는 LTS·안정 버전을 내려받아 설치합니다.',
+      '설치 직후 터미널에서 정상 설치 여부를 한 번에 확인할 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '0. 무엇을 미리 설치해야 할까요? (필수 vs 선택)' },
+      {
+        type: 'paragraph',
+        text: 'ChatGPT로 단일 HTML 파일을 만들 때는 아무것도 깔 필요가 없지만, Antigravity에서 React 웹앱·데스크톱 앱·MCP 서버까지 제대로 만들고 실행하려면 내 컴퓨터에 기본 엔진 몇 가지가 필요합니다. 딱 10분만 투자해 아래 순서대로 설치해 두면 이후 모든 실습이 막힘없이 진행됩니다.'
+      },
+      {
+        type: 'table',
+        headers: ['도구 이름', '구분', '무슨 역할을 하나요?', '어디서 받나요?'],
+        rows: [
+          ['Node.js (LTS)', '필수', 'React·Vite 웹앱, Electron, 많은 MCP 서버를 실행하는 엔진 (npm 포함)', 'nodejs.org/ko/download'],
+          ['Python (3.x)', '필수/권장', '데이터·AI·자동화 스크립트 및 Python 기반 MCP 서버 실행', 'python.org/downloads'],
+          ['Git', '필수', '내 코드 변경 이력 저장 및 GitHub 업로드·배포 연결', 'git-scm.com/downloads'],
+          ['Google Chrome', '필수/권장', '개발자 도구(F12) 확인 및 Antigravity 브라우저 검증 연동', 'google.com/chrome'],
+          ['VS Code', '선택', '안티그래비티 외에 가볍게 코드나 설정 파일을 열어볼 때 유용한 편집기', 'code.visualstudio.com'],
+          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(20강) 또는 스마트폰 QR 테스트(21강) 시에만 설치', '각 스토어 및 공식 사이트']
+        ]
+      },
+      { type: 'heading', level: 2, text: '1. Node.js (LTS) 설치하기' },
+      {
+        type: 'image',
+        src: './images/install-nodejs.png',
+        alt: 'Node.js 공식 한국어 다운로드 페이지 화면',
+        caption: 'Node.js 공식 다운로드 페이지 — 초보자는 반드시 파란색 "LTS" 표시 버전의 설치 프로그램(.msi / .pkg)을 받으세요.',
+        url: 'https://nodejs.org/ko/download'
+      },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: 'nodejs.org/ko/download 접속 후 LTS 버전 확인하기',
+            description:
+              '버전 선택 칸에 "LTS(장기 지원 안정 버전)"가 선택되어 있는지 확인합니다. 최신 실험 버전(Current)보다 LTS가 패키지 호환성이 가장 안정적입니다.'
+          },
+          {
+            title: '화면 아래 "미리 빌드된 Node.js 다운로드" 버튼 누르기',
+            description:
+              '터미널 명령어(nvm) 대신 아래쪽 초록색 설치 프로그램 버튼을 누르면 훨씬 쉽습니다. Windows는 ".msi" 설치 파일, macOS는 ".pkg" 설치 파일을 받아 실행한 뒤 계속 Next / 계속을 눌러 설치를 마칩니다.'
+          }
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: 'Node.js를 깔면 npm과 npx도 같이 설치됩니다!',
+        text: '앞으로 강의에서 자주 나오는 "npm install", "npm run dev", "npx ..." 명령어는 모두 Node.js 안에 기본 포함되어 있으므로 따로 설치할 필요가 없습니다.'
+      },
+      { type: 'heading', level: 2, text: '2. Python 설치하기' },
+      {
+        type: 'image',
+        src: './images/install-python.png',
+        alt: 'Python 공식 다운로드 페이지 화면',
+        caption: 'Python 공식 다운로드 페이지 — 노란색 "Download Python" 버튼을 누르면 내 OS에 맞는 설치 파일이 받아집니다.',
+        url: 'https://www.python.org/downloads/'
+      },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: 'python.org/downloads 접속 후 노란색 Download Python 클릭',
+            description:
+              '접속한 컴퓨터가 Windows인지 macOS인지 자동으로 감지해 최신 안정 버전 설치 파일을 내려받아 줍니다.'
+          },
+          {
+            title: '설치 마법사 실행하기',
+            description:
+              '다운로드한 설치 파일을 열어 기본 설정대로 설치를 진행합니다.'
+          }
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: 'Windows 사용자 필독: "Add python.exe to PATH" 꼭 체크하세요!',
+        text: 'Windows에서 Python 설치 창이 처음 떴을 때, 맨 아래쪽에 있는 "Add python.exe to PATH" 체크박스를 반드시 체크한 뒤 "Install Now"를 누르세요! 이 칸을 빠뜨리면 설치 후에도 터미널에서 python 명령어가 인식되지 않습니다.'
+      },
+      { type: 'heading', level: 2, text: '3. Git 설치하기' },
+      {
+        type: 'image',
+        src: './images/install-git.png',
+        alt: 'Git 공식 다운로드 페이지 화면',
+        caption: 'Git 공식 다운로드 페이지 — Windows 또는 macOS 탭을 눌러 안내에 따라 설치합니다.',
+        url: 'https://git-scm.com/downloads'
+      },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: 'Windows: Git for Windows 설치 파일 실행',
+            description:
+              'git-scm.com/downloads 에서 Windows 탭 → 64-bit Git for Windows Setup을 받아 실행합니다. 중간에 영문 옵션 화면이 여러 번 나오지만 초보자는 모두 기본값 그대로 Next만 눌러 설치하면 됩니다.'
+          },
+          {
+            title: 'macOS: 터미널에서 한 줄 또는 Homebrew로 설치',
+            description:
+              '맥에서는 터미널에 "git --version"을 입력했을 때 이미 버전이 나오면 바로 쓸 수 있고, 설치 팝업이 뜨면 "설치"를 누르거나 "xcode-select --install" 명령어로 간단히 설치됩니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '4. 함께 준비하면 좋은 기본 · 선택 도구 (Chrome, VS Code 등)' },
+      {
+        type: 'image',
+        src: './images/install-vscode.png',
+        alt: 'Visual Studio Code 공식 홈페이지 화면',
+        caption: 'Visual Studio Code 공식 사이트 — 안티그래비티와 함께 코드나 설정 파일을 가볍게 열어볼 때 유용합니다.',
+        url: 'https://code.visualstudio.com/'
+      },
+      {
+        type: 'cards',
+        columns: 2,
+        items: [
+          {
+            tag: '기본 브라우저 (권장)',
+            title: 'Google Chrome',
+            description:
+              'Antigravity 로그인, 브라우저 자동화 테스트, F12 개발자 도구(Console·PWA 확인)에 가장 호환성이 좋습니다.'
+          },
+          {
+            tag: '선택 에디터',
+            title: 'Visual Studio Code (VS Code)',
+            description:
+              '안티그래비티 IDE가 VS Code 기반이지만, 가볍게 .env·JSON·HTML 파일을 열어보고 싶을 때 깔아두면 편리합니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '5. 정상 설치 여부 한 번에 확인하기' },
+      {
+        type: 'paragraph',
+        text: '설치를 마쳤다면 Windows는 PowerShell(또는 명령 프롬프트), macOS는 터미널 앱을 열어 아래 명령어를 한 줄씩 입력해 보세요. 숫자 버전(예: v22.x.x, 3.x.x, 2.x.x)이 출력되면 모든 준비가 끝났습니다!'
+      },
+      {
+        type: 'code',
+        label: '설치 확인 명령어 (터미널에 한 줄씩 입력)',
+        code: `node -v
+npm -v
+python --version   # macOS에서 안 나오면 python3 --version 입력
+git --version`
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '방금 설치했는데 "명령어를 찾을 수 없다"고 나오나요?',
+        text: '설치 전부터 이미 열려 있던 터미널이나 안티그래비티 앱은 새로 설치된 도구를 아직 모를 수 있습니다. 터미널과 안티그래비티를 완전히 종료(Quit)했다가 다시 실행하면 대부분 바로 인식됩니다.'
+      }
+    ]
   }
 ];

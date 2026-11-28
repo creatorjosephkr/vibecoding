@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3_PROJECTS: Lesson[] = [
   {
-    id: '15-practice-webpage',
-    number: '15',
+    id: '16-practice-webpage',
+    number: '16',
     partId: 'part-3',
     title: '앱 제작 실전.1: 나 만의 웹페이지 만들기',
     summary:
@@ -13,7 +13,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     goals: [
       '별도의 패키지 설치 없이 바로 열리는 정적 웹페이지 구조를 이해합니다.',
       '안티그래비티에게 프로필·SNS 링크·문의 버튼이 담긴 웹페이지를 제작 요청할 수 있습니다.',
-      '만든 index.html 파일을 이후 GitHub Pages(23강)로 바로 공개할 준비를 마칩니다.'
+      '만든 index.html 파일을 이후 GitHub Pages(24강)로 바로 공개할 준비를 마칩니다.'
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 실전 프로젝트 주제: 나만의 디지털 명함 & 링크 모음 페이지' },
@@ -38,7 +38,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             tag: '공개 방법',
             title: 'GitHub Pages 무료 호스팅',
-            description: 'Part 4(23강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
+            description: 'Part 4(24강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
           }
         ]
       },
@@ -103,8 +103,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '16-practice-webapp',
-    number: '16',
+    id: '17-practice-webapp',
+    number: '17',
     partId: 'part-3',
     title: '앱 제작 실전.2: 웹앱 (Web App) 만들기',
     summary:
@@ -198,8 +198,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '17-practice-pwa',
-    number: '17',
+    id: '18-practice-pwa',
+    number: '18',
     partId: 'part-3',
     title: '앱 제작 실전.3: PWA (프로그레시브 웹앱) 만들기',
     summary:
@@ -249,7 +249,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             title: 'HTTPS로 배포 후 내 스마트폰 홈 화면에 설치하기',
             description:
-              'Vercel이나 GitHub Pages(23강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
+              'Vercel이나 GitHub Pages(24강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
           }
         ]
       },
@@ -281,8 +281,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '18-practice-desktop',
-    number: '18',
+    id: '19-practice-desktop',
+    number: '19',
     partId: 'part-3',
     title: '앱 제작 실전.4: 데스크톱 앱 (Desktop) 만들기',
     summary:
@@ -360,13 +360,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '다른 사람에게 배포할 때는 인증서가 필요해요',
-        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 29강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 30강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
       }
     ]
   },
   {
-    id: '19-practice-native',
-    number: '19',
+    id: '20-practice-native',
+    number: '20',
     partId: 'part-3',
     title: '앱 제작 실전.5: 네이티브 앱 (Native) 만들기',
     summary:
@@ -451,8 +451,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '20-practice-crossplatform',
-    number: '20',
+    id: '21-practice-crossplatform',
+    number: '21',
     partId: 'part-3',
     title: '앱 제작 실전.6: 크로스플랫폼 앱 만들기',
     summary:
