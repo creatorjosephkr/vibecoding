@@ -1,0 +1,378 @@
+import { Lesson } from '../types/curriculum';
+
+export const LESSONS_PART_2: Lesson[] = [
+  {
+    id: '05-antigravity-install',
+    number: '05',
+    partId: 'part-2',
+    title: '안티그래비티(Antigravity) 소개 및 설치하기',
+    summary:
+      '구글의 AI 에이전트 기반 개발 플랫폼 Antigravity가 무엇인지 알아보고, macOS·Windows·Linux에 직접 설치합니다.',
+    readingTime: '7분',
+    difficulty: '입문',
+    goals: [
+      'Antigravity App, Antigravity IDE, CLI 등 구성 요소를 구분해 이해합니다.',
+      '내 운영체제(macOS / Windows / Linux)에 맞는 설치 파일을 받아 설치할 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 구글 안티그래비티(Google Antigravity)란?' },
+      {
+        type: 'paragraph',
+        text: 'Google Antigravity는 단순히 코드 몇 줄을 추천해 주는 도구가 아니라, AI 에이전트가 스스로 작업 계획을 세우고, 프로젝트 폴더의 여러 파일을 읽고 수정하며, 터미널 명령어를 실행하고, 브라우저 화면까지 띄워 검증해 주는 "에이전트 중심(Agent-first)" 개발 플랫폼입니다.'
+      },
+      {
+        type: 'cards',
+        columns: 3,
+        items: [
+          {
+            tag: '초보자 추천',
+            title: 'Antigravity App (2.0)',
+            description:
+              '깔끔한 채팅 캔버스와 프로젝트 관리, 예약 작업, 산출물(Artifact) 검토 화면을 갖춘 독립 데스크톱 앱입니다. 코드를 직접 많이 안 보고 대화로 앱을 만들기 가장 좋습니다.'
+          },
+          {
+            tag: '에디터 통합',
+            title: 'Antigravity IDE',
+            description:
+              'VS Code 기반의 AI 전용 코드 편집기입니다. AI 채팅과 동시에 오른쪽 편집기에서 코드가 바뀌는 모습을 직접 보며 수정할 수 있습니다.'
+          },
+          {
+            tag: '확장 & CLI',
+            title: 'IDE 확장 & CLI (agy)',
+            description:
+              '기존 VS Code, JetBrains, Xcode에 확장으로 붙이거나, 터미널에서 agy 명령어로 빠르게 에이전트를 호출할 수도 있습니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 운영체제별 설치 방법' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '공식 다운로드 페이지 접속하기',
+            description:
+              '웹 브라우저에서 antigravity.google/download 로 이동합니다. 사용 중인 컴퓨터 운영체제에 맞는 설치 파일을 선택하세요.'
+          },
+          {
+            title: 'macOS 설치 (macOS 13 Ventura 이상)',
+            description:
+              'M1/M2/M3/M4 등 최신 맥은 "Apple Silicon"용 Antigravity.dmg를, 구형 인텔 맥은 "Intel"용을 내려받습니다. dmg 파일을 연 뒤 Antigravity 아이콘을 Applications(응용 프로그램) 폴더로 드래그하면 설치가 끝납니다.',
+            tip: '기존 버전을 업그레이드할 때 "Keep Both(둘 다 유지)" 대신 "Replace(대치)"를 선택하세요.'
+          },
+          {
+            title: 'Windows 설치 (Windows 10 / 11 64-bit)',
+            description:
+              '일반 PC는 "x64(.exe)", ARM 기반 노트북은 "ARM64(.exe)" 설치 프로그램을 다운로드해 실행한 뒤 안내 마법사를 따라 Next를 눌러 설치합니다.'
+          },
+          {
+            title: 'Linux 설치 (Ubuntu 20+, Debian 10+ 등)',
+            description:
+              'x64 또는 ARM64용 Antigravity.tar.gz 압축 파일을 받아 "tar -xzf Antigravity.tar.gz" 명령어로 풀고 ./Antigravity 를 실행합니다.'
+          }
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '설치 전 준비물 체크',
+        text: 'Antigravity 로그인과 웹 미리보기를 위해 최신 웹 브라우저(Google Chrome 권장)와 개인 Google 계정(@gmail.com)을 미리 준비해 두세요.'
+      }
+    ]
+  },
+  {
+    id: '06-google-ai-pro',
+    number: '06',
+    partId: 'part-2',
+    title: 'Google AI Pro 요금제 가입 방법',
+    summary:
+      '안티그래비티에서 고성능 모델과 넉넉한 사용량을 쓰기 위한 Google AI Pro 요금제 구조, 가입 절차, 무료 체험 시 주의사항을 알아봅니다.',
+    readingTime: '7분',
+    difficulty: '입문',
+    goals: [
+      'Free, Google AI Pro, Google AI Ultra 요금제의 차이를 이해합니다.',
+      'Google One에서 Google AI Pro 요금제를 정상적으로 구독할 수 있습니다.',
+      '무료 체험(Trial)과 유료 구독(Paid)의 모델·할당량 차이를 헷갈리지 않고 구분합니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 요금제별 안티그래비티 혜택 비교' },
+      {
+        type: 'table',
+        headers: ['요금제', '추천 대상', '사용 가능 주요 모델', '사용량(Quota) 갱신 방식'],
+        rows: [
+          ['Free / Google AI Plus', '가볍게 시작하는 입문자', 'Gemini 4 Hydrogen 중심', '주간(Weekly) 단위 제한 및 갱신'],
+          ['Google AI Pro (유료)', '꾸준히 앱을 만드는 일반 사용자', 'Gemini 4 Neon, Carbon, Hydrogen, Orchestrator, Claude Sonnet/Opus 5.5(유료 구독 시)', '5시간마다 기본 할당량 갱신 + 주간 상한'],
+          ['Google AI Ultra', '하루 종일 대규모 프로젝트를 돌리는 헤비 유저', '모든 최신 Gemini 및 파트너 모델 전체', '가장 높은 5시간·주간 할당량 제공'],
+          ['Gemini Enterprise', '회사·팀 단위 조직 사용자', 'Gemini 4 Neon/Carbon/Hydrogen, Claude 5.5 등(조직 정책 따름)', 'Google Cloud 프로젝트 라이선스 또는 종량제']
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. Google AI Pro 가입 절차' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '개인 Google 계정 확인',
+            description:
+              '반드시 @gmail.com 으로 끝나는 개인 Google 계정으로 로그인하세요. 회사나 학교에서 받은 Google Workspace 계정은 개인용 Google AI Pro 혜택이 안티그래비티에 자동 포함되지 않을 수 있습니다.'
+          },
+          {
+            title: 'Google AI 요금제 페이지 이동',
+            description:
+              '브라우저에서 one.google.com/about/google-ai-plans/ 에 접속해 "Google AI Pro" 플랜을 선택합니다.'
+          },
+          {
+            title: '결제 수단 등록 및 구독 완료',
+            description:
+              '구글 계정에 연결된 카드 또는 결제 수단으로 구독을 완료합니다. (Google Drive 2TB 저장공간 및 Gemini 웹 고급 기능도 함께 포함됩니다.)'
+          },
+          {
+            title: '안티그래비티에 반영 확인',
+            description:
+              '이미 안티그래비티에 로그인해 둔 상태였다면, 설정에서 로그아웃 후 다시 Google 계정으로 로그인하면 Pro 등급과 모델 목록이 즉시 동기화됩니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 초보자가 꼭 알아야 할 주의사항 2가지' },
+      {
+        type: 'callout',
+        variant: 'warning',
+        title: '주의 1: 무료 체험(Trial)과 유료(Paid) Pro의 차이!',
+        text: '프로모션이나 1개월 무료 체험(Google AI Pro Trial) 상태일 때는 유료 결제 상태와 달리 기본 모델이 Gemini 4 Hydrogen으로 제한되고 할당량이 더 적을 수 있으며, Claude 5.5 같은 파트너 모델이 잠겨 있을 수 있습니다. 정식 유료 구독으로 전환하려면 Google One 지원(one.google.com/support)을 통해 체험을 종료하고 유료 결제로 전환할 수 있습니다.'
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '주의 2: 초과 사용(AI Credit Overages) 설정 확인',
+        text: '할당량을 다 썼을 때 추가 크레딧을 자동으로 쓸지 말지는 안티그래비티 설정의 "AI Credit Overages"에서 정할 수 있습니다. 예산 초과가 걱정되는 초보자는 "Never(자동 사용 안 함, 할당량 초기화까지 대기)"로 두는 것이 안전합니다.'
+      }
+    ]
+  },
+  {
+    id: '07-antigravity-setup',
+    number: '07',
+    partId: 'part-2',
+    title: '안티그래비티 계정 등록 및 기본 설정',
+    summary:
+      '첫 실행 시 로그인, 작업 유형 선택, 그리고 초보자가 안전하게 바이브 코딩을 할 수 있는 핵심 권한 설정 방법을 익힙니다.',
+    readingTime: '7분',
+    difficulty: '입문',
+    goals: [
+      '개인 Google 계정으로 Antigravity 로그인 및 초기 온보딩을 마칠 수 있습니다.',
+      '명령어 실행 정책과 샌드박스 등 안전 설정을 초보자에게 알맞게 맞출 수 있습니다.',
+      '@ 멘션과 / 슬래시 명령어 기본 사용법을 익힙니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 첫 로그인 및 초기 화면 설정' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: 'Google 계정으로 로그인하기',
+            description:
+              'Antigravity App을 처음 실행하고 "Sign in(로그인)" 버튼을 누르면 웹 브라우저가 열립니다. Google AI Pro를 구독한 개인 계정으로 로그인 후 브라우저의 허용 버튼을 누르면 자동으로 앱으로 돌아옵니다.'
+          },
+          {
+            title: '작업 성향(Role) 선택하기',
+            description:
+              '첫 실행 시 "어떤 작업을 주로 하시나요?" 화면이 나옵니다. 앱 개발과 웹 제작을 배울 예정이라면 "Software Engineering"을 선택하거나 Skip을 누르세요. (나중에 Settings > General > Interface Layout에서 언제든 바꿀 수 있습니다.)'
+          },
+          {
+            title: '약관 및 데이터 사용 안내 확인',
+            description:
+              'Terms & Data Use 안내를 확인하고 동의하면 채팅을 시작할 수 있는 Home 화면이 열립니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 초보자를 위한 필수 안전·기본 설정 (Settings)' },
+      {
+        type: 'paragraph',
+        text: '왼쪽 사이드바 아래의 Settings(설정) 메뉴를 열면 에이전트의 권한과 화면 스타일을 정할 수 있습니다. 처음 시작할 때는 아래 기준을 추천합니다.'
+      },
+      {
+        type: 'table',
+        headers: ['설정 항목', '의미', '초보자 추천 값'],
+        rows: [
+          ['Appearance (화면 테마)', '앱 전체 색상 모드 및 대화창 너비', '밝은 테마(Light) 선택'],
+          ['Model Selection', '대화에 사용할 기본 AI 모델', 'Pro 이상은 Orchestrator, 무료는 Gemini 4 Hydrogen'],
+          ['Tool Execution Policy', 'AI가 터미널 명령어를 실행할 때 허락을 구하는 방식', 'request-review (실행 전 물어보기) 또는 proceed-in-sandbox'],
+          ['Terminal Sandbox', '명령어를 격리된 안전 구역 안에서만 실행할지 여부', '켜기 (프로젝트 폴더 밖 시스템 파일 보호)'],
+          ['Non-Workspace File Access', '현재 프로젝트 폴더 바깥의 파일 읽기/쓰기 권한', 'ask 또는 deny (실수로 다른 폴더 건드림 방지)'],
+          ['Notifications', '에이전트가 긴 작업을 끝냈을 때 알림 보내기', '켜기 (작업 완료 시 바로 확인 가능)']
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 꼭 알아두면 10배 편해지는 3가지 입력 기능' },
+      {
+        type: 'cards',
+        columns: 3,
+        items: [
+          {
+            tag: '@ 멘션',
+            title: '특정 파일 콕 집어 말하기',
+            description:
+              '채팅창에 @를 입력하면 프로젝트 안의 파일·폴더 목록이 뜹니다. "@App.tsx 파일의 버튼 색을 파란색으로 바꿔줘"처럼 정확히 지정할 수 있습니다.'
+          },
+          {
+            tag: '/ 슬래시 명령어',
+            title: '특수 모드 바로 켜기',
+            description:
+              '/를 입력하면 /plan(먼저 계획 세우기), /browser(브라우저로 화면 확인), /compact(대화 요약 정리) 같은 전문 도구를 부를 수 있습니다.'
+          },
+          {
+            tag: '이미지 드래그 & 드롭',
+            title: '스크린샷으로 설명하기',
+            description:
+              '화면이 깨지거나 원하는 디자인 이미지가 있을 때, 캡처한 그림을 채팅창에 그대로 끌어다 놓고 "이 레이아웃처럼 만들어줘"라고 말할 수 있습니다.'
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: '08-antigravity-models',
+    number: '08',
+    partId: 'part-2',
+    title: '안티그래비티에서 지원하는 모델에 대한 설명',
+    summary:
+      'Gemini 4 Neon, Carbon, Hydrogen과 Orchestrator, 그리고 Claude 5.5 등 안티그래비티가 지원하는 모델들의 특징과 고르는 법을 완벽히 정리합니다.',
+    readingTime: '8분',
+    difficulty: '기초',
+    goals: [
+      'Orchestrator가 왜 추천 기본값인지(플래너 + 실행기 협업 방식) 이해합니다.',
+      'Gemini 4 Neon, Carbon, Hydrogen 및 파트너 모델의 성격과 차이를 구분합니다.',
+      'Thinking Level(Low/Medium/High/Extra)을 상황에 맞게 조절할 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 안티그래비티 주요 모델 라인업' },
+      {
+        type: 'paragraph',
+        text: '안티그래비티 프롬프트 입력창 아래의 모델 선택 메뉴를 열면 여러 모델을 고를 수 있습니다. 각 모델은 "머리 깊이(추론력)"와 "속도·할당량 효율"의 균형이 서로 다릅니다.'
+      },
+      {
+        type: 'table',
+        headers: ['모델 이름', '지원 요금제', '특징 및 추천 용도'],
+        rows: [
+          ['Orchestrator (추천)', 'Pro(유료)·Ultra·Enterprise', '똑똑한 플래너(예: Gemini 4 Neon)가 설계·검수를 맡고, 빠른 실행기(Gemini 4 Hydrogen)가 코드 수정·테스트를 처리하는 협업 모드'],
+          ['Gemini 4 Neon', 'Pro(유료)·Ultra·Enterprise', '최대 512K 컨텍스트를 지원하는 주력 최상위 모델. 복잡한 구조 설계, 어려운 버그 추적에 강함 (Low/Medium/High/Extra 지원)'],
+          ['Gemini 4 Carbon', 'Pro(유료)·Ultra·Enterprise', '공유 Gemini 할당량 내에서 쓸 수 있는 고성능 추론 모델. 심층 분석·코딩에 적합'],
+          ['Gemini 4 Hydrogen', '모든 요금제 (Free·체험 포함)', '무료 및 체험 계정의 기본 모델. 매우 빠르고 가벼워 일상적인 기능 추가, UI 다듬기, 간단한 수정에 최고'],
+          ['Claude Sonnet 5.5 / Opus 5.5 (thinking)', 'Pro(유료 비체험)·Ultra·Enterprise', 'Anthropic의 파트너 추론 모델. UI/코드 스타일 선호나 대안적 해결책이 필요할 때 선택'],
+          ['Nano Banana 2', '내장 이미지 모델 (자동 호출)', '사용자가 따로 고르지 않아도 UI 목업, 앱 아이콘, 구조 다이어그램이 필요할 때 에이전트가 자동으로 사용']
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. "Orchestrator"는 어떻게 작동하나요?' },
+      {
+        type: 'diagram',
+        caption: '한 번의 요청 안에서 두 모델이 바통을 주고받는 Orchestrator 구조',
+        nodes: [
+          { title: '1. 플래너 모델 (Neon 등)', sub: '프로젝트 파악 & 계획 수립' },
+          { title: '2. 실행기 모델 (Hydrogen 등)', sub: '파일 생성·수정·빌드·테스트' },
+          { title: '3. 오류 시 재계획 복귀', sub: '막히면 플래너가 원인 수정' },
+          { title: '4. 플래너 최종 검수', sub: '계획대로 완성됐는지 확인' }
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '왜 Orchestrator를 기본으로 추천할까요?',
+        text: '모든 단순 타이핑까지 가장 무거운 모델로 처리하면 느리고 할당량도 빨리 닳습니다. 반대로 가벼운 모델만 쓰면 큰 구조에서 길을 잃기 쉽습니다. Orchestrator는 설계와 검수만 최고급 모델이 맡고 손발 작업은 빠른 모델이 처리해 품질과 속도를 모두 챙깁니다.'
+      },
+      { type: 'heading', level: 2, text: '3. 생각하는 깊이(Thinking Level) 고르기' },
+      {
+        type: 'cards',
+        columns: 2,
+        items: [
+          {
+            tag: 'Low / Medium (기본)',
+            title: '빠른 일상 작업용',
+            description:
+              '버튼 색 변경, 문구 수정, 간단한 기능 추가는 기본값인 Medium이나 Low로도 충분하며 응답이 훨씬 빠릅니다.'
+          },
+          {
+            tag: 'High / Extra (Neon·Hydrogen 지원)',
+            title: '복잡한 설계·난이도 높은 디버깅',
+            description:
+              '원인을 알 수 없는 버그를 잡거나 앱 전체 구조를 새로 설계할 때 High나 Extra를 선택하면 AI가 더 깊게 고민한 뒤 답합니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '4. 나에게 맞는 모델 추천기' },
+      { type: 'interactive', widgetId: 'model-recommender' }
+    ]
+  },
+  {
+    id: '09-antigravity-first-app',
+    number: '09',
+    partId: 'part-2',
+    title: '안티그래비티로 간단한 앱 만들기 체험',
+    summary:
+      '안티그래비티 프로젝트를 열고 첫 프롬프트를 입력해 실제로 작동하는 "나만의 뽀모도로 집중 타이머 앱"을 완성해 봅니다.',
+    readingTime: '12분',
+    difficulty: '기초',
+    goals: [
+      '빈 폴더를 만들어 Antigravity 프로젝트로 열 수 있습니다.',
+      '에이전트가 계획하고 파일을 만들고 로컬 서버를 띄우는 과정을 직접 지켜보고 승인합니다.',
+      '만들어진 앱을 브라우저에서 확인한 뒤 추가 요청으로 개선할 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 오늘 만들 앱: 집중 뽀모도로 타이머 & 할 일 목록' },
+      {
+        type: 'paragraph',
+        text: 'ChatGPT로 단일 HTML 파일을 만들어 봤다면, 이번에는 Antigravity를 이용해 실제 프로젝트 폴더 안에 여러 파일로 구성된 깔끔한 웹앱을 만들어 봅시다. 25분 집중 / 5분 휴식 타이머와 오늘의 할 일을 함께 기록할 수 있는 실용적인 앱입니다.'
+      },
+      { type: 'heading', level: 2, text: '2. 단계별 실습 가이드' },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '빈 작업 폴더 만들기',
+            description:
+              '바탕화면이나 문서 폴더 안에 "my-pomodoro"라는 새 폴더를 하나 만듭니다. (폴더 이름에는 영문과 하이픈(-)을 쓰는 것이 가장 안전합니다.)'
+          },
+          {
+            title: '안티그래비티에서 프로젝트 열기',
+            description:
+              'Antigravity App 왼쪽 사이드바의 Projects(프로젝트)에서 방금 만든 my-pomodoro 폴더를 열어 새 대화를 시작합니다.'
+          },
+          {
+            title: '아래 프롬프트 그대로 붙여넣고 실행하기',
+            description:
+              '채팅창에 아래 설계 프롬프트를 입력하고 전송합니다. 모델은 Orchestrator 또는 Gemini 4 Hydrogen(무료/체험)으로 두세요.'
+          },
+          {
+            title: '에이전트의 파일 생성 및 실행 승인하기',
+            description:
+              '에이전트가 프로젝트 뼈대를 만들고 필요한 패키지를 설치(npm install)하려고 할 때 승인 버튼이 뜨면 내용을 가볍게 확인하고 승인(Approve)을 눌러줍니다.'
+          },
+          {
+            title: '브라우저에서 확인하고 개선 요청하기',
+            description:
+              '에이전트가 알려주는 http://localhost:... 주소를 브라우저로 열어 직접 타이머를 눌러봅니다. 마음에 들지 않는 부분이 있다면 바로 "타이머 끝날 때 부드러운 알림음도 나게 해줘"라고 이어서 시켜보세요!'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 복사해서 쓰는 첫 앱 제작 프롬프트' },
+      {
+        type: 'code',
+        label: '안티그래비티 첫 프로젝트 프롬프트',
+        code: `이 폴더에 초보자도 사용하기 좋은 "뽀모도로 집중 타이머 & 할 일 웹앱"을 만들어줘.
+
+요구사항:
+1. 기술: Vite + React 기반으로 가볍고 빠르게 동작하게 구성해줘.
+2. 디자인: 눈이 편안한 밝은 화이트/연한 하늘색 테마, 최소 글자 크기 12px 이상, 모바일에서도 깨지지 않는 깔끔한 카드 레이아웃.
+3. 타이머 기능:
+   - 기본 25분 집중 / 5분 휴식 모드 전환 버튼
+   - 시작, 일시정지, 초기화 버튼과 원형 또는 막대 진행률 표시
+4. 할 일 목록 기능:
+   - 할 일을 입력하고 완료 체크 및 삭제 가능
+   - 새로고침해도 유지되도록 localStorage에 저장
+5. 완료 후:
+   - 로컬 개발 서버를 실행해서 내가 브라우저에서 바로 볼 수 있는 주소를 알려줘.`
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '막혔을 때 이렇게 말해보세요!',
+        text: '혹시 실행 중 오류가 나더라도 당황하지 마세요. 안티그래비티는 터미널 에러를 스스로 읽고 고치기도 하지만, 화면이 하얗게 나오거나 이상하면 "브라우저 화면이 비어 보여. 개발자 도구 콘솔 확인해서 고쳐줘"라고 말하면 알아서 점검해 줍니다.'
+      }
+    ]
+  }
+];

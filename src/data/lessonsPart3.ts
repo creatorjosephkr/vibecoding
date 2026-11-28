@@ -1,0 +1,279 @@
+import { Lesson } from '../types/curriculum';
+
+export const LESSONS_PART_3: Lesson[] = [
+  {
+    id: '10-glossary',
+    number: '10',
+    partId: 'part-3',
+    title: '바이브 코딩 관련 용어 알아보기',
+    summary:
+      'AI와 대화하거나 오류 메시지를 읽을 때 자꾸 튀어나오는 필수 개발·AI 용어 30가지를 일상 비유와 함께 정리했습니다.',
+    readingTime: '8분',
+    difficulty: '입문',
+    goals: [
+      'AI가 자주 말하는 "컨텍스트, 의존성, 로컬호스트, API, 커밋, 빌드" 등의 뜻을 감으로 이해합니다.',
+      '아래 검색 가능한 용어 사전에서 모르는 단어를 언제든 찾아볼 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 용어를 조금만 알아도 AI 소통이 쉬워지는 이유' },
+      {
+        type: 'paragraph',
+        text: '바이브 코딩에서는 영어 코드를 직접 외울 필요가 없지만, AI가 "로컬호스트에서 확인해 보세요", "의존성 패키지를 설치할게요", "환경 변수(.env)에 키를 넣으세요"라고 말할 때 무슨 뜻인지 알아들을 수는 있어야 합니다. 핵심 단어 30개만 익혀두면 AI와의 대화가 막힘없이 이어집니다.'
+      },
+      { type: 'heading', level: 2, text: '2. 인터랙티브 바이브 코딩 용어 사전 (30선)' },
+      { type: 'interactive', widgetId: 'glossary' },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '한 번에 외우려 하지 마세요',
+        text: '이 페이지는 책처럼 한 번 읽고 치우는 곳이 아니라 사전입니다. 공부하다가 낯선 단어가 나올 때마다 위쪽 검색창(Cmd/Ctrl + K)이나 이 용어 사전에서 바로 찾아보세요.'
+      }
+    ]
+  },
+  {
+    id: '11-app-types',
+    number: '11',
+    partId: 'part-3',
+    title: '앱 형태 이해하기 (웹앱, 데스크톱앱, 네이티브 앱 등)',
+    summary:
+      '내가 만들고 싶은 아이디어가 웹사이트(웹앱), PC 설치형 데스크톱 앱, 스마트폰 네이티브 앱 중 어떤 형태에 맞는지 구분해 봅니다.',
+    readingTime: '7분',
+    difficulty: '기초',
+    goals: [
+      '웹앱, PWA, 데스크톱 앱, 네이티브 앱, 크로스플랫폼 앱의 차이를 설명할 수 있습니다.',
+      '초보자가 첫 프로젝트로 어떤 형태를 선택해야 시행착오를 줄일 수 있는지 압니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 앱의 5가지 주요 형태' },
+      {
+        type: 'table',
+        headers: ['형태', '어디서 실행되나요?', '장점', '단점 / 주의점'],
+        rows: [
+          ['웹앱 (Web App)', '크롬·사파리 등 브라우저', '설치 없이 URL 링크만으로 즉시 공유·업데이트 가능, 초보자 난이도 최하', '인터넷 연결이 기본 필요, 기기 깊은 기능 접근 제한'],
+          ['PWA (프로그레시브 웹앱)', '브라우저 + 홈 화면 설치', '웹앱인데 스마트폰 홈 화면에 아이콘 추가 가능', 'iOS 등 일부 기기에서 푸시·백그라운드 기능 제약'],
+          ['데스크톱 앱 (Desktop)', 'macOS(.dmg), Windows(.exe)', '내 컴퓨터 파일 읽기·쓰기, 오프라인 동작, 단축키 지원', 'OS별 빌드·코드 서명(인증서)과 설치 과정 필요'],
+          ['네이티브 앱 (Native)', 'iPhone(iOS) / Android', '최고 속도, 카메라·GPS·블루투스 등 기기 성능 100% 활용', 'iOS(Swift)·Android(Kotlin) 따로 만들어야 하며 스토어 심사 필수'],
+          ['크로스플랫폼 앱', 'iOS & Android 동시', '코드 하나로 아이폰·안드로이드 앱을 동시에 제작 (Flutter, React Native)', '세밀한 기기 제어 시 네이티브 지식 일부 필요']
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 내 아이디어에 맞는 앱 형태 고르기' },
+      { type: 'interactive', widgetId: 'app-type-chooser' },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '초보자에게 가장 추천하는 첫 번째 형태는 "웹앱"입니다',
+        text: '웹앱은 맥·윈도우·아이폰·안드로이드 어디서나 링크 하나로 바로 열어볼 수 있고, 앱스토어 심사 대기 없이 고친 내용을 1분 만에 반영할 수 있습니다. 심지어 나중에 Electron이나 웹뷰로 감싸 데스크톱·모바일 앱으로 확장하기도 쉽습니다.'
+      }
+    ]
+  },
+  {
+    id: '12-frontend-backend',
+    number: '12',
+    partId: 'part-3',
+    title: '백엔드, 프론트엔드 이해하기',
+    summary:
+      '앱 개발에서 가장 많이 듣는 프론트엔드·백엔드·API·데이터베이스의 역할을 식당 비유로 단번에 이해합니다.',
+    readingTime: '6분',
+    difficulty: '입문',
+    goals: [
+      '프론트엔드와 백엔드가 각각 어떤 일을 맡는지 식당 구조로 설명할 수 있습니다.',
+      'API와 데이터베이스가 왜 필요한지 이해합니다.',
+      '내 앱에 백엔드가 꼭 필요한지 아닌지 판단할 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 식당으로 이해하는 웹·앱의 구조' },
+      {
+        type: 'diagram',
+        caption: '사용자의 클릭이 데이터로 처리되어 돌아오는 흐름',
+        nodes: [
+          { title: '사용자 (손님)', sub: '화면에서 버튼 클릭' },
+          { title: '프론트엔드 (홀)', sub: '눈에 보이는 화면·메뉴판' },
+          { title: 'API (웨이터)', sub: '주문 전달 & 음식 서빙' },
+          { title: '백엔드 (주방)', sub: '로그인 검증·계산·조리' },
+          { title: '데이터베이스 (창고)', sub: '회원·게시글 영구 보관' }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 프론트엔드 vs 백엔드 상세 비교' },
+      {
+        type: 'comparison',
+        left: {
+          badge: '앞단 (눈에 보이는 영역)',
+          title: '프론트엔드 (Frontend)',
+          highlight: true,
+          items: [
+            '사용자의 브라우저나 스마트폰 화면 안에서 직접 실행됨',
+            '버튼 배치, 색상, 폰트, 입력창, 화면 전환 애니메이션 담당',
+            '대표 기술: HTML, CSS, JavaScript, TypeScript, React, SwiftUI',
+            '주의: 프론트엔드 코드는 사용자 브라우저로 전달되므로 비밀 키를 적으면 안 됨'
+          ]
+        },
+        right: {
+          badge: '뒷단 (보이지 않는 서버 영역)',
+          title: '백엔드 (Backend)',
+          items: [
+            '클라우드 컴퓨터(서버) 안에서 24시간 조용히 돌아감',
+            '비밀번호 확인, 결제 승인, AI API 비밀 키 보관, 다른 사용자와 데이터 공유 담당',
+            '대표 기술: Node.js, Python(FastAPI/Django), Supabase, Firebase',
+            '주의: 보안이 중요한 모든 판단은 반드시 백엔드에서 최종 확인해야 함'
+          ]
+        }
+      },
+      { type: 'heading', level: 2, text: '3. 내 앱에도 백엔드가 꼭 필요할까요?' },
+      {
+        type: 'cards',
+        columns: 2,
+        items: [
+          {
+            tag: '백엔드 없이 가능 (프론트엔드 단독)',
+            title: '혼자 쓰는 도구 · 안내 페이지 · 계산기',
+            description:
+              '포트폴리오 사이트, 미니 게임, 혼자 쓰는 뽀모도로 타이머나 메모장(브라우저 localStorage 저장)은 백엔드 서버 없이 GitHub Pages로 무료 공개할 수 있습니다.'
+          },
+          {
+            tag: '백엔드(또는 BaaS) 필요',
+            title: '회원가입 · 커뮤니티 · 결제 · 유료 AI 호출',
+            description:
+              '여러 사람이 로그인해 글을 공유하거나, 스마트폰과 PC에서 같은 데이터를 이어보거나, 내 유료 AI API 키를 안전하게 숨겨서 호출해야 할 때는 백엔드가 필요합니다.'
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: '13-markdown',
+    number: '13',
+    partId: 'part-3',
+    title: '마크다운(Markdown) 이해하기',
+    summary:
+      'GitHub 문서(README.md), AI 프롬프트 구조화, 안티그래비티 규칙 파일에 빠짐없이 쓰이는 마크다운 문법을 익히고 직접 써봅니다.',
+    readingTime: '7분',
+    difficulty: '입문',
+    goals: [
+      '마크다운(.md)이 왜 AI 시대의 공용 글쓰기 문법인지 이해합니다.',
+      '제목, 굵게, 목록, 체크박스, 링크, 코드 블록 문법을 읽고 쓸 수 있습니다.',
+      '실시간 에디터에서 마크다운을 입력하며 변환 결과를 확인합니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 마크다운(Markdown)을 꼭 배워야 하는 이유' },
+      {
+        type: 'paragraph',
+        text: '마크다운은 특수기호 몇 개(#, *, -, `)만으로 제목, 목록, 표, 코드 상자를 깔끔하게 꾸미는 가벼운 문서 작성법입니다. ChatGPT나 Gemini 답변도 마크다운으로 나오고, GitHub 프로젝트의 안내문(README.md)이나 안티그래비티에게 규칙을 알려주는 파일(SKILL.md, rules)도 모두 마크다운 파일입니다.'
+      },
+      { type: 'heading', level: 2, text: '2. 자주 쓰는 마크다운 문법 8가지' },
+      {
+        type: 'table',
+        headers: ['효과', '입력하는 문법', '설명'],
+        rows: [
+          ['제목 (크기 1~3)', '# 큰 제목 / ## 중간 / ### 작은', '# 개수와 한 칸 띄어쓰기로 크기 조절'],
+          ['굵게 / 기울임', '**굵은 글씨** / *기울임*', '중요한 단어를 강조할 때 사용'],
+          ['순서 없는 목록', '- 첫 번째 항목', '- 또는 * 뒤에 한 칸 띄우기'],
+          ['할 일 체크박스', '- [ ] 미완료 / - [x] 완료', '체크리스트 작성 시 유용'],
+          ['링크 연결', '[구글](https://google.com)', '대괄호에 글자, 소괄호에 주소'],
+          ['인용문', '> 참고할 메모 내용', '강조 박스처럼 문장을 구분'],
+          ['인라인 코드', '`npm run dev`', '문장 속 짧은 명령어나 파일명 강조'],
+          ['코드 블록', '```html ... ```', '백틱(`) 3개로 여러 줄 코드 감싸기']
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 직접 써보는 마크다운 실시간 연습장' },
+      { type: 'interactive', widgetId: 'markdown-playground' }
+    ]
+  },
+  {
+    id: '14-tech-stack',
+    number: '14',
+    partId: 'part-3',
+    title: '앱 제작에 필요한 기술과 도구 (Swift, Electron, Node.js, Python 등)',
+    summary:
+      '개발 이야기를 들으면 자주 등장하는 HTML, React, Node.js, Python, Swift, Electron이 각각 언제 쓰이는 도구인지 정리합니다.',
+    readingTime: '9분',
+    difficulty: '기초',
+    goals: [
+      '주요 프로그래밍 언어와 실행 도구들이 각각 어떤 종류의 앱에 쓰이는지 구분합니다.',
+      'AI가 "Node.js를 설치해야 해요"라고 말할 때 왜 필요한지 당황하지 않고 이해합니다.',
+      '만들고 싶은 앱 종류에 따라 어떤 기술 조합을 요청해야 할지 고를 수 있습니다.'
+    ],
+    blocks: [
+      { type: 'heading', level: 2, text: '1. 웹 화면을 만드는 기본 재료' },
+      {
+        type: 'cards',
+        columns: 3,
+        items: [
+          {
+            tag: '뼈대 · 옷 · 동작',
+            title: 'HTML · CSS · JavaScript',
+            description:
+              '모든 웹사이트의 3대 기본 재료입니다. HTML은 글과 버튼의 뼈대, CSS는 색상과 배치 디자인, JavaScript는 클릭 시 동작하는 생명을 불어넣습니다.'
+          },
+          {
+            tag: '실수 방지 확장판',
+            title: 'TypeScript (TS)',
+            description:
+              'JavaScript에 "이 값은 숫자, 이 값은 글자" 같은 안전 규칙을 더한 언어입니다. AI가 코드를 짤 때 오타나 버그를 미리 잡아줘서 요즘 가장 많이 쓰입니다.'
+          },
+          {
+            tag: '조립식 화면 도구',
+            title: 'React · Vite · Next.js',
+            description:
+              '복잡한 웹앱을 버튼·카드 같은 부품(컴포넌트) 단위로 빠르게 조립하게 해주는 도구입니다. 지금 보고 계신 이 사이트도 Vite + React + TypeScript로 만들어졌습니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 바이브 코딩에서 가장 자주 만나는 핵심 엔진과 언어' },
+      {
+        type: 'cards',
+        columns: 2,
+        items: [
+          {
+            tag: '웹앱 개발의 필수 기반',
+            title: 'Node.js & npm',
+            description:
+              '원래 브라우저 안에서만 돌던 JavaScript를 내 컴퓨터와 서버에서 실행하게 해주는 엔진입니다. React·Vite 프로젝트를 만들 때 쓰는 "npm install", "npm run dev" 명령어가 바로 Node.js에 딸려오는 패키지 관리자(npm)입니다.'
+          },
+          {
+            tag: 'AI · 데이터 · 자동화 최강자',
+            title: 'Python (파이썬)',
+            description:
+              '사람의 말과 비슷해 읽기 쉽고, AI 모델 연동·엑셀/파일 자동화·데이터 분석·백엔드 서버(FastAPI) 제작에 압도적으로 많이 쓰이는 언어입니다.'
+          },
+          {
+            tag: 'Apple 생태계 공식 언어',
+            title: 'Swift (SwiftUI)',
+            description:
+              '아이폰(iOS), 아이패드, 맥(macOS) 전용 네이티브 앱을 만들 때 쓰는 Apple의 공식 언어입니다. Mac 컴퓨터의 Xcode 프로그램 안에서 주로 개발합니다. (안드로이드 공식 언어는 Kotlin입니다.)'
+          },
+          {
+            tag: '웹 기술로 데스크톱 앱 만들기',
+            title: 'Electron & Tauri',
+            description:
+              'HTML/CSS/React로 만든 웹 화면을 macOS(.dmg)나 Windows(.exe) 설치형 프로그램으로 포장해 주는 도구입니다. VS Code, Slack, Discord, 심지어 Google Antigravity App도 Electron 기반입니다!'
+          },
+          {
+            tag: '모바일 앱 한 번에 만들기',
+            title: 'Flutter · React Native',
+            description:
+              '하나의 코드로 아이폰과 안드로이드 앱을 동시에 만들고 싶을 때 선택하는 크로스플랫폼 프레임워크입니다.'
+          },
+          {
+            tag: '초보자의 서버 구원투수',
+            title: 'Supabase · Firebase',
+            description:
+              '로그인, 회원가입, 데이터베이스, 파일 업로드를 직접 백엔드 코드로 처음부터 짜지 않고, 미리 준비된 서비스를 연결해 바로 쓰는 도구(BaaS)입니다.'
+          }
+        ]
+      },
+      { type: 'heading', level: 2, text: '3. 목적별 추천 기술 조합 치트시트' },
+      {
+        type: 'table',
+        headers: ['만들고 싶은 것', 'AI에게 추천 요청할 기술 조합', '준비할 대표 도구'],
+        rows: [
+          ['간단한 게임·소개 페이지', '단일 HTML/CSS/JS', '웹 브라우저만 있으면 OK'],
+          ['세련된 웹앱·대시보드', 'Vite + React + TypeScript', 'Node.js 설치 필요'],
+          ['로그인·DB가 있는 서비스', 'React/Next.js + Supabase 또는 Firebase', 'Node.js + 무료 클라우드 계정'],
+          ['PC 파일 정리·자동화 프로그램', 'Python 또는 Electron(React 기반)', 'Python 또는 Node.js'],
+          ['아이폰 전용 네이티브 앱', 'Swift + SwiftUI', 'Mac 컴퓨터 + Xcode 필수'],
+          ['아이폰+안드로이드 동시 출시 앱', 'React Native(Expo) 또는 Flutter', 'Node.js / Flutter SDK']
+        ]
+      }
+    ]
+  }
+];
