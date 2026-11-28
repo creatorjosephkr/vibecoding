@@ -466,9 +466,144 @@ select:focus-visible {
   background: linear-gradient(135deg, #ffffff 0%, #eff6ff 60%, #f5f3ff 100%);
   border: 1px solid var(--accent-border);
   border-radius: var(--radius-lg);
-  padding: 36px 32px;
+  padding: 32px;
   box-shadow: var(--shadow-sm);
   margin-bottom: 28px;
+}
+
+.hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.hero-main {
+  min-width: 0;
+}
+
+.hero-qr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.hero-qr-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  border: 1px solid var(--border-default);
+}
+
+.hero-qr-box:hover {
+  border-color: var(--accent-border);
+}
+
+.hero-qr-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-qr-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--font-xs);
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.hero-qr-caption {
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.hero-qr-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.qr-mini-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border-default);
+  background: var(--bg-subtle);
+  color: var(--text-heading);
+  font-size: var(--font-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.qr-mini-btn:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.qr-modal-panel {
+  width: 100%;
+  max-width: 400px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-lg);
+  padding: 20px;
+  text-align: center;
+}
+
+.qr-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.qr-modal-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-base);
+  font-weight: 800;
+  color: var(--text-heading);
+}
+
+.qr-modal-box {
+  display: inline-flex;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-default);
+  margin-bottom: 12px;
+}
+
+.qr-modal-url {
+  font-family: var(--font-mono);
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  word-break: break-all;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
 }
 
 .hero-eyebrow {
@@ -506,7 +641,6 @@ select:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 24px;
 }
 
 .btn-primary {
@@ -1671,6 +1805,11 @@ select:focus-visible {
     font-size: var(--font-2xl);
   }
 
+  .hero-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
   .hero-stats-grid,
   .quick-labs-grid,
   .roadmap-lessons-grid,
@@ -1680,7 +1819,7 @@ select:focus-visible {
   .glossary-grid,
   .md-split,
   .prev-next-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .brand-sub,
@@ -1721,5 +1860,36 @@ select:focus-visible {
 
   .progress-pill {
     padding: 6px 10px;
+  }
+
+  .hero-qr-card {
+    flex-direction: row;
+    text-align: left;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 12px;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-qr-box {
+    padding: 6px;
+    flex-shrink: 0;
+  }
+
+  .hero-qr-box svg {
+    width: 92px;
+    height: 92px;
+  }
+
+  .hero-qr-info {
+    align-items: flex-start;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .hero-qr-actions {
+    flex-wrap: wrap;
   }
 }

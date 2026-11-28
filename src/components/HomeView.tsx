@@ -1,5 +1,20 @@
-import { ArrowRight, CheckCircle2, Circle, Code2, PlayCircle } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import {
+  ArrowRight,
+  Check,
+  CheckCircle2,
+  Circle,
+  Code2,
+  Copy,
+  Maximize2,
+  PlayCircle,
+  Smartphone,
+  X
+} from 'lucide-react';
+import { QRCodeSVG } from 'qrcode.react';
 import { ALL_LESSONS, PARTS } from '../data/curriculum';
+
+const SITE_URL = 'https://creatorjosephkr.github.io/vibecoding/';
 
 interface HomeViewProps {
   completedIds: string[];
@@ -34,49 +49,119 @@ const QUICK_LABS = [
 ];
 
 export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
+  const [qrModalOpen, setQrModalOpen] = useState(false);
+  const [copiedUrl, setCopiedUrl] = useState(false);
+
   const completedSet = new Set(completedIds);
   const nextLesson =
     ALL_LESSONS.find((l) => !completedSet.has(l.id)) ?? ALL_LESSONS[0];
 
+  useEffect(() => {
+    if (!qrModalOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setQrModalOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [qrModalOpen]);
+
+  const handleCopyUrl = async () => {
+    try {
+      await navigator.clipboard.writeText(SITE_URL);
+      setCopiedUrl(true);
+      setTimeout(() => setCopiedUrl(false), 1800);
+    } catch {
+      setCopiedUrl(false);
+    }
+  };
+
   return (
     <div>
       <section className="hero-card">
-        <div className="hero-eyebrow">
-          <Code2 size={15} />
-          <span>완전 초보자를 위한 밝은 테마 학습 사이트</span>
-        </div>
-        <h1 className="hero-title">
-          코드를 외우지 않고
-          <br />
-          AI와 대화하며 앱을 만드는 바이브 코딩
-        </h1>
-        <p className="hero-desc">
-          ChatGPT로 만드는 첫 HTML 미니게임부터 Google Antigravity 설치·Google AI Pro
-          가입·모델 활용, 그리고 GitHub 웹페이지 공개와 애플·MS 개발자 인증서 및 배포까지
-          초보자 눈높이에서 순서대로 안내합니다.
-        </p>
+        <div className="hero-top">
+          <div className="hero-main">
+            <div className="hero-eyebrow">
+              <Code2 size={15} />
+              <span>완전 초보자를 위한 밝은 테마 학습 사이트</span>
+            </div>
+            <h1 className="hero-title">
+              코드를 외우지 않고
+              <br />
+              AI와 대화하며 앱을 만드는 바이브 코딩
+            </h1>
+            <p className="hero-desc">
+              ChatGPT로 만드는 첫 HTML 미니게임부터 Google Antigravity 설치·Google AI Pro
+              가입·모델 활용, 그리고 GitHub 웹페이지 공개와 애플·MS 개발자 인증서 및 배포까지
+              초보자 눈높이에서 순서대로 안내합니다.
+            </p>
 
-        <div className="hero-cta-row">
-          <button
-            type="button"
-            className="btn-primary"
-            onClick={() => onSelectLesson(ALL_LESSONS[0].id)}
-          >
-            <PlayCircle size={18} />
-            <span>1강부터 차근차근 시작하기</span>
-          </button>
-          <button
-            type="button"
-            className="btn-secondary"
-            onClick={() => onSelectLesson(nextLesson.id)}
-          >
-            <span>
-              {completedIds.length > 0
-                ? `이어서 학습하기 (${nextLesson.number}강)`
-                : '2강 HTML 게임 체험 바로가기'}
-            </span>
-            <ArrowRight size={17} />
-          </button>
+            <div className="hero-cta-row">
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={() => onSelectLesson(ALL_LESSONS[0].id)}
+              >
+                <PlayCircle size={18} />
+                <span>1강부터 차근차근 시작하기</span>
+              </button>
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={() => onSelectLesson(nextLesson.id)}
+              >
+                <span>
+                  {completedIds.length > 0
+                    ? `이어서 학습하기 (${nextLesson.number}강)`
+                    : '2강 HTML 게임 체험 바로가기'}
+                </span>
+                <ArrowRight size={17} />
+              </button>
+            </div>
+          </div>
+
+          <div className="hero-qr-card" aria-label="모바일 접속 QR 코드">
+            <button
+              type="button"
+              className="hero-qr-box"
+              onClick={() => setQrModalOpen(true)}
+              aria-label="모바일 접속 QR 코드 크게 보기"
+              title="클릭하면 크게 볼 수 있습니다"
+            >
+              <QRCodeSVG
+                value={SITE_URL}
+                size={124}
+                level="M"
+                bgColor="#ffffff"
+                fgColor="#0f172a"
+              />
+            </button>
+
+            <div className="hero-qr-info">
+              <div className="hero-qr-label">
+                <Smartphone size={14} />
+                <span>모바일로 바로 접속</span>
+              </div>
+              <p className="hero-qr-caption">카메라로 QR을 비춰보세요</p>
+              <div className="hero-qr-actions">
+                <button
+                  type="button"
+                  className="qr-mini-btn"
+                  onClick={() => setQrModalOpen(true)}
+                >
+                  <Maximize2 size={13} />
+                  <span>크게 보기</span>
+                </button>
+                <button
+                  type="button"
+                  className="qr-mini-btn"
+                  onClick={handleCopyUrl}
+                >
+                  {copiedUrl ? <Check size={13} /> : <Copy size={13} />}
+                  <span>{copiedUrl ? '복사됨!' : '주소 복사'}</span>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div className="hero-stats-grid">
@@ -176,6 +261,54 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
           })}
         </div>
       </section>
+
+      {qrModalOpen && (
+        <div
+          className="modal-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label="모바일 접속 QR 코드 확대"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setQrModalOpen(false);
+          }}
+        >
+          <div className="qr-modal-panel">
+            <div className="qr-modal-header">
+              <div className="qr-modal-title">
+                <Smartphone size={18} color="#2563eb" />
+                <span>스마트폰으로 스캔해서 접속하기</span>
+              </div>
+              <button
+                type="button"
+                className="copy-btn"
+                onClick={() => setQrModalOpen(false)}
+                aria-label="QR 창 닫기"
+              >
+                <X size={15} />
+                <span>닫기</span>
+              </button>
+            </div>
+
+            <div className="qr-modal-box">
+              <QRCodeSVG
+                value={SITE_URL}
+                size={260}
+                level="M"
+                bgColor="#ffffff"
+                fgColor="#0f172a"
+              />
+            </div>
+
+            <div className="qr-modal-url">{SITE_URL}</div>
+            <div style={{ display: 'flex', justifyContent: 'center', marginTop: '12px' }}>
+              <button type="button" className="btn-primary" onClick={handleCopyUrl}>
+                {copiedUrl ? <Check size={16} /> : <Copy size={16} />}
+                <span>{copiedUrl ? '주소가 복사되었습니다!' : '사이트 주소 복사하기'}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
