@@ -2018,6 +2018,34 @@ select:focus-visible {
   text-decoration: underline;
 }
 
+/* Sentence-style explanatory prose alignment */
+.hero-desc,
+.essential-guide-banner,
+.webtoon-caption,
+.quick-lab-desc,
+.roadmap-part-desc,
+.roadmap-lesson-sub,
+.lesson-summary,
+.goals-list li,
+.block-paragraph,
+.callout-body,
+.comparison-list li,
+.step-desc,
+.step-tip,
+.info-card-desc,
+.checklist-item span,
+.lesson-figcaption > span,
+.game-stage-desc span,
+.glossary-def,
+.glossary-analogy,
+.search-result-sub,
+.recommender-result p,
+.recommender-result li {
+  text-align: justify;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .mobile-menu-btn {
