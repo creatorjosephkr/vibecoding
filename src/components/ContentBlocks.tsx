@@ -336,6 +336,57 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                 </figcaption>
               </figure>
             );
+
+          case 'imageGrid':
+            return (
+              <div key={index} className="lesson-image-grid">
+                {block.items.map((item, gIdx) => (
+                  <figure key={gIdx} className="lesson-figure lesson-grid-figure">
+                    {item.badge && (
+                      <div className="lesson-grid-badge-row">
+                        <span className="lesson-grid-badge">{item.badge}</span>
+                      </div>
+                    )}
+                    <button
+                      type="button"
+                      className="lesson-figure-btn lesson-grid-stage"
+                      onClick={() =>
+                        setZoomImage({
+                          src: item.src,
+                          alt: item.alt,
+                          caption: item.caption,
+                          url: item.url
+                        })
+                      }
+                      aria-label={`${item.alt} 크게 보기`}
+                      title="클릭하면 큰 화면으로 볼 수 있습니다"
+                    >
+                      <img src={item.src} alt={item.alt} loading="lazy" />
+                    </button>
+                    <figcaption className="lesson-figcaption">
+                      <span className="lesson-figcaption-text">{item.caption}</span>
+                      <div className="lesson-fig-actions">
+                        <button
+                          type="button"
+                          className="qr-mini-btn"
+                          onClick={() =>
+                            setZoomImage({
+                              src: item.src,
+                              alt: item.alt,
+                              caption: item.caption,
+                              url: item.url
+                            })
+                          }
+                        >
+                          <Maximize2 size={13} />
+                          <span>크게 보기</span>
+                        </button>
+                      </div>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            );
         }
       })}
 

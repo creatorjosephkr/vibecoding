@@ -161,6 +161,25 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         ]
       },
       {
+        type: 'imageGrid',
+        items: [
+          {
+            badge: '넓은 화면 (데스크톱 · 1280px)',
+            src: './images/part3-23-portfolio-desktop.png',
+            alt: '크리에이터 요셉 인스타그램 포트폴리오 PC 넓은 화면 스크린샷',
+            caption: '넓은 PC 화면에서 벤토 그리드와 아카이브 카드가 시원하게 펼쳐지는 모습 (클릭하면 크게 보기)',
+            url: 'https://creatorjosephkr.github.io/portfolio/'
+          },
+          {
+            badge: '좁은 화면 (모바일 · 390px)',
+            src: './images/part3-23-portfolio-mobile.png',
+            alt: '크리에이터 요셉 인스타그램 포트폴리오 스마트폰 좁은 화면 스크린샷',
+            caption: '스마트폰 좁은 화면에 맞춰 세로로 알맞게 정렬된 반응형 레이아웃 (클릭하면 크게 보기)',
+            url: 'https://creatorjosephkr.github.io/portfolio/'
+          }
+        ]
+      },
+      {
         type: 'diagram',
         caption: '인스타그램 계정 하나로 포트폴리오 웹사이트를 완성하는 4단계 흐름',
         nodes: [

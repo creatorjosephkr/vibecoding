@@ -64,6 +64,16 @@ export type ContentBlock =
       url?: string;
     }
   | {
+      type: 'imageGrid';
+      items: {
+        badge?: string;
+        src: string;
+        alt: string;
+        caption: string;
+        url?: string;
+      }[];
+    }
+  | {
       type: 'links';
       items: {
         badge?: string;
