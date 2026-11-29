@@ -21,7 +21,7 @@ export function Sidebar({
   onSelectHome,
   onSelectLesson
 }: SidebarProps) {
-  const [collapsedParts, setCollapsedParts] = useState<Record<string, boolean>>({});
+  const [expandedParts, setExpandedParts] = useState<Record<string, boolean>>({});
   const completedSet = new Set(completedIds);
   const essentialLessons = ALL_LESSONS.filter((l) => l.isEssential);
   const activePool = essentialOnly ? essentialLessons : ALL_LESSONS;
@@ -32,7 +32,7 @@ export function Sidebar({
   const pct = poolTotal > 0 ? Math.round((poolCompleted / poolTotal) * 100) : 0;
 
   const togglePart = (partId: string) => {
-    setCollapsedParts((prev) => ({ ...prev, [partId]: !prev[partId] }));
+    setExpandedParts((prev) => ({ ...prev, [partId]: !prev[partId] }));
   };
 
   return (
@@ -74,7 +74,7 @@ export function Sidebar({
           (l) => l.partId === part.id && (!essentialOnly || l.isEssential)
         );
         if (lessons.length === 0) return null;
-        const isCollapsed = Boolean(collapsedParts[part.id]);
+        const isCollapsed = !expandedParts[part.id];
 
         return (
           <div key={part.id} className="part-group">
