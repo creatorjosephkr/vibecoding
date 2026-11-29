@@ -240,6 +240,13 @@ export const GLOSSARY_ITEMS: GlossaryItem[] = [
     analogy: '인테리어와 조리 연습을 마친 가게의 문을 열고 손님을 맞이하는 그랜드 오픈이에요.'
   },
   {
+    term: '시맨틱 버저닝',
+    english: 'Semantic Versioning (SemVer)',
+    category: '버전·배포',
+    definition: '앱이나 라이브러리의 버전을 "Major.Minor.Patch"(예: 1.2.3) 세 자리 숫자로 표기해 변경 규모를 직관적으로 알리는 국제 표준 규칙.',
+    analogy: '가게 간판 옆에 적어두는 개정 번호예요. 첫째 자리는 전면 리모델링, 둘째 자리는 신메뉴 추가, 셋째 자리는 작은 오타·고장 수리를 뜻해요.'
+  },
+  {
     term: '도메인 / 호스팅',
     english: 'Domain / Hosting',
     category: '버전·배포',

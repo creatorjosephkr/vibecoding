@@ -56,22 +56,22 @@ const QUICK_LABS = [
     lessonId: '11-markdown'
   },
   {
-    tag: '18강 추천기',
+    tag: '19강 추천기',
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
-    lessonId: '18-antigravity-models'
+    lessonId: '19-antigravity-models'
   },
   {
-    tag: '31강 모션 스튜디오',
+    tag: '32강 모션 스튜디오',
     title: '음성·로고 모션그래픽 체험 & 녹화',
     desc: '예시 음성에 맞춰 글자가 움직이는 타이포그래피와 회사 로고 5초 인트로를 직접 체험하고 녹화하세요.',
-    lessonId: '31-practice-motion-graphics'
+    lessonId: '32-practice-motion-graphics'
   },
   {
-    tag: '41강 배포 길잡이',
+    tag: '42강 배포 길잡이',
     title: '내 앱 종류별 최적 배포 경로 찾기',
     desc: '정적 웹·React 앱·데스크톱·모바일 앱 중 내 프로젝트에 딱 맞는 무료·유료 배포 순서를 안내합니다.',
-    lessonId: '41-build-and-deploy'
+    lessonId: '42-build-and-deploy'
   }
 ];
 

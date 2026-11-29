@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3_PROJECTS: Lesson[] = [
   {
-    id: '22-practice-webpage',
-    number: '22',
+    id: '23-practice-webpage',
+    number: '23',
     partId: 'part-3',
     title: '앱 제작 실전.1: 나만의 웹페이지 만들기',
     summary:
@@ -14,7 +14,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     goals: [
       '별도의 패키지 설치 없이 바로 열리는 정적 웹페이지 구조를 이해합니다.',
       '안티그래비티에게 프로필·SNS 링크·문의 버튼이 담긴 웹페이지를 제작 요청할 수 있습니다.',
-      '만든 index.html 파일을 이후 GitHub Pages(34강)로 바로 공개할 준비를 마칩니다.'
+      '만든 index.html 파일을 이후 GitHub Pages(35강)로 바로 공개할 준비를 마칩니다.'
     ],
     blocks: [
       {
@@ -77,7 +77,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             tag: '공개 방법',
             title: 'GitHub Pages 무료 호스팅',
-            description: 'Part 4(34강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
+            description: 'Part 4(35강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
           }
         ]
       },
@@ -88,7 +88,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           { title: '1. 기획 요청', sub: '프로필·링크 목록 정리' },
           { title: '2. 파일 생성', sub: 'index.html · style.css 작성' },
           { title: '3. 반응형 점검', sub: 'PC·모바일 화면 확인' },
-          { title: '4. 무료 공개', sub: '34강 GitHub Pages 게시' }
+          { title: '4. 무료 공개', sub: '35강 GitHub Pages 게시' }
         ]
       },
       { type: 'heading', level: 2, text: '2. 안티그래비티로 5단계 따라하기' },
@@ -152,8 +152,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '23-practice-instagram-portfolio',
-    number: '23',
+    id: '24-practice-instagram-portfolio',
+    number: '24',
     partId: 'part-3',
     title: '앱 제작 실전.2: 인스타그램 포트폴리오 만들기',
     summary:
@@ -164,7 +164,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     goals: [
       '실제 인스타그램 계정을 바탕으로 완성된 라이브 포트폴리오 웹페이지 사례를 직접 비교해 봅니다.',
       '단 한 줄의 핵심 프롬프트로 내 콘텐츠 분위기에 맞는 다이나믹한 포트폴리오를 생성할 수 있습니다.',
-      '완성한 포트폴리오를 Part 4(34강 GitHub Pages)로 무료 공개하고 SNS 프로필 링크에 연결할 수 있습니다.'
+      '완성한 포트폴리오를 Part 4(35강 GitHub Pages)로 무료 공개하고 SNS 프로필 링크에 연결할 수 있습니다.'
     ],
     blocks: [
       {
@@ -176,7 +176,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       { type: 'heading', level: 2, text: '1. 원본 인스타그램 vs 바이브 코딩으로 완성된 포트폴리오 비교하기' },
       {
         type: 'paragraph',
-        text: '22강에서 정적 명함 웹페이지를 만들어 봤다면, 이번에는 실제 운영 중인 인스타그램 계정의 감성과 사진을 그대로 녹여낸 "다이나믹 포트폴리오 웹페이지"를 만들어 봅시다. 아래 두 링크를 차례로 열어보면 평범한 SNS 피드가 어떻게 인터랙티브한 포트폴리오 사이트로 변신하는지 한눈에 확인할 수 있습니다.'
+        text: '23강에서 정적 명함 웹페이지를 만들어 봤다면, 이번에는 실제 운영 중인 인스타그램 계정의 감성과 사진을 그대로 녹여낸 "다이나믹 포트폴리오 웹페이지"를 만들어 봅시다. 아래 두 링크를 차례로 열어보면 평범한 SNS 피드가 어떻게 인터랙티브한 포트폴리오 사이트로 변신하는지 한눈에 확인할 수 있습니다.'
       },
       {
         type: 'links',
@@ -224,7 +224,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           { title: '1. 인스타 주소 준비', sub: '내 인스타그램 URL 복사' },
           { title: '2. 한 줄 프롬프트', sub: '주소 + 다이나믹 포트폴리오 요청' },
           { title: '3. 모션·카드 다듬기', sub: '스크롤 효과·갤러리·연락처 보완' },
-          { title: '4. GitHub Pages 공개', sub: '34강 방법으로 인스타 프로필 등록' }
+          { title: '4. GitHub Pages 공개', sub: '35강 방법으로 인스타 프로필 등록' }
         ]
       },
       { type: 'heading', level: 2, text: '2. 실제로 사용한 핵심 프롬프트 & 따라하기' },
@@ -263,7 +263,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             title: '4단계: GitHub Pages로 올리고 내 인스타 프로필 링크에 달기',
             description:
-              '완성된 페이지를 Part 4(34강 GitHub Pages)에 따라 공개한 뒤, 발급된 `https://내아이디.github.io/portfolio/` 주소를 내 인스타그램 "프로필 편집 → 링크"에 등록하면 완성입니다!'
+              '완성된 페이지를 Part 4(35강 GitHub Pages)에 따라 공개한 뒤, 발급된 `https://내아이디.github.io/portfolio/` 주소를 내 인스타그램 "프로필 편집 → 링크"에 등록하면 완성입니다!'
           }
         ]
       },
@@ -292,8 +292,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '24-practice-webapp',
-    number: '24',
+    id: '25-practice-webapp',
+    number: '25',
     partId: 'part-3',
     title: '앱 제작 실전.3: 웹앱 (Web App) 만들기',
     summary:
@@ -398,8 +398,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '25-practice-pwa',
-    number: '25',
+    id: '26-practice-pwa',
+    number: '26',
     partId: 'part-3',
     title: '앱 제작 실전.4: PWA (프로그레시브 웹앱) 만들기',
     summary:
@@ -449,7 +449,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             title: 'HTTPS로 배포 후 내 스마트폰 홈 화면에 설치하기',
             description:
-              'Vercel이나 GitHub Pages(34강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
+              'Vercel이나 GitHub Pages(35강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
           }
         ]
       },
@@ -481,8 +481,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '26-practice-desktop',
-    number: '26',
+    id: '27-practice-desktop',
+    number: '27',
     partId: 'part-3',
     title: '앱 제작 실전.5: 데스크톱 앱 (Desktop) 만들기',
     summary:
@@ -560,13 +560,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '다른 사람에게 배포할 때는 인증서가 필요해요',
-        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 40강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 41강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
       }
     ]
   },
   {
-    id: '27-practice-native',
-    number: '27',
+    id: '28-practice-native',
+    number: '28',
     partId: 'part-3',
     title: '앱 제작 실전.6: 네이티브 앱 (Native) 만들기',
     summary:
@@ -651,8 +651,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '28-practice-crossplatform',
-    number: '28',
+    id: '29-practice-crossplatform',
+    number: '29',
     partId: 'part-3',
     title: '앱 제작 실전.7: 크로스플랫폼 앱 만들기',
     summary:
@@ -726,13 +726,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '앱스토어 정식 파일로 만들고 싶을 때는?',
-        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 29~30강 AI API 실전과 31강 모션그래픽, 그리고 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
+        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 30~31강 AI API 실전과 32강 모션그래픽, 그리고 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
       }
     ]
   },
   {
-    id: '29-practice-gemini-api',
-    number: '29',
+    id: '30-practice-gemini-api',
+    number: '30',
     partId: 'part-3',
     title: '앱 제작 실전.8: Google AI Studio API Key로 제미나이·나노바나나·영상 생성 앱 만들기',
     summary:
@@ -835,8 +835,8 @@ const imgRes = await ai.interactions.create({
     ]
   },
   {
-    id: '30-practice-kexaone-chatbot',
-    number: '30',
+    id: '31-practice-kexaone-chatbot',
+    number: '31',
     partId: 'part-3',
     title: '앱 제작 실전.9: K-EXAONE(국내 AI) API Key로 한국어 챗봇 만들기',
     summary:
@@ -915,8 +915,8 @@ EXAONE_MODEL="k-exaone_v2.5"`
     ]
   },
   {
-    id: '31-practice-motion-graphics',
-    number: '31',
+    id: '32-practice-motion-graphics',
+    number: '32',
     partId: 'part-3',
     title: '앱 제작 실전.10: 모션그래픽(Motion Graphics) 만들기',
     summary:
@@ -1089,7 +1089,7 @@ EXAONE_MODEL="k-exaone_v2.5"`
       { type: 'heading', level: 2, text: '4. 모션그래픽 제작 시 안티그래비티 모델별 특성 & 추천 모델' },
       {
         type: 'paragraph',
-        text: '모션그래픽은 단순한 기능 구현을 넘어 "세련된 색감·타이포그래피 감각"과 "초 단위 애니메이션 물리 계산(이징·파티클·오디오 싱크)"이 동시에 필요합니다. 18강에서 배운 안티그래비티 지원 모델 중 모션그래픽 작업에 어떤 모델이 잘 맞는지 비교해 보고 상황에 맞게 골라 보세요.'
+        text: '모션그래픽은 단순한 기능 구현을 넘어 "세련된 색감·타이포그래피 감각"과 "초 단위 애니메이션 물리 계산(이징·파티클·오디오 싱크)"이 동시에 필요합니다. 19강에서 배운 안티그래비티 지원 모델 중 모션그래픽 작업에 어떤 모델이 잘 맞는지 비교해 보고 상황에 맞게 골라 보세요.'
       },
       {
         type: 'table',

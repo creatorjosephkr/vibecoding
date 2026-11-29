@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_6: Lesson[] = [
   {
-    id: '40-developer-certificates',
-    number: '40',
+    id: '41-developer-certificates',
+    number: '41',
     partId: 'part-6',
     title: '개발자 등록 및 인증서 발급 방법 알아보기 (애플, 마이크로소프트)',
     summary:
@@ -82,8 +82,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '41-build-and-deploy',
-    number: '41',
+    id: '42-build-and-deploy',
+    number: '42',
     partId: 'part-6',
     title: '빌드(Build) 후 배포(Deploy) 방법 총정리',
     summary:
@@ -127,8 +127,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '42-debugging-guide',
-    number: '42',
+    id: '43-debugging-guide',
+    number: '43',
     partId: 'part-6',
     title: '[보충] 에러가 났을 때 당황하지 않는 디버깅 노하우',
     summary:
@@ -195,8 +195,8 @@ export const LESSONS_PART_6: Lesson[] = [
     ]
   },
   {
-    id: '43-security-cost-license',
-    number: '43',
+    id: '44-security-cost-license',
+    number: '44',
     partId: 'part-6',
     title: '[보충] 보안 · API 키 · 비용 · 저작권 기초 가이드',
     summary:
@@ -233,7 +233,7 @@ export const LESSONS_PART_6: Lesson[] = [
             tag: '안티그래비티 설정',
             title: 'Credit Overages 확인',
             description:
-              '16강에서 배운 것처럼 안티그래비티의 AI Credit Overages 설정을 "Never"로 두면 할당량이 찼을 때 자동으로 유료 크레딧이 결제되는 것을 막을 수 있습니다.'
+              '17강에서 배운 것처럼 안티그래비티의 AI Credit Overages 설정을 "Never"로 두면 할당량이 찼을 때 자동으로 유료 크레딧이 결제되는 것을 막을 수 있습니다.'
           },
           {
             tag: '로그인·요청 제한',
@@ -250,15 +250,15 @@ export const LESSONS_PART_6: Lesson[] = [
         items: [
           '웹폰트(예: Pretendard, Google Fonts)와 아이콘(예: Lucide)은 상업적 이용이 허용된 무료 라이선스인지 확인했나요?',
           '다른 사이트의 사진이나 캐릭터 이미지를 무단 복사하지 않고 직접 만들었거나 무료 저작권 이미지를 썼나요?',
-          '사용자 이름·이메일 같은 개인정보를 저장한다면 꼭 필요한 최소 정보만 받고, 보안 규칙(HTTPS, DB 접근 권한) 설정과 44강에서 배울 개인정보처리방침 고지를 준비했나요?',
+          '사용자 이름·이메일 같은 개인정보를 저장한다면 꼭 필요한 최소 정보만 받고, 보안 규칙(HTTPS, DB 접근 권한) 설정과 45강에서 배울 개인정보처리방침 고지를 준비했나요?',
           'GitHub에 올리기 전 .env 파일이나 테스트용 개인 정보가 포함되지 않았는지 마지막으로 확인했나요?'
         ]
       }
     ]
   },
   {
-    id: '44-privacy-policy',
-    number: '44',
+    id: '45-privacy-policy',
+    number: '45',
     partId: 'part-6',
     title: '앱·웹 배포 필수! 개인정보처리방침 작성 및 고지 방법',
     summary:
@@ -385,7 +385,7 @@ export const LESSONS_PART_6: Lesson[] = [
       {
         type: 'callout',
         variant: 'mission',
-        title: '축하합니다! 모든 바이브 코딩 입문 과정(총 44강)을 완주했습니다',
+        title: '축하합니다! 모든 바이브 코딩 입문 과정(총 45강)을 완주했습니다',
         text: '이제 여러분은 아이디어를 프롬프트로 바꾸고, Antigravity로 앱을 만들고, GitHub에 저장해 세상에 배포하며 보안과 개인정보처리방침 고지까지 챙기는 전체 흐름을 모두 알게 되었습니다. 가장 작은 아이디어 하나를 골라 오늘 바로 첫 번째 프로젝트를 시작해 보세요!'
       }
     ]
