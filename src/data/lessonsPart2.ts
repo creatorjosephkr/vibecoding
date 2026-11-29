@@ -151,7 +151,7 @@ export const LESSONS_PART_2: Lesson[] = [
     id: '10-api-key-guide',
     number: '10',
     partId: 'part-2',
-    title: 'API Key(API 키) 완벽 이해하기 (개념 · 발급 · 무료/유료 · 보안)',
+    title: 'API Key 이해하기',
     summary:
       '내 앱 안에서 Gemini, 나노 바나나, K-EXAONE이나 공공데이터를 직접 불러오려면 꼭 필요한 "API Key"의 뜻과 무료·유료 차이, 안전한 보관법을 쉽게 배웁니다.',
     readingTime: '8분',
