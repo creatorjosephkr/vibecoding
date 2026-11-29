@@ -908,7 +908,49 @@ EXAONE_MODEL="k-exaone_v2.5"`
         title: '심화 팁: 유튜브·인스타 릴스용 고화질 MP4가 필요하다면?',
         text: '브라우저에서 저장한 .webm 영상은 크롬·유튜브에 바로 올릴 수 있으며, 스마트폰이나 편집기용 .mp4 파일이 필요하면 무료 도구 FFmpeg(ffmpeg -i input.webm -c:v libx264 -c:a aac output.mp4)로 1초 만에 변환할 수 있습니다. 더 나아가 React 코드로 4K 60fps MP4 영상을 렌더링하고 싶다면 안티그래비티에게 "Remotion 프로젝트로 이 모션그래픽을 옮겨줘"라고 요청해 보세요!'
       },
-      { type: 'heading', level: 2, text: '4. 실전 과제: 나만의 모션그래픽 완성하기!' },
+      { type: 'heading', level: 2, text: '4. 모션그래픽 제작 시 안티그래비티 모델별 특성 & 추천 모델' },
+      {
+        type: 'paragraph',
+        text: '모션그래픽은 단순한 기능 구현을 넘어 "세련된 색감·타이포그래피 감각"과 "초 단위 애니메이션 물리 계산(이징·파티클·오디오 싱크)"이 동시에 필요합니다. 18강에서 배운 안티그래비티 지원 모델 중 모션그래픽 작업에 어떤 모델이 잘 맞는지 비교해 보고 상황에 맞게 골라 보세요.'
+      },
+      {
+        type: 'table',
+        headers: ['모델 이름', '지원 요금제', '모션그래픽 제작 시 특성 & 추천 활용'],
+        rows: [
+          [
+            'Claude Opus 5.5 (thinking) ★연출 1순위',
+            'Pro(유료 비체험)·Ultra·Enterprise',
+            '타이포그래피 균형, 감각적인 색감, 섬세한 이징(Easing)·파티클·키네틱 연출 완성도가 매우 뛰어나 모션그래픽 제작 시 가장 많이 추천되는 모델입니다. 첫 뼈대와 핵심 연출을 한 번에 멋지게 뽑아낼 때 최고입니다.'
+          ],
+          [
+            'Claude Sonnet 5.5 (thinking)',
+            'Pro(유료 비체험)·Ultra·Enterprise',
+            'Opus의 세련된 디자인 감각을 유지하면서도 응답이 더 빠르고 할당량 부담이 적습니다. 새로운 연출 프리셋을 추가하거나 장면 디테일을 여러 번 다듬을 때 균형이 좋습니다.'
+          ],
+          [
+            'Gemini 4 Neon (Medium / High)',
+            'Pro(유료)·Ultra·Enterprise',
+            'Web Audio 주파수 분석, MediaRecorder 영상 녹화, Remotion 다중 씬 구성처럼 로직이 복잡하거나 파일이 길어질 때 512K 대형 컨텍스트로 오류 없이 구조를 잡아주는 데 강합니다.'
+          ],
+          [
+            'Orchestrator (자동 협업)',
+            'Pro(유료)·Ultra·Enterprise',
+            '플래너 모델이 전체 타임라인과 Canvas 구조를 설계하고 빠른 실행기가 코드 수정·빌드·테스트를 나눠 맡아, 할당량을 아끼면서도 안정적으로 모션그래픽 앱을 완성할 수 있습니다.'
+          ],
+          [
+            'Gemini 4 Hydrogen',
+            '모든 요금제 (Free·체험 포함)',
+            '무료 계정의 기본 모델입니다. 0원으로 모션그래픽을 처음 따라 해 보거나, 이미 완성된 연출에서 글자 크기·색상·재생 속도·문구만 빠르게 여러 번 바꿀 때 가장 효율적입니다.'
+          ]
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'info',
+        title: '실전 추천 조합: 디자인은 Claude Opus 5.5, 로직·미세 수정은 Gemini 4!',
+        text: '유료 Pro 이상 요금제를 쓰고 있다면 ① 처음 모션그래픽의 디자인 톤과 역동적인 애니메이션 연출을 뽑아낼 때는 "Claude Opus 5.5 (thinking)"로 시작하고, ② 오디오 싱크·영상 녹화 오류 등 복잡한 기능 구현은 "Gemini 4 Neon" 또는 "Orchestrator", ③ 문구·색상·속도 같은 가벼운 반복 수정은 "Gemini 4 Hydrogen"으로 전환하면 연출 퀄리티와 할당량 효율을 모두 잡을 수 있습니다. (무료 계정은 Hydrogen으로 단계를 잘게 나누어 요청해 보세요!)'
+      },
+      { type: 'heading', level: 2, text: '5. 실전 과제: 나만의 모션그래픽 완성하기!' },
       {
         type: 'callout',
         variant: 'mission',
