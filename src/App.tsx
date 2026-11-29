@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { ALL_LESSONS, getLessonById } from './data/curriculum';
+import { ALL_LESSONS, getLessonById, resolveLessonId } from './data/curriculum';
 import { Header } from './components/Header';
 import { Sidebar } from './components/Sidebar';
 import { HomeView } from './components/HomeView';
@@ -13,8 +13,13 @@ const BASE_TITLE = '크리에이터 요셉의 바이브 코딩 입문자 교실'
 function parseLessonIdFromHash(): string | null {
   const hash = window.location.hash;
   if (hash.startsWith('#lesson/')) {
-    const id = hash.slice('#lesson/'.length);
-    return getLessonById(id) ? id : null;
+    const rawId = hash.slice('#lesson/'.length);
+    const resolved = resolveLessonId(rawId);
+    if (!getLessonById(resolved)) return null;
+    if (resolved !== rawId) {
+      window.history.replaceState(null, '', `#lesson/${resolved}`);
+    }
+    return resolved;
   }
   return null;
 }
@@ -28,7 +33,17 @@ export function App() {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (!saved) return [];
       const parsed = JSON.parse(saved);
-      return Array.isArray(parsed) ? parsed : [];
+      if (!Array.isArray(parsed)) return [];
+      const validIds = new Set(ALL_LESSONS.map((l) => l.id));
+      const migrated = Array.from(
+        new Set(
+          parsed
+            .filter((item): item is string => typeof item === 'string')
+            .map((item) => resolveLessonId(item))
+            .filter((item) => validIds.has(item))
+        )
+      );
+      return migrated;
     } catch {
       return [];
     }

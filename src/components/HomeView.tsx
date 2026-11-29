@@ -32,46 +32,46 @@ const QUICK_LABS = [
     lessonId: '02-chatgpt-html-game'
   },
   {
-    tag: '05-1강 앱 쇼케이스',
+    tag: '6강 앱 쇼케이스',
     title: '크리에이터 요셉의 실전 앱 16선',
     desc: '바리스타 시험 웹앱부터 영상·음성·캡처·PDF·로스팅·AI 영상 제작 앱까지 실제 바이브 코딩 결과물을 둘러보세요.',
-    lessonId: '05-1-creator-apps'
+    lessonId: '06-creator-apps'
   },
   {
-    tag: '6강 용어 사전',
+    tag: '7강 용어 사전',
     title: '바이브 코딩 필수 용어 검색',
     desc: '프롬프트, 로컬호스트, API 키, 커밋, 빌드 등 헷갈리는 개발 용어를 쉬운 비유로 찾아보세요.',
-    lessonId: '06-glossary'
+    lessonId: '07-glossary'
   },
   {
-    tag: '7강 형태 추천기',
+    tag: '8강 형태 추천기',
     title: '내 아이디어에 맞는 앱 형태 찾기',
     desc: '웹앱·PWA·데스크톱·모바일 중 초보자가 가장 실패 없이 시작할 수 있는 형태를 진단해 줍니다.',
-    lessonId: '07-app-types'
+    lessonId: '08-app-types'
   },
   {
-    tag: '10강 실습장',
+    tag: '11강 실습장',
     title: '마크다운(Markdown) 실시간 연습장',
     desc: 'README나 AI 프롬프트 양식을 직접 적으면서 오른쪽 화면에 어떻게 변환되는지 바로 확인하세요.',
-    lessonId: '10-markdown'
+    lessonId: '11-markdown'
   },
   {
-    tag: '17강 추천기',
+    tag: '18강 추천기',
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
-    lessonId: '17-antigravity-models'
+    lessonId: '18-antigravity-models'
   },
   {
-    tag: '27-1강 모션 스튜디오',
+    tag: '29강 모션 스튜디오',
     title: '음성·로고 모션그래픽 체험 & 녹화',
     desc: '예시 음성에 맞춰 글자가 움직이는 타이포그래피와 회사 로고 5초 인트로를 직접 체험하고 녹화하세요.',
-    lessonId: '27-1-practice-motion-graphics'
+    lessonId: '29-practice-motion-graphics'
   },
   {
-    tag: '37강 배포 길잡이',
+    tag: '39강 배포 길잡이',
     title: '내 앱 종류별 최적 배포 경로 찾기',
     desc: '정적 웹·React 앱·데스크톱·모바일 앱 중 내 프로젝트에 딱 맞는 무료·유료 배포 순서를 안내합니다.',
-    lessonId: '37-build-and-deploy'
+    lessonId: '39-build-and-deploy'
   }
 ];
 

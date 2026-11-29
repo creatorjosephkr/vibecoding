@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_2: Lesson[] = [
   {
-    id: '06-glossary',
-    number: '06',
+    id: '07-glossary',
+    number: '07',
     partId: 'part-2',
     title: '바이브 코딩 관련 용어 알아보기',
     summary:
@@ -32,8 +32,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '07-app-types',
-    number: '07',
+    id: '08-app-types',
+    number: '08',
     partId: 'part-2',
     title: '앱 형태 이해하기 (웹앱, 데스크톱앱, 네이티브 앱 등)',
     summary:
@@ -68,8 +68,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '08-frontend-backend',
-    number: '08',
+    id: '09-frontend-backend',
+    number: '09',
     partId: 'part-2',
     title: '백엔드, 프론트엔드 이해하기',
     summary:
@@ -148,8 +148,8 @@ export const LESSONS_PART_2: Lesson[] = [
     ]
   },
   {
-    id: '09-api-key-guide',
-    number: '09',
+    id: '10-api-key-guide',
+    number: '10',
     partId: 'part-2',
     title: 'API Key(API 키) 완벽 이해하기 (개념 · 발급 · 무료/유료 · 보안)',
     summary:
@@ -165,7 +165,7 @@ export const LESSONS_PART_2: Lesson[] = [
       { type: 'heading', level: 2, text: '1. API Key란 무엇인가요?' },
       {
         type: 'paragraph',
-        text: '8강에서 API가 "주문을 전달하고 음식을 가져오는 웨이터"라고 배웠습니다. 그렇다면 API Key는 내 앱이 외부 서비스(구글 Gemini, LG K-EXAONE, 공공데이터포털 등)에 "나 정식으로 허락받은 사용자야!"라고 신원을 증명하는 비밀 출입증이자, 사용한 만큼 횟수·요금을 계산하는 카드 번호입니다.'
+        text: '9강에서 API가 "주문을 전달하고 음식을 가져오는 웨이터"라고 배웠습니다. 그렇다면 API Key는 내 앱이 외부 서비스(구글 Gemini, LG K-EXAONE, 공공데이터포털 등)에 "나 정식으로 허락받은 사용자야!"라고 신원을 증명하는 비밀 출입증이자, 사용한 만큼 횟수·요금을 계산하는 카드 번호입니다.'
       },
       {
         type: 'callout',
@@ -193,13 +193,13 @@ export const LESSONS_PART_2: Lesson[] = [
             tag: 'Google AI (제미나이 · 나노 바나나 · 영상)',
             title: 'Google AI Studio (aistudio.google.com)',
             description:
-              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (26강 실전 참고)'
+              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (27강 실전 참고)'
           },
           {
             tag: '국내 대표 AI',
             title: 'EXAONE API Platform · FriendliAI',
             description:
-              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (27강 실전 참고)'
+              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (28강 실전 참고)'
           },
           {
             tag: '무료 공공 정보',
@@ -256,8 +256,8 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '10-markdown',
-    number: '10',
+    id: '11-markdown',
+    number: '11',
     partId: 'part-2',
     title: '마크다운(Markdown) 이해하기',
     summary:
@@ -295,8 +295,8 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '11-tech-stack',
-    number: '11',
+    id: '12-tech-stack',
+    number: '12',
     partId: 'part-2',
     title: '앱 제작에 필요한 기술과 도구 (Swift, Electron, Node.js, Python 등)',
     summary:
@@ -399,8 +399,8 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '12-computer-basics',
-    number: '12',
+    id: '13-computer-basics',
+    number: '13',
     partId: 'part-2',
     title: '[입문 징검다리] 터미널 열기 · 폴더 경로 · 숨김 파일(.env) · JSON 읽기',
     summary:
@@ -510,8 +510,8 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     ]
   },
   {
-    id: '13-dev-tools-install',
-    number: '13',
+    id: '14-dev-tools-install',
+    number: '14',
     partId: 'part-2',
     title: '필수 개발 도구 설치 가이드 (Node.js, Python, Git 등)',
     summary:
@@ -539,7 +539,7 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
           ['Git', '필수', '내 코드 변경 이력 저장 및 GitHub 업로드·배포 연결', 'git-scm.com/downloads'],
           ['Google Chrome', '필수/권장', '개발자 도구(F12) 확인 및 Antigravity 브라우저 검증 연동', 'google.com/chrome'],
           ['VS Code', '선택', '안티그래비티 외에 가볍게 코드나 설정 파일을 열어볼 때 유용한 편집기', 'code.visualstudio.com'],
-          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(24강) 또는 스마트폰 QR 테스트(25강) 시에만 설치', '각 스토어 및 공식 사이트']
+          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(25강) 또는 스마트폰 QR 테스트(26강) 시에만 설치', '각 스토어 및 공식 사이트']
         ]
       },
       { type: 'heading', level: 2, text: '1. Node.js (LTS) 설치하기' },

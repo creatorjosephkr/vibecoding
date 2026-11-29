@@ -62,8 +62,54 @@ export const ALL_LESSONS: Lesson[] = [
   ...LESSONS_PART_6
 ];
 
+// Redirects old pre-renumbering hash URLs and saved localStorage progress IDs seamlessly
+export const LEGACY_LESSON_ID_MAP: Record<string, string> = {
+  '05-1-creator-apps': '06-creator-apps',
+  '06-glossary': '07-glossary',
+  '07-app-types': '08-app-types',
+  '08-frontend-backend': '09-frontend-backend',
+  '09-api-key-guide': '10-api-key-guide',
+  '10-markdown': '11-markdown',
+  '11-tech-stack': '12-tech-stack',
+  '12-computer-basics': '13-computer-basics',
+  '13-dev-tools-install': '14-dev-tools-install',
+  '14-antigravity-install': '15-antigravity-install',
+  '15-google-ai-pro': '16-google-ai-pro',
+  '16-antigravity-setup': '17-antigravity-setup',
+  '17-antigravity-models': '18-antigravity-models',
+  '18-virtual-environment': '19-virtual-environment',
+  '19-antigravity-first-app': '20-antigravity-first-app',
+  '20-practice-webpage': '21-practice-webpage',
+  '21-practice-webapp': '22-practice-webapp',
+  '22-practice-pwa': '23-practice-pwa',
+  '23-practice-desktop': '24-practice-desktop',
+  '24-practice-native': '25-practice-native',
+  '25-practice-crossplatform': '26-practice-crossplatform',
+  '26-practice-gemini-api': '27-practice-gemini-api',
+  '27-practice-kexaone-chatbot': '28-practice-kexaone-chatbot',
+  '27-1-practice-motion-graphics': '29-practice-motion-graphics',
+  '28-github-intro-signup': '30-github-intro-signup',
+  '29-github-repo-manage': '31-github-repo-manage',
+  '30-github-pages': '32-github-pages',
+  '31-mcp-definition': '33-mcp-definition',
+  '32-korean-free-mcp': '34-korean-free-mcp',
+  '33-mcp-how-to-use': '35-mcp-how-to-use',
+  '34-mcp-app-dev-basics': '36-mcp-app-dev-basics',
+  '35-mcp-app-dev-practice': '37-mcp-app-dev-practice',
+  '36-developer-certificates': '38-developer-certificates',
+  '37-build-and-deploy': '39-build-and-deploy',
+  '38-debugging-guide': '40-debugging-guide',
+  '39-security-cost-license': '41-security-cost-license',
+  '40-privacy-policy': '42-privacy-policy'
+};
+
+export function resolveLessonId(id: string): string {
+  return LEGACY_LESSON_ID_MAP[id] ?? id;
+}
+
 export function getLessonById(id: string): Lesson | undefined {
-  return ALL_LESSONS.find((lesson) => lesson.id === id);
+  const resolved = resolveLessonId(id);
+  return ALL_LESSONS.find((lesson) => lesson.id === resolved);
 }
 
 export function getPartById(id: string): PartInfo | undefined {
