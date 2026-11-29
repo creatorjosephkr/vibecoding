@@ -44,6 +44,12 @@ const QUICK_LABS = [
     lessonId: '06-glossary'
   },
   {
+    tag: '7강 형태 추천기',
+    title: '내 아이디어에 맞는 앱 형태 찾기',
+    desc: '웹앱·PWA·데스크톱·모바일 중 초보자가 가장 실패 없이 시작할 수 있는 형태를 진단해 줍니다.',
+    lessonId: '07-app-types'
+  },
+  {
     tag: '10강 실습장',
     title: '마크다운(Markdown) 실시간 연습장',
     desc: 'README나 AI 프롬프트 양식을 직접 적으면서 오른쪽 화면에 어떻게 변환되는지 바로 확인하세요.',
@@ -54,6 +60,12 @@ const QUICK_LABS = [
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
     lessonId: '17-antigravity-models'
+  },
+  {
+    tag: '27-1강 모션 스튜디오',
+    title: '음성·로고 모션그래픽 체험 & 녹화',
+    desc: '예시 음성에 맞춰 글자가 움직이는 타이포그래피와 회사 로고 5초 인트로를 직접 체험하고 녹화하세요.',
+    lessonId: '27-1-practice-motion-graphics'
   },
   {
     tag: '37강 배포 길잡이',
@@ -218,8 +230,8 @@ export function HomeView({
             </div>
           </div>
           <div className="hero-stat-box">
-            <div className="hero-stat-value">7종 인터랙티브 도구</div>
-            <div className="hero-stat-label">게임·앱 쇼케이스·용어사전·마크다운·모델·배포</div>
+            <div className="hero-stat-value">8종 인터랙티브 도구</div>
+            <div className="hero-stat-label">게임·앱 쇼케이스·모션그래픽·용어사전 등</div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">

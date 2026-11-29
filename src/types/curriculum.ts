@@ -5,7 +5,8 @@ export type InteractiveWidgetId =
   | 'app-type-chooser'
   | 'markdown-playground'
   | 'deploy-path-finder'
-  | 'creator-apps-showcase';
+  | 'creator-apps-showcase'
+  | 'motion-graphics-studio';
 
 export type ContentBlock =
   | { type: 'heading'; level: 2 | 3; text: string }

@@ -27,7 +27,7 @@ export const PARTS: PartInfo[] = [
     badge: 'Part 3',
     colorIndex: 3,
     title: '구글 안티그래비티 마스터',
-    description: '안티그래비티 설치·요금제·모델·가상환경 구축부터 웹·데스크톱·모바일 및 AI API(Gemini·K-EXAONE) 실전 앱 제작까지 익힙니다.'
+    description: '안티그래비티 설치·요금제·모델·가상환경 구축부터 웹·데스크톱·모바일·AI API(Gemini·K-EXAONE)·모션그래픽 실전 제작까지 익힙니다.'
   },
   {
     id: 'part-4',
