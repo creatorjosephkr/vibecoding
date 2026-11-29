@@ -1608,6 +1608,10 @@ select:focus-visible {
   gap: 14px;
 }
 
+.lesson-links-grid.is-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .lesson-link-card {
   display: flex;
   flex-direction: column;

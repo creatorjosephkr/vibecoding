@@ -257,7 +257,10 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
 
           case 'links':
             return (
-              <div key={index} className="lesson-links-grid">
+              <div
+                key={index}
+                className={`lesson-links-grid ${block.items.length === 1 ? 'is-single' : ''}`}
+              >
                 {block.items.map((item, lIdx) => (
                   <div
                     key={lIdx}

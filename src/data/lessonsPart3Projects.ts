@@ -23,6 +23,38 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         text: '첫 번째 실전 프로젝트는 인스타그램이나 명함에 주소 하나만 적어 공유할 수 있는 "나만의 링크트리(Link-in-Bio) & 자기소개 웹페이지"입니다. 서버나 Node.js 설치 없이 index.html과 style.css만으로 만들어서 어떤 컴퓨터에서나 1초 만에 열리고, 깃허브에 올리기도 가장 쉽습니다.'
       },
       {
+        type: 'links',
+        items: [
+          {
+            badge: '완성 샘플 디지털 명함',
+            title: '크리에이터 요셉 디지털 명함 (실제 완성 예시)',
+            description: 'https://creatorjosephkr.github.io/digital-namecard/',
+            url: 'https://creatorjosephkr.github.io/digital-namecard/',
+            buttonLabel: '샘플 디지털 명함 바로 열기',
+            highlight: true
+          }
+        ]
+      },
+      {
+        type: 'imageGrid',
+        items: [
+          {
+            badge: '넓은 화면 (데스크톱 · 1280px)',
+            src: './images/part3-22-namecard-desktop.png',
+            alt: '크리에이터 요셉 디지털 명함 PC 넓은 화면 스크린샷',
+            caption: '넓은 PC 화면에서 2열 링크 카드와 이메일 복사 영역이 깔끔하게 정돈된 모습 (클릭하면 크게 보기)',
+            url: 'https://creatorjosephkr.github.io/digital-namecard/'
+          },
+          {
+            badge: '좁은 화면 (모바일 · 390px)',
+            src: './images/part3-22-namecard-mobile.png',
+            alt: '크리에이터 요셉 디지털 명함 스마트폰 좁은 화면 스크린샷',
+            caption: '스마트폰으로 명함 QR·주소를 열었을 때 1열 카드로 보기 좋게 바뀐 모바일 화면 (클릭하면 크게 보기)',
+            url: 'https://creatorjosephkr.github.io/digital-namecard/'
+          }
+        ]
+      },
+      {
         type: 'cards',
         columns: 3,
         items: [
