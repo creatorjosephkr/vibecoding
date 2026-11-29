@@ -513,7 +513,7 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     id: '14-dev-tools-install',
     number: '14',
     partId: 'part-2',
-    title: '필수 개발 도구 설치 가이드 (Node.js, Python, Git 등)',
+    title: '필수 개발 도구 설치 하기',
     summary:
       '본격적인 안티그래비티 실습에 들어가기 전, 내 컴퓨터에 꼭 깔아두어야 할 Node.js·Python·Git·Chrome 등 기본 개발 도구를 공식 사이트 화면과 함께 차근차근 설치합니다.',
     readingTime: '10분',
