@@ -65,7 +65,9 @@ function renderInteractive(widgetId: InteractiveWidgetId) {
     case 'creator-apps-showcase':
       return <CreatorAppsShowcase />;
     case 'motion-graphics-studio':
-      return <MotionGraphicsPlayground />;
+      return <MotionGraphicsPlayground mode="voice" />;
+    case 'motion-logo-studio':
+      return <MotionGraphicsPlayground mode="logo" />;
   }
 }
 
