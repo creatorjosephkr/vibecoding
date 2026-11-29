@@ -14,7 +14,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     goals: [
       '별도의 패키지 설치 없이 바로 열리는 정적 웹페이지 구조를 이해합니다.',
       '안티그래비티에게 프로필·SNS 링크·문의 버튼이 담긴 웹페이지를 제작 요청할 수 있습니다.',
-      '만든 index.html 파일을 이후 GitHub Pages(33강)로 바로 공개할 준비를 마칩니다.'
+      '만든 index.html 파일을 이후 GitHub Pages(34강)로 바로 공개할 준비를 마칩니다.'
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 실전 프로젝트 주제: 나만의 디지털 명함 & 링크 모음 페이지' },
@@ -39,7 +39,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             tag: '공개 방법',
             title: 'GitHub Pages 무료 호스팅',
-            description: 'Part 4(33강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
+            description: 'Part 4(34강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
           }
         ]
       },
@@ -50,7 +50,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           { title: '1. 기획 요청', sub: '프로필·링크 목록 정리' },
           { title: '2. 파일 생성', sub: 'index.html · style.css 작성' },
           { title: '3. 반응형 점검', sub: 'PC·모바일 화면 확인' },
-          { title: '4. 무료 공개', sub: '33강 GitHub Pages 게시' }
+          { title: '4. 무료 공개', sub: '34강 GitHub Pages 게시' }
         ]
       },
       { type: 'heading', level: 2, text: '2. 안티그래비티로 5단계 따라하기' },
@@ -114,10 +114,131 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '23-practice-webapp',
+    id: '23-practice-instagram-portfolio',
     number: '23',
     partId: 'part-3',
-    title: '앱 제작 실전.2: 웹앱 (Web App) 만들기',
+    title: '앱 제작 실전.2: 인스타그램 포트폴리오 만들기',
+    summary:
+      '내 인스타그램 주소와 단 한 줄의 프롬프트만으로 사진·브랜드 스토리·움직임이 살아 있는 다이나믹한 개인 포트폴리오 웹페이지를 만들어 봅니다.',
+    readingTime: '10분',
+    difficulty: '입문',
+    isEssential: true,
+    goals: [
+      '실제 인스타그램 계정을 바탕으로 완성된 라이브 포트폴리오 웹페이지 사례를 직접 비교해 봅니다.',
+      '단 한 줄의 핵심 프롬프트로 내 콘텐츠 분위기에 맞는 다이나믹한 포트폴리오를 생성할 수 있습니다.',
+      '완성한 포트폴리오를 Part 4(34강 GitHub Pages)로 무료 공개하고 SNS 프로필 링크에 연결할 수 있습니다.'
+    ],
+    blocks: [
+      {
+        type: 'image',
+        src: './images/part3-23-instagram-portfolio.jpg',
+        alt: '1. 스마트폰 속 인스타그램 피드를 보며 포트폴리오로 바꿀 수 있을지 궁금해하는 입문자, 2. 주소와 프롬프트 한 줄을 입력하자 AI 로봇이 생동감 있는 레이아웃을 조립하는 장면, 3. 다이나믹한 포트폴리오 웹사이트를 완성해 환호하는 3컷 웹툰',
+        caption: '이미 내 인스타그램에 쌓아 둔 사진과 이야기만 있으면 충분합니다. 주소와 한 줄 프롬프트로 나만의 다이나믹한 포트폴리오 웹사이트를 만들어 보세요!'
+      },
+      { type: 'heading', level: 2, text: '1. 원본 인스타그램 vs 바이브 코딩으로 완성된 포트폴리오 비교하기' },
+      {
+        type: 'paragraph',
+        text: '22강에서 정적 명함 웹페이지를 만들어 봤다면, 이번에는 실제 운영 중인 인스타그램 계정의 감성과 사진을 그대로 녹여낸 "다이나믹 포트폴리오 웹페이지"를 만들어 봅시다. 아래 두 링크를 차례로 열어보면 평범한 SNS 피드가 어떻게 인터랙티브한 포트폴리오 사이트로 변신하는지 한눈에 확인할 수 있습니다.'
+      },
+      {
+        type: 'links',
+        items: [
+          {
+            badge: '원본 콘텐츠',
+            title: '크리에이터 요셉 인스타그램',
+            description: 'https://www.instagram.com/creatorjoseph/',
+            url: 'https://www.instagram.com/creatorjoseph/',
+            buttonLabel: '인스타그램 원본 보기'
+          },
+          {
+            badge: '바이브 코딩 완성 결과물',
+            title: '크리에이터 요셉 다이내믹 포트폴리오',
+            description: 'https://creatorjosephkr.github.io/portfolio/',
+            url: 'https://creatorjosephkr.github.io/portfolio/',
+            buttonLabel: '완성된 포트폴리오 바로 열기',
+            highlight: true
+          }
+        ]
+      },
+      {
+        type: 'diagram',
+        caption: '인스타그램 계정 하나로 포트폴리오 웹사이트를 완성하는 4단계 흐름',
+        nodes: [
+          { title: '1. 인스타 주소 준비', sub: '내 인스타그램 URL 복사' },
+          { title: '2. 한 줄 프롬프트', sub: '주소 + 다이나믹 포트폴리오 요청' },
+          { title: '3. 모션·카드 다듬기', sub: '스크롤 효과·갤러리·연락처 보완' },
+          { title: '4. GitHub Pages 공개', sub: '34강 방법으로 인스타 프로필 등록' }
+        ]
+      },
+      { type: 'heading', level: 2, text: '2. 실제로 사용한 핵심 프롬프트 & 따라하기' },
+      {
+        type: 'paragraph',
+        text: '거창하고 긴 명세서 없이 아래처럼 내 인스타그램 주소와 원하는 결과물을 한 줄로 직관적으로 적어 주는 것만으로도 놀라운 첫 뼈대가 만들어집니다.'
+      },
+      {
+        type: 'code',
+        label: '실전.2 핵심 프롬프트 양식 (괄호 부분만 내 주소로 바꿔 쓰세요)',
+        code: `[인스타그램주소] 나의 인스타그램을 이용해서 다이나믹한 포트폴리오 웹페이지를 만들어 줘.`
+      },
+      {
+        type: 'code',
+        label: '실제 예시 프롬프트 (크리에이터 요셉 사례)',
+        code: `https://www.instagram.com/creatorjoseph/ 나의 인스타그램을 이용해서 다이나믹한 포트폴리오 웹페이지를 만들어 줘.`
+      },
+      {
+        type: 'steps',
+        items: [
+          {
+            title: '1단계: 빈 프로젝트 폴더 만들고 안티그래비티에서 열기',
+            description:
+              '문서 폴더 등에 "my-instagram-portfolio" 폴더를 만들고 Antigravity에서 엽니다. 별도 백엔드 없이 index.html(또는 Vite + React) 구조로 가볍게 시작하면 GitHub Pages로 바로 공개하기 좋습니다.'
+          },
+          {
+            title: '2단계: 내 인스타그램 주소와 함께 한 줄 프롬프트 입력하기',
+            description:
+              '위 프롬프트의 `[인스타그램주소]` 자리에 내 인스타그램 링크(예: https://www.instagram.com/내아이디/)를 넣고 전송합니다. AI가 브랜드 분위기, 대표 카테고리, 동적인 카드 전환과 스크롤 모션을 설계해 페이지를 만들어 줍니다.'
+          },
+          {
+            title: '3단계: 대화로 내 작업물 사진·링크·모션 디테일 채우기',
+            description:
+              '첫 화면이 열리면 "대표 사진 6장을 클릭하면 크게 열리는 갤러리로 만들어줘", "스크롤할 때 섹션이 부드럽게 떠오르게 해줘", "맨 아래에 협업 문의 이메일과 인스타그램 바로가기 버튼을 추가해줘"처럼 대화로 살을 붙입니다.'
+          },
+          {
+            title: '4단계: GitHub Pages로 올리고 내 인스타 프로필 링크에 달기',
+            description:
+              '완성된 페이지를 Part 4(34강 GitHub Pages)에 따라 공개한 뒤, 발급된 `https://내아이디.github.io/portfolio/` 주소를 내 인스타그램 "프로필 편집 → 링크"에 등록하면 완성입니다!'
+          }
+        ]
+      },
+      {
+        type: 'callout',
+        variant: 'tip',
+        title: '꿀팁: 인스타그램 로그인 화면 때문에 AI가 게시물을 다 못 읽는다면?',
+        text: '인스타그램은 비로그인 접속이나 잦은 요청을 막는 경우가 있어 AI가 주소만으로 모든 사진과 글귀를 100% 읽어오지 못할 수도 있습니다. 이때는 당황하지 말고 ① 내 인스타그램 프로필 화면 캡처 이미지, ② 프로필 소개글(바이오) 복사본, ③ 대표 사진 파일 몇 장을 폴더에 넣거나 안티그래비티 채팅창에 그대로 드래그해 올린 뒤 위 프롬프트를 함께 보내 보세요. 훨씬 정확하고 풍성한 포트폴리오를 만들어 줍니다!'
+      },
+      {
+        type: 'callout',
+        variant: 'mission',
+        title: '오늘의 실습 미션 — 내 SNS를 살아 움직이는 포트폴리오로 바꾸기',
+        text: '먼저 https://creatorjosephkr.github.io/portfolio/ 를 열어 화면 구성과 움직임을 살펴본 뒤, 내 인스타그램(또는 블로그·유튜브·포트폴리오) 주소로 나만의 다이나믹 포트폴리오 첫 버전을 생성해 보세요. 화면을 캡처해 피드백을 주면서 컬러와 타이포그래피를 2~3번 다듬으면 그대로 현업 소개 페이지로 활용할 수 있습니다.'
+      },
+      {
+        type: 'checklist',
+        title: '인스타그램 포트폴리오 완성 점검표',
+        items: [
+          '완성된 포트폴리오 샘플(creatorjosephkr.github.io/portfolio)의 동적 구성과 카드 배치를 살펴보았나요?',
+          '내 인스타그램 주소(또는 프로필 캡처·대표 사진)를 넣고 다이나믹한 포트폴리오 페이지를 생성했나요?',
+          '원본 인스타그램으로 돌아가는 링크, 연락처, 대표 프로젝트/사진 모달 등 방문자가 누를 버튼이 잘 동작하나요?',
+          '모바일(390px) 화면에서도 이미지와 텍스트가 답답하지 않고 자연스럽게 움직이나요?'
+        ]
+      }
+    ]
+  },
+  {
+    id: '24-practice-webapp',
+    number: '24',
+    partId: 'part-3',
+    title: '앱 제작 실전.3: 웹앱 (Web App) 만들기',
     summary:
       '단순 읽기 페이지를 넘어 사용자가 데이터를 입력·필터링·저장할 수 있는 진짜 웹 애플리케이션(스마트 가계부)을 만듭니다.',
     readingTime: '12분',
@@ -142,7 +263,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           ]
         },
         right: {
-          badge: '실전.2 형태',
+          badge: '실전.3 형태',
           title: '웹앱 (상호작용·데이터 관리)',
           highlight: true,
           items: [
@@ -196,7 +317,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
       {
         type: 'code',
-        label: '실전.2 가계부 웹앱 제작 프롬프트',
+        label: '실전.3 가계부 웹앱 제작 프롬프트',
         code: `이 폴더에 Vite + React + TypeScript로 동작하는 "나만의 월간 가계부 웹앱"을 만들어줘.
 
 핵심 기능:
@@ -220,10 +341,10 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '24-practice-pwa',
-    number: '24',
+    id: '25-practice-pwa',
+    number: '25',
     partId: 'part-3',
-    title: '앱 제작 실전.3: PWA (프로그레시브 웹앱) 만들기',
+    title: '앱 제작 실전.4: PWA (프로그레시브 웹앱) 만들기',
     summary:
       '앱스토어 심사나 $99 개발자 비용 없이, 내 스마트폰 홈 화면에 앱 아이콘처럼 설치해 오프라인에서도 실행하는 PWA를 만들어 봅니다.',
     readingTime: '11분',
@@ -271,14 +392,14 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             title: 'HTTPS로 배포 후 내 스마트폰 홈 화면에 설치하기',
             description:
-              'Vercel이나 GitHub Pages(33강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
+              'Vercel이나 GitHub Pages(34강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
           }
         ]
       },
       { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
       {
         type: 'code',
-        label: '실전.3 PWA 습관 트래커 제작 프롬프트',
+        label: '실전.4 PWA 습관 트래커 제작 프롬프트',
         code: `이 폴더에 스마트폰 홈 화면에 설치할 수 있는 PWA(Progressive Web App) 형태의 "물 마시기 & 일일 습관 트래커" 웹앱을 만들어줘.
 
 기술 및 PWA 필수 조건:
@@ -303,10 +424,10 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '25-practice-desktop',
-    number: '25',
+    id: '26-practice-desktop',
+    number: '26',
     partId: 'part-3',
-    title: '앱 제작 실전.4: 데스크톱 앱 (Desktop) 만들기',
+    title: '앱 제작 실전.5: 데스크톱 앱 (Desktop) 만들기',
     summary:
       '웹 기술(React)에 Electron을 결합해 macOS와 Windows에서 독립 창으로 열리고 내 컴퓨터 폴더에 직접 파일을 저장하는 데스크톱 앱을 만듭니다.',
     readingTime: '12분',
@@ -365,7 +486,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
       {
         type: 'code',
-        label: '실전.4 Electron 데스크톱 메모장 제작 프롬프트',
+        label: '실전.5 Electron 데스크톱 메모장 제작 프롬프트',
         code: `이 폴더에 Electron + Vite + React + TypeScript 기반의 "내 컴퓨터 폴더 저장 마크다운 메모장" 데스크톱 앱을 만들어줘.
 
 기능 요구사항:
@@ -382,15 +503,15 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '다른 사람에게 배포할 때는 인증서가 필요해요',
-        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 39강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 40강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
       }
     ]
   },
   {
-    id: '26-practice-native',
-    number: '26',
+    id: '27-practice-native',
+    number: '27',
     partId: 'part-3',
-    title: '앱 제작 실전.5: 네이티브 앱 (Native) 만들기',
+    title: '앱 제작 실전.6: 네이티브 앱 (Native) 만들기',
     summary:
       '애플의 SwiftUI(iOS)와 구글의 Kotlin(Android)으로 스마트폰 제조사의 공식 디자인과 속도를 그대로 살린 네이티브 앱을 만드는 방법을 익힙니다.',
     readingTime: '11분',
@@ -452,7 +573,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       { type: 'heading', level: 2, text: '4. 복사해서 쓰는 안티그래비티 프롬프트 (iOS SwiftUI 기준)' },
       {
         type: 'code',
-        label: '실전.5 네이티브 감사 일기 앱 프롬프트 (Android는 SwiftUI를 Kotlin Compose로 바꿔 요청)',
+        label: '실전.6 네이티브 감사 일기 앱 프롬프트 (Android는 SwiftUI를 Kotlin Compose로 바꿔 요청)',
         code: `이 Xcode iOS(SwiftUI) 프로젝트에 밝고 따뜻한 디자인의 "오늘의 기분 & 3줄 감사 일기" 네이티브 앱을 구현해줘.
 
 요구사항:
@@ -468,15 +589,15 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'tip',
         title: 'Mac이 없는 Windows 사용자는 어떻게 하나요?',
-        text: 'Windows PC에서는 iOS Xcode를 실행할 수 없으므로, Android Studio로 안드로이드 네이티브(Kotlin)를 실습하거나 바로 다음 강의인 "실전.6 크로스플랫폼 앱(Expo)"으로 넘어가시면 윈도우에서도 내 아이폰으로 앱을 실행해 볼 수 있습니다!'
+        text: 'Windows PC에서는 iOS Xcode를 실행할 수 없으므로, Android Studio로 안드로이드 네이티브(Kotlin)를 실습하거나 바로 다음 강의인 "실전.7 크로스플랫폼 앱(Expo)"으로 넘어가시면 윈도우에서도 내 아이폰으로 앱을 실행해 볼 수 있습니다!'
       }
     ]
   },
   {
-    id: '27-practice-crossplatform',
-    number: '27',
+    id: '28-practice-crossplatform',
+    number: '28',
     partId: 'part-3',
-    title: '앱 제작 실전.6: 크로스플랫폼 앱 만들기',
+    title: '앱 제작 실전.7: 크로스플랫폼 앱 만들기',
     summary:
       '코드 한 번 작성으로 아이폰(iOS)과 안드로이드(Android)에서 동시에 돌아가는 "나만의 카페·맛집 스탬프북" 앱을 React Native(Expo)로 만들고 내 폰에서 QR코드로 바로 실행합니다.',
     readingTime: '12분',
@@ -530,7 +651,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 프롬프트' },
       {
         type: 'code',
-        label: '실전.6 크로스플랫폼 카페 스탬프북 프롬프트',
+        label: '실전.7 크로스플랫폼 카페 스탬프북 프롬프트',
         code: `이 폴더에 React Native + Expo(TypeScript) 기반으로 아이폰과 안드로이드에서 동시에 동작하는 "나만의 카페·맛집 스탬프북" 모바일 앱을 만들어줘.
 
 핵심 기능:
@@ -548,15 +669,15 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '앱스토어 정식 파일로 만들고 싶을 때는?',
-        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 28~29강 AI API 실전과 30강 모션그래픽, 그리고 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
+        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 29~30강 AI API 실전과 31강 모션그래픽, 그리고 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
       }
     ]
   },
   {
-    id: '28-practice-gemini-api',
-    number: '28',
+    id: '29-practice-gemini-api',
+    number: '29',
     partId: 'part-3',
-    title: '앱 제작 실전.7: Google AI Studio API Key로 제미나이·나노바나나·영상 생성 앱 만들기',
+    title: '앱 제작 실전.8: Google AI Studio API Key로 제미나이·나노바나나·영상 생성 앱 만들기',
     summary:
       'Google AI Studio에서 발급받은 API Key 1개로 텍스트(Gemini)·이미지(나노 바나나)·영상(Gemini Omni)까지 생성하는 나만의 AI 스튜디오 웹앱을 만듭니다.',
     readingTime: '12분',
@@ -611,7 +732,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       { type: 'heading', level: 2, text: '4. 복사해서 쓰는 안티그래비티 실전 프롬프트' },
       {
         type: 'code',
-        label: '실전.7 나만의 AI 콘텐츠 스튜디오 (제미나이 + 나노바나나 + 영상) 프롬프트',
+        label: '실전.8 나만의 AI 콘텐츠 스튜디오 (제미나이 + 나노바나나 + 영상) 프롬프트',
         code: `이 폴더에 Google AI Studio API Key를 사용하는 "나만의 AI 콘텐츠 스튜디오" 풀스택 웹앱을 만들어줘.
 
 기술 및 보안 조건:
@@ -657,10 +778,10 @@ const imgRes = await ai.interactions.create({
     ]
   },
   {
-    id: '29-practice-kexaone-chatbot',
-    number: '29',
+    id: '30-practice-kexaone-chatbot',
+    number: '30',
     partId: 'part-3',
-    title: '앱 제작 실전.8: K-EXAONE(국내 AI) API Key로 한국어 챗봇 만들기',
+    title: '앱 제작 실전.9: K-EXAONE(국내 AI) API Key로 한국어 챗봇 만들기',
     summary:
       'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받고, OpenAI 호환 규격을 이용해 깔끔한 한국어 AI 튜터 챗봇 웹앱을 만듭니다.',
     readingTime: '11분',
@@ -705,7 +826,7 @@ const imgRes = await ai.interactions.create({
       { type: 'heading', level: 2, text: '3. 복사해서 쓰는 안티그래비티 실전 프롬프트' },
       {
         type: 'code',
-        label: '실전.8 K-EXAONE 한국어 AI 튜터 챗봇 프롬프트',
+        label: '실전.9 K-EXAONE 한국어 AI 튜터 챗봇 프롬프트',
         code: `이 폴더에 K-EXAONE(또는 OpenAI 호환 국내 AI) API Key를 사용하는 "나만의 한국어 AI 튜터 챗봇" 웹앱을 만들어줘.
 
 보안 및 설정 구조:
@@ -737,10 +858,10 @@ EXAONE_MODEL="k-exaone_v2.5"`
     ]
   },
   {
-    id: '30-practice-motion-graphics',
-    number: '30',
+    id: '31-practice-motion-graphics',
+    number: '31',
     partId: 'part-3',
-    title: '앱 제작 실전.9: 모션그래픽(Motion Graphics) 만들기',
+    title: '앱 제작 실전.10: 모션그래픽(Motion Graphics) 만들기',
     summary:
       '비싼 영상 편집 프로그램 없이 안티그래비티와 코드(HTML5 Canvas · Web Audio · Remotion)로 음성 연동 텍스트 모션그래픽과 회사 로고 인트로 영상을 직접 만들고 녹화해 봅니다.',
     readingTime: '14분',

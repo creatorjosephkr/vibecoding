@@ -62,6 +62,17 @@ export type ContentBlock =
       alt: string;
       caption: string;
       url?: string;
+    }
+  | {
+      type: 'links';
+      items: {
+        badge?: string;
+        title: string;
+        description: string;
+        url: string;
+        buttonLabel: string;
+        highlight?: boolean;
+      }[];
     };
 
 export interface Lesson {

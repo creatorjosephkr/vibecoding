@@ -33,7 +33,7 @@ const DEPLOY_GUIDES: Record<DeployCategory, DeployGuide> = {
       'API 키와 DB 주소를 코드에 직접 적지 말고 호스팅 플랫폼의 Environment Variables에 등록합니다.',
       '데이터베이스 보안 규칙(예: Supabase RLS, Firebase Rules)을 점검합니다.',
       '배포 후 실제 회원가입·글쓰기·새로고침이 잘 동작하는지 테스트합니다.',
-      '로그인·DB로 사용자 정보를 받으므로 43강을 참고해 개인정보처리방침 URL을 만들고 웹앱 하단에 고지합니다.'
+      '로그인·DB로 사용자 정보를 받으므로 44강을 참고해 개인정보처리방침 URL을 만들고 웹앱 하단에 고지합니다.'
     ]
   },
   desktop: {
@@ -53,7 +53,7 @@ const DEPLOY_GUIDES: Record<DeployCategory, DeployGuide> = {
     platforms: 'Apple App Store (TestFlight 포함), Google Play Store',
     cost: 'Apple 연 $99 / Google Play 최초 1회 $25',
     steps: [
-      '개인정보처리방침 페이지(웹 URL, 43강 참고)와 앱 스크린샷 이미지를 미리 준비합니다.',
+      '개인정보처리방침 페이지(웹 URL, 44강 참고)와 앱 스크린샷 이미지를 미리 준비합니다.',
       'TestFlight(아이폰)나 내부 테스트(안드로이드)로 내 폰에 먼저 설치해 검증합니다.',
       '스토어 심사를 제출하고 피드백이 오면 수정 후 정식 출시합니다.'
     ]

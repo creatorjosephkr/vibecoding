@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_4: Lesson[] = [
   {
-    id: '31-github-intro-signup',
-    number: '31',
+    id: '32-github-intro-signup',
+    number: '32',
     partId: 'part-4',
     title: '깃허브(GitHub) 알아보기 및 가입하기',
     summary:
@@ -84,8 +84,8 @@ export const LESSONS_PART_4: Lesson[] = [
     ]
   },
   {
-    id: '32-github-repo-manage',
-    number: '32',
+    id: '33-github-repo-manage',
+    number: '33',
     partId: 'part-4',
     title: '깃허브 저장소(Repository) 만들고 관리하기',
     summary:
@@ -173,8 +173,8 @@ git push origin main`
     ]
   },
   {
-    id: '33-github-pages',
-    number: '33',
+    id: '34-github-pages',
+    number: '34',
     partId: 'part-4',
     title: '깃허브에 웹페이지 만들고 접속 설정하기',
     summary:

@@ -255,6 +255,35 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
           case 'interactive':
             return <div key={index}>{renderInteractive(block.widgetId)}</div>;
 
+          case 'links':
+            return (
+              <div key={index} className="lesson-links-grid">
+                {block.items.map((item, lIdx) => (
+                  <div
+                    key={lIdx}
+                    className={`lesson-link-card ${item.highlight ? 'is-highlight' : ''}`}
+                  >
+                    <div className="lesson-link-top">
+                      {item.badge && (
+                        <span className="lesson-link-badge">{item.badge}</span>
+                      )}
+                      <h3 className="lesson-link-title">{item.title}</h3>
+                      <p className="lesson-link-desc">{item.description}</p>
+                    </div>
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`lesson-link-btn ${item.highlight ? 'is-highlight' : ''}`}
+                    >
+                      <span>{item.buttonLabel}</span>
+                      <ExternalLink size={14} />
+                    </a>
+                  </div>
+                ))}
+              </div>
+            );
+
           case 'image':
             return (
               <figure key={index} className="lesson-figure">
