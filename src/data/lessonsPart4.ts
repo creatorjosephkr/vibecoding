@@ -41,6 +41,16 @@ export const LESSONS_PART_4: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '2. GitHub 회원가입 4단계' },
       {
+        type: 'diagram',
+        caption: 'GitHub 계정 생성부터 2단계 보안 설정까지 한눈에 보기',
+        nodes: [
+          { title: '1. Sign up', sub: '이메일·비밀번호 입력' },
+          { title: '2. Username', sub: '영문 아이디(주소용) 결정' },
+          { title: '3. 이메일 인증', sub: '인증 코드 확인' },
+          { title: '4. 2FA 보안', sub: '인증 앱 연결 완료' }
+        ]
+      },
+      {
         type: 'steps',
         items: [
           {
@@ -182,6 +192,16 @@ git push origin main`
       {
         type: 'paragraph',
         text: 'GitHub Pages는 GitHub 저장소에 올려둔 HTML, CSS, JavaScript 파일을 별도의 서버 비용 없이 무료로 웹페이지로 띄워주는 기능입니다. 설정만 켜면 "https://내아이디.github.io/저장소이름/" 형태의 정식 보안(HTTPS) 주소가 자동으로 만들어집니다.'
+      },
+      {
+        type: 'diagram',
+        caption: '내 컴퓨터 파일이 무료 HTTPS 웹사이트로 공개되는 흐름',
+        nodes: [
+          { title: '1. index.html 준비', sub: 'Public 저장소에 Push' },
+          { title: '2. Settings → Pages', sub: '배포 소스(Branch/Actions) 선택' },
+          { title: '3. 자동 빌드', sub: '1~2분 대기(초록 체크)' },
+          { title: '4. 무료 주소 완성', sub: '내아이디.github.io 접속!' }
+        ]
       },
       { type: 'heading', level: 2, text: '2. 깃허브 웹페이지 공개 5단계' },
       {

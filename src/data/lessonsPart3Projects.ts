@@ -5,7 +5,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     id: '20-practice-webpage',
     number: '20',
     partId: 'part-3',
-    title: '앱 제작 실전.1: 나 만의 웹페이지 만들기',
+    title: '앱 제작 실전.1: 나만의 웹페이지 만들기',
     summary:
       '복잡한 빌드 도구 없이 순수 HTML과 CSS만으로 나를 소개하는 디지털 명함 & 링크트리 웹페이지를 안티그래비티로 완성합니다.',
     readingTime: '10분',
@@ -41,6 +41,16 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
             title: 'GitHub Pages 무료 호스팅',
             description: 'Part 4(30강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
           }
+        ]
+      },
+      {
+        type: 'diagram',
+        caption: '나만의 디지털 명함 웹페이지 제작·공개 흐름',
+        nodes: [
+          { title: '1. 기획 요청', sub: '프로필·링크 목록 정리' },
+          { title: '2. 파일 생성', sub: 'index.html · style.css 작성' },
+          { title: '3. 반응형 점검', sub: 'PC·모바일 화면 확인' },
+          { title: '4. 무료 공개', sub: '30강 GitHub Pages 게시' }
         ]
       },
       { type: 'heading', level: 2, text: '2. 안티그래비티로 5단계 따라하기' },
@@ -143,6 +153,16 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         }
       },
       { type: 'heading', level: 2, text: '2. 실전 프로젝트 주제: 나만의 스마트 월간 가계부 웹앱' },
+      {
+        type: 'diagram',
+        caption: '데이터가 저장되는 가계부 웹앱 동작 구조',
+        nodes: [
+          { title: '1. 지출 입력', sub: '금액·분류·메모 작성' },
+          { title: '2. 상태 계산', sub: 'React가 합계·필터 즉시 갱신' },
+          { title: '3. 자동 저장', sub: '브라우저 localStorage 보관' },
+          { title: '4. 유지 확인', sub: '새로고침해도 내역 그대로!' }
+        ]
+      },
       {
         type: 'steps',
         items: [

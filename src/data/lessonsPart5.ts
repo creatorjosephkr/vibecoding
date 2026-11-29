@@ -200,6 +200,16 @@ export const LESSONS_PART_5: Lesson[] = [
       },
       { type: 'heading', level: 2, text: '2. 안티그래비티에서 MCP 연결하는 3가지 방법' },
       {
+        type: 'diagram',
+        caption: '안티그래비티에 MCP 서버를 등록하고 호출하는 전체 흐름',
+        nodes: [
+          { title: '1. 방식 선택', sub: '원격 URL vs 로컬 실행' },
+          { title: '2. 서버 등록', sub: '앱 메뉴 또는 mcp_config.json' },
+          { title: '3. 인증·권한 확인', sub: '로그인 또는 API Key 입력' },
+          { title: '4. 채팅 호출', sub: '자연어로 외부 도구 바로 실행' }
+        ]
+      },
+      {
         type: 'steps',
         items: [
           {

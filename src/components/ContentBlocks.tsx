@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   AlertTriangle,
   Check,
@@ -7,7 +7,9 @@ import {
   Copy,
   ExternalLink,
   Info,
-  Lightbulb
+  Lightbulb,
+  Maximize2,
+  X
 } from 'lucide-react';
 import { ContentBlock, InteractiveWidgetId } from '../types/curriculum';
 import { HtmlGamePlayground } from './interactive/HtmlGamePlayground';
@@ -64,7 +66,25 @@ function renderInteractive(widgetId: InteractiveWidgetId) {
   }
 }
 
+interface ZoomImageState {
+  src: string;
+  alt: string;
+  caption: string;
+  url?: string;
+}
+
 export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
+  const [zoomImage, setZoomImage] = useState<ZoomImageState | null>(null);
+
+  useEffect(() => {
+    if (!zoomImage) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setZoomImage(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [zoomImage]);
+
   return (
     <div className="lesson-blocks">
       {blocks.map((block, index) => {
@@ -233,25 +253,106 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
           case 'image':
             return (
               <figure key={index} className="lesson-figure">
-                <img src={block.src} alt={block.alt} loading="lazy" />
+                <button
+                  type="button"
+                  className="lesson-figure-btn"
+                  onClick={() =>
+                    setZoomImage({
+                      src: block.src,
+                      alt: block.alt,
+                      caption: block.caption,
+                      url: block.url
+                    })
+                  }
+                  aria-label={`${block.alt} 크게 보기`}
+                  title="클릭하면 큰 화면으로 볼 수 있습니다"
+                >
+                  <img src={block.src} alt={block.alt} loading="lazy" />
+                </button>
                 <figcaption className="lesson-figcaption">
-                  <span>{block.caption}</span>
-                  {block.url && (
-                    <a
-                      href={block.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="lesson-fig-link"
+                  <span className="lesson-figcaption-text">{block.caption}</span>
+                  <div className="lesson-fig-actions">
+                    <button
+                      type="button"
+                      className="qr-mini-btn"
+                      onClick={() =>
+                        setZoomImage({
+                          src: block.src,
+                          alt: block.alt,
+                          caption: block.caption,
+                          url: block.url
+                        })
+                      }
                     >
-                      <span>공식 사이트 열기</span>
-                      <ExternalLink size={13} />
-                    </a>
-                  )}
+                      <Maximize2 size={13} />
+                      <span>크게 보기</span>
+                    </button>
+                    {block.url && (
+                      <a
+                        href={block.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="lesson-fig-link"
+                      >
+                        <span>공식 사이트 열기</span>
+                        <ExternalLink size={13} />
+                      </a>
+                    )}
+                  </div>
                 </figcaption>
               </figure>
             );
         }
       })}
+
+      {zoomImage && (
+        <div
+          className="modal-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label="이미지 크게 보기"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setZoomImage(null);
+          }}
+        >
+          <div className="webtoon-modal-panel">
+            <div className="qr-modal-header">
+              <div className="qr-modal-title">
+                <Maximize2 size={17} color="#2563eb" />
+                <span>이미지 크게 보기</span>
+              </div>
+              <button
+                type="button"
+                className="copy-btn"
+                onClick={() => setZoomImage(null)}
+                aria-label="이미지 확대 창 닫기"
+              >
+                <X size={15} />
+                <span>닫기</span>
+              </button>
+            </div>
+            <img
+              src={zoomImage.src}
+              alt={zoomImage.alt}
+              className="webtoon-modal-img"
+            />
+            <div className="lesson-zoom-caption">
+              <span>{zoomImage.caption}</span>
+              {zoomImage.url && (
+                <a
+                  href={zoomImage.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="lesson-fig-link"
+                >
+                  <span>공식 사이트 열기</span>
+                  <ExternalLink size={13} />
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

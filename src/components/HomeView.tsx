@@ -19,6 +19,8 @@ const SITE_URL = 'https://creatorjosephkr.github.io/vibecoding/';
 
 interface HomeViewProps {
   completedIds: string[];
+  essentialOnly: boolean;
+  onChangeEssentialOnly: (val: boolean) => void;
   onSelectLesson: (id: string) => void;
 }
 
@@ -26,8 +28,14 @@ const QUICK_LABS = [
   {
     tag: '2강 직접 체험',
     title: 'HTML 미니게임 실행 & 코드 보기',
-    desc: '설치 없이 브라우저에서 바로 움직이는 "별똥별 잡기" 게임을 해보고 코드를 다운받으세요.',
+    desc: '설치 없이 브라우저에서 바로 움직이는 "별똥별 잡기" 2D→3D 게임을 해보고 코드를 다운받으세요.',
     lessonId: '02-chatgpt-html-game'
+  },
+  {
+    tag: '05-1강 앱 쇼케이스',
+    title: '크리에이터 요셉의 실전 앱 15선',
+    desc: '바리스타 시험 웹앱부터 영상·음성·캡처·PDF·로스팅 앱까지 실제 바이브 코딩 결과물을 둘러보세요.',
+    lessonId: '05-1-creator-apps'
   },
   {
     tag: '6강 용어 사전',
@@ -46,21 +54,50 @@ const QUICK_LABS = [
     title: '내 상황에 맞는 안티그래비티 모델 찾기',
     desc: '요금제와 작업 난이도를 고르면 Orchestrator·Neon·Hydrogen 중 최적 모델을 추천해 줍니다.',
     lessonId: '17-antigravity-models'
+  },
+  {
+    tag: '37강 배포 길잡이',
+    title: '내 앱 종류별 최적 배포 경로 찾기',
+    desc: '정적 웹·React 앱·데스크톱·모바일 앱 중 내 프로젝트에 딱 맞는 무료·유료 배포 순서를 안내합니다.',
+    lessonId: '37-build-and-deploy'
   }
 ];
 
-export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
+export function HomeView({
+  completedIds,
+  essentialOnly,
+  onChangeEssentialOnly,
+  onSelectLesson
+}: HomeViewProps) {
   const [qrModalOpen, setQrModalOpen] = useState(false);
   const [webtoonModalOpen, setWebtoonModalOpen] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState(false);
-  const [trackFilter, setTrackFilter] = useState<'all' | 'essential' | 'optional'>('all');
+  const [trackFilter, setTrackFilter] = useState<'all' | 'essential' | 'optional'>(
+    essentialOnly ? 'essential' : 'all'
+  );
 
-  const essentialCount = ALL_LESSONS.filter((l) => l.isEssential).length;
+  useEffect(() => {
+    setTrackFilter((prev) => {
+      if (essentialOnly) return 'essential';
+      return prev === 'essential' ? 'all' : prev;
+    });
+  }, [essentialOnly]);
+
+  const handleSelectTrackFilter = (next: 'all' | 'essential' | 'optional') => {
+    setTrackFilter(next);
+    onChangeEssentialOnly(next === 'essential');
+  };
+
+  const essentialLessons = ALL_LESSONS.filter((l) => l.isEssential);
+  const essentialCount = essentialLessons.length;
   const optionalCount = ALL_LESSONS.length - essentialCount;
 
   const completedSet = new Set(completedIds);
+  const activeTrackLessons = essentialOnly ? essentialLessons : ALL_LESSONS;
   const nextLesson =
-    ALL_LESSONS.find((l) => !completedSet.has(l.id)) ?? ALL_LESSONS[0];
+    activeTrackLessons.find((l) => !completedSet.has(l.id)) ?? activeTrackLessons[0];
+  const secondaryCtaLessonId =
+    completedIds.length > 0 ? nextLesson.id : '02-chatgpt-html-game';
 
   useEffect(() => {
     if (!qrModalOpen && !webtoonModalOpen) return;
@@ -116,7 +153,7 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
               <button
                 type="button"
                 className="btn-secondary"
-                onClick={() => onSelectLesson(nextLesson.id)}
+                onClick={() => onSelectLesson(secondaryCtaLessonId)}
               >
                 <span>
                   {completedIds.length > 0
@@ -181,8 +218,8 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
             </div>
           </div>
           <div className="hero-stat-box">
-            <div className="hero-stat-value">6종 실습 도구</div>
-            <div className="hero-stat-label">게임·용어사전·마크다운·모델추천</div>
+            <div className="hero-stat-value">7종 인터랙티브 도구</div>
+            <div className="hero-stat-label">게임·앱 쇼케이스·용어사전·마크다운·모델·배포</div>
           </div>
           <div className="hero-stat-box">
             <div className="hero-stat-value">
@@ -273,21 +310,21 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
           <button
             type="button"
             className={`tab-btn ${trackFilter === 'all' ? 'is-active' : ''}`}
-            onClick={() => setTrackFilter('all')}
+            onClick={() => handleSelectTrackFilter('all')}
           >
             전체 커리큘럼 ({ALL_LESSONS.length}강)
           </button>
           <button
             type="button"
             className={`tab-btn ${trackFilter === 'essential' ? 'is-active' : ''}`}
-            onClick={() => setTrackFilter('essential')}
+            onClick={() => handleSelectTrackFilter('essential')}
           >
             입문자 필수 코스 ({essentialCount}강 · 0원 완주)
           </button>
           <button
             type="button"
             className={`tab-btn ${trackFilter === 'optional' ? 'is-active' : ''}`}
-            onClick={() => setTrackFilter('optional')}
+            onClick={() => handleSelectTrackFilter('optional')}
           >
             선택 심화 · 실전 ({optionalCount}강)
           </button>
@@ -295,7 +332,7 @@ export function HomeView({ completedIds, onSelectLesson }: HomeViewProps) {
 
         {trackFilter === 'essential' && (
           <div className="essential-guide-banner">
-            <strong>0원으로 완주하는 입문자 필수 코스 ({essentialCount}강):</strong> 결제나 복잡한 모바일·데스크톱·MCP 설정 없이, 무료 도구만으로 AI와 기획하고 웹앱을 만들어 GitHub Pages로 공개하는 핵심 경로만 모았습니다.
+            <strong>0원으로 완주하는 입문자 필수 코스 ({essentialCount}강):</strong> 결제나 복잡한 모바일·데스크톱·MCP 설정 없이, 무료 도구만으로 AI와 기획하고 웹앱을 만들어 GitHub Pages로 공개하는 핵심 경로만 모았습니다. 이 코스를 선택하면 왼쪽 목차와 강의 하단 <strong>다음 필수 강의</strong> 버튼도 필수 순서대로 자동 연결됩니다.
           </div>
         )}
 

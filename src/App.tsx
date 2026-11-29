@@ -7,6 +7,8 @@ import { LessonView } from './components/LessonView';
 import { SearchModal } from './components/SearchModal';
 
 const STORAGE_KEY = 'vibecoding_completed_lessons';
+const TRACK_STORAGE_KEY = 'vibecoding_essential_only';
+const BASE_TITLE = '크리에이터 요셉의 바이브 코딩 입문자 교실';
 
 function parseLessonIdFromHash(): string | null {
   const hash = window.location.hash;
@@ -33,6 +35,13 @@ export function App() {
   });
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [essentialOnly, setEssentialOnly] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem(TRACK_STORAGE_KEY) === 'true';
+    } catch {
+      return false;
+    }
+  });
 
   useEffect(() => {
     try {
@@ -41,6 +50,14 @@ export function App() {
       // ignore storage errors
     }
   }, [completedIds]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(TRACK_STORAGE_KEY, String(essentialOnly));
+    } catch {
+      // ignore storage errors
+    }
+  }, [essentialOnly]);
 
   useEffect(() => {
     const onHashChange = () => {
@@ -83,18 +100,31 @@ export function App() {
   }, []);
 
   const activeLesson = activeLessonId ? getLessonById(activeLessonId) : undefined;
+  const activeTrackLessons = essentialOnly
+    ? ALL_LESSONS.filter((l) => l.isEssential)
+    : ALL_LESSONS;
+  const completedSet = new Set(completedIds);
+  const trackCompletedCount = activeTrackLessons.filter((l) =>
+    completedSet.has(l.id)
+  ).length;
+
+  useEffect(() => {
+    document.title = activeLesson
+      ? `${activeLesson.number}. ${activeLesson.title} | ${BASE_TITLE}`
+      : BASE_TITLE;
+  }, [activeLesson]);
 
   return (
     <div>
       <Header
         isHome={!activeLesson}
-        completedCount={completedIds.length}
-        totalCount={ALL_LESSONS.length}
+        completedCount={trackCompletedCount}
+        totalCount={activeTrackLessons.length}
         mobileMenuOpen={mobileMenuOpen}
         onToggleMobileMenu={() => setMobileMenuOpen((prev) => !prev)}
         onGoHome={navigateHome}
         onStartCurriculum={() =>
-          navigateLesson(activeLesson?.id ?? ALL_LESSONS[0].id)
+          navigateLesson(activeLesson?.id ?? activeTrackLessons[0].id)
         }
         onOpenSearch={() => setSearchOpen(true)}
       />
@@ -108,6 +138,8 @@ export function App() {
         <Sidebar
           activeLessonId={activeLesson?.id ?? null}
           completedIds={completedIds}
+          essentialOnly={essentialOnly}
+          onChangeEssentialOnly={setEssentialOnly}
           mobileOpen={mobileMenuOpen}
           onSelectHome={navigateHome}
           onSelectLesson={navigateLesson}
@@ -119,6 +151,7 @@ export function App() {
               <LessonView
                 lesson={activeLesson}
                 isCompleted={completedIds.includes(activeLesson.id)}
+                essentialOnly={essentialOnly}
                 onToggleComplete={toggleComplete}
                 onSelectLesson={navigateLesson}
                 onSelectHome={navigateHome}
@@ -126,6 +159,8 @@ export function App() {
             ) : (
               <HomeView
                 completedIds={completedIds}
+                essentialOnly={essentialOnly}
+                onChangeEssentialOnly={setEssentialOnly}
                 onSelectLesson={navigateLesson}
               />
             )}

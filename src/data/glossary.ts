@@ -107,6 +107,20 @@ export const GLOSSARY_ITEMS: GlossaryItem[] = [
     analogy: '대문 비밀번호를 문패에 써 붙이지 않고 지갑 속 비밀 메모에 따로 보관하는 것과 같아요.'
   },
   {
+    term: '가상환경 (.venv)',
+    english: 'Virtual Environment',
+    category: '개발 기초',
+    definition: '프로젝트마다 필요한 패키지 버전을 서로 충돌하지 않게 독립된 폴더 안에 격리해 설치하는 공간(주로 Python에서 사용).',
+    analogy: '요리마다 도마와 양념통을 따로 써서 맛과 냄새가 섞이지 않게 나누어 두는 개인 조리대예요.'
+  },
+  {
+    term: '콘솔 / 디버깅',
+    english: 'Console / Debugging',
+    category: '개발 기초',
+    definition: '브라우저 개발자 도구(F12)의 Console 탭에서 빨간 에러 메시지를 확인하고, 원인을 찾아 고치는 작업.',
+    analogy: '자동차 계기판 경고등(콘솔)을 보고 어느 부품에 문제가 생겼는지 찾아 수리하는 정비 과정이에요.'
+  },
+  {
     term: '프론트엔드',
     english: 'Frontend',
     category: '웹·앱 구조',
@@ -154,6 +168,20 @@ export const GLOSSARY_ITEMS: GlossaryItem[] = [
     category: '웹·앱 구조',
     definition: 'PC 큰 화면, 태블릿, 스마트폰 작은 화면 크기에 맞춰 레이아웃이 자동으로 알맞게 변하는 웹 디자인.',
     analogy: '어떤 모양의 컵에 부어도 그 모양에 맞게 채워지는 물처럼 화면 크기에 맞춰 변하는 화면이에요.'
+  },
+  {
+    term: '로컬 스토리지',
+    english: 'localStorage',
+    category: '웹·앱 구조',
+    definition: '별도 서버나 DB 없이도 사용자가 입력한 할 일·가계부·학습 진도 같은 데이터를 내 웹 브라우저 안에 저장해 새로고침해도 유지하는 기능.',
+    analogy: '도서관에 맡기지 않고 내 책상 서랍에 메모장을 넣어 두어 다음에 열어도 그대로 꺼내 보는 것과 같아요.'
+  },
+  {
+    term: '웹 오디오 API',
+    english: 'Web Audio API',
+    category: '웹·앱 구조',
+    definition: '외부 MP3 파일 없이 브라우저 자체에서 코드로 효과음과 배경음악(BGM)을 실시간 합성해 재생하는 웹 표준 기능.',
+    analogy: '녹음된 음반을 틀지 않고 브라우저 안에 내장된 미니 전자 키보드로 바로 소리를 연주하는 기능이에요.'
   },
   {
     term: 'Git (깃)',

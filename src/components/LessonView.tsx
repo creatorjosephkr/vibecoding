@@ -6,6 +6,7 @@ import { ContentBlocks } from './ContentBlocks';
 interface LessonViewProps {
   lesson: Lesson;
   isCompleted: boolean;
+  essentialOnly: boolean;
   onToggleComplete: (id: string) => void;
   onSelectLesson: (id: string) => void;
   onSelectHome: () => void;
@@ -14,16 +15,21 @@ interface LessonViewProps {
 export function LessonView({
   lesson,
   isCompleted,
+  essentialOnly,
   onToggleComplete,
   onSelectLesson,
   onSelectHome
 }: LessonViewProps) {
   const part = getPartById(lesson.partId);
-  const currentIndex = ALL_LESSONS.findIndex((l) => l.id === lesson.id);
-  const prevLesson = currentIndex > 0 ? ALL_LESSONS[currentIndex - 1] : null;
+  const followEssentialTrack = essentialOnly && Boolean(lesson.isEssential);
+  const navLessons = followEssentialTrack
+    ? ALL_LESSONS.filter((l) => l.isEssential)
+    : ALL_LESSONS;
+  const currentIndex = navLessons.findIndex((l) => l.id === lesson.id);
+  const prevLesson = currentIndex > 0 ? navLessons[currentIndex - 1] : null;
   const nextLesson =
-    currentIndex >= 0 && currentIndex < ALL_LESSONS.length - 1
-      ? ALL_LESSONS[currentIndex + 1]
+    currentIndex >= 0 && currentIndex < navLessons.length - 1
+      ? navLessons[currentIndex + 1]
       : null;
 
   return (
@@ -108,7 +114,9 @@ export function LessonView({
               className="prev-next-card"
               onClick={() => onSelectLesson(prevLesson.id)}
             >
-              <span className="prev-next-dir">← 이전 강의</span>
+              <span className="prev-next-dir">
+                {followEssentialTrack ? '← 이전 필수 강의' : '← 이전 강의'}
+              </span>
               <span className="prev-next-title">
                 {prevLesson.number}. {prevLesson.title}
               </span>
@@ -126,7 +134,9 @@ export function LessonView({
               className="prev-next-card is-next"
               onClick={() => onSelectLesson(nextLesson.id)}
             >
-              <span className="prev-next-dir">다음 강의 →</span>
+              <span className="prev-next-dir">
+                {followEssentialTrack ? '다음 필수 강의 →' : '다음 강의 →'}
+              </span>
               <span className="prev-next-title">
                 {nextLesson.number}. {nextLesson.title}
               </span>

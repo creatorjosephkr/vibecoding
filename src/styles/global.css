@@ -1541,12 +1541,27 @@ select:focus-visible {
   box-shadow: var(--shadow-sm);
 }
 
+.lesson-figure-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
+}
+
 .lesson-figure img {
   display: block;
   width: 100%;
   max-width: 100%;
   height: auto;
   border-bottom: 1px solid var(--border-default);
+  transition: opacity 0.15s ease;
+}
+
+.lesson-figure-btn:hover img {
+  opacity: 0.96;
 }
 
 .lesson-figcaption {
@@ -1559,6 +1574,30 @@ select:focus-visible {
   font-size: var(--font-sm);
   color: var(--text-secondary);
   background: var(--bg-surface);
+}
+
+.lesson-figcaption-text {
+  flex: 1 1 280px;
+}
+
+.lesson-fig-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.lesson-zoom-caption {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  line-height: 1.55;
 }
 
 .lesson-fig-link {
