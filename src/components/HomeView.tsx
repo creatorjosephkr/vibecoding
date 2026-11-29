@@ -62,16 +62,16 @@ const QUICK_LABS = [
     lessonId: '18-antigravity-models'
   },
   {
-    tag: '29강 모션 스튜디오',
+    tag: '30강 모션 스튜디오',
     title: '음성·로고 모션그래픽 체험 & 녹화',
     desc: '예시 음성에 맞춰 글자가 움직이는 타이포그래피와 회사 로고 5초 인트로를 직접 체험하고 녹화하세요.',
-    lessonId: '29-practice-motion-graphics'
+    lessonId: '30-practice-motion-graphics'
   },
   {
-    tag: '39강 배포 길잡이',
+    tag: '40강 배포 길잡이',
     title: '내 앱 종류별 최적 배포 경로 찾기',
     desc: '정적 웹·React 앱·데스크톱·모바일 앱 중 내 프로젝트에 딱 맞는 무료·유료 배포 순서를 안내합니다.',
-    lessonId: '39-build-and-deploy'
+    lessonId: '40-build-and-deploy'
   }
 ];
 

@@ -2,8 +2,8 @@ import { Lesson } from '../types/curriculum';
 
 export const LESSONS_PART_3_PROJECTS: Lesson[] = [
   {
-    id: '21-practice-webpage',
-    number: '21',
+    id: '22-practice-webpage',
+    number: '22',
     partId: 'part-3',
     title: '앱 제작 실전.1: 나만의 웹페이지 만들기',
     summary:
@@ -14,7 +14,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     goals: [
       '별도의 패키지 설치 없이 바로 열리는 정적 웹페이지 구조를 이해합니다.',
       '안티그래비티에게 프로필·SNS 링크·문의 버튼이 담긴 웹페이지를 제작 요청할 수 있습니다.',
-      '만든 index.html 파일을 이후 GitHub Pages(32강)로 바로 공개할 준비를 마칩니다.'
+      '만든 index.html 파일을 이후 GitHub Pages(33강)로 바로 공개할 준비를 마칩니다.'
     ],
     blocks: [
       { type: 'heading', level: 2, text: '1. 실전 프로젝트 주제: 나만의 디지털 명함 & 링크 모음 페이지' },
@@ -39,7 +39,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             tag: '공개 방법',
             title: 'GitHub Pages 무료 호스팅',
-            description: 'Part 4(32강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
+            description: 'Part 4(33강)에서 배울 GitHub Pages에 올리면 평생 무료 주소로 쓸 수 있습니다.'
           }
         ]
       },
@@ -50,7 +50,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           { title: '1. 기획 요청', sub: '프로필·링크 목록 정리' },
           { title: '2. 파일 생성', sub: 'index.html · style.css 작성' },
           { title: '3. 반응형 점검', sub: 'PC·모바일 화면 확인' },
-          { title: '4. 무료 공개', sub: '32강 GitHub Pages 게시' }
+          { title: '4. 무료 공개', sub: '33강 GitHub Pages 게시' }
         ]
       },
       { type: 'heading', level: 2, text: '2. 안티그래비티로 5단계 따라하기' },
@@ -114,8 +114,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '22-practice-webapp',
-    number: '22',
+    id: '23-practice-webapp',
+    number: '23',
     partId: 'part-3',
     title: '앱 제작 실전.2: 웹앱 (Web App) 만들기',
     summary:
@@ -220,8 +220,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '23-practice-pwa',
-    number: '23',
+    id: '24-practice-pwa',
+    number: '24',
     partId: 'part-3',
     title: '앱 제작 실전.3: PWA (프로그레시브 웹앱) 만들기',
     summary:
@@ -271,7 +271,7 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
           {
             title: 'HTTPS로 배포 후 내 스마트폰 홈 화면에 설치하기',
             description:
-              'Vercel이나 GitHub Pages(32강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
+              'Vercel이나 GitHub Pages(33강)에 올린 뒤 폰으로 접속합니다. 안드로이드 Chrome은 "앱 설치", 아이폰 Safari는 하단 공유 버튼 → "홈 화면에 추가"를 누르면 진짜 앱처럼 주소창 없이 열립니다.'
           }
         ]
       },
@@ -303,8 +303,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '24-practice-desktop',
-    number: '24',
+    id: '25-practice-desktop',
+    number: '25',
     partId: 'part-3',
     title: '앱 제작 실전.4: 데스크톱 앱 (Desktop) 만들기',
     summary:
@@ -382,13 +382,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '다른 사람에게 배포할 때는 인증서가 필요해요',
-        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 38강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
+        text: '내 컴퓨터에서 직접 실행해 쓰는 것은 무료지만, 다른 사람에게 .dmg(Mac)나 .exe(Windows) 파일을 나눠줄 때 보안 경고창을 없애려면 39강에서 배울 Apple Developer / Microsoft 코드 서명 인증서가 필요합니다.'
       }
     ]
   },
   {
-    id: '25-practice-native',
-    number: '25',
+    id: '26-practice-native',
+    number: '26',
     partId: 'part-3',
     title: '앱 제작 실전.5: 네이티브 앱 (Native) 만들기',
     summary:
@@ -473,8 +473,8 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
     ]
   },
   {
-    id: '26-practice-crossplatform',
-    number: '26',
+    id: '27-practice-crossplatform',
+    number: '27',
     partId: 'part-3',
     title: '앱 제작 실전.6: 크로스플랫폼 앱 만들기',
     summary:
@@ -548,13 +548,13 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
         type: 'callout',
         variant: 'info',
         title: '앱스토어 정식 파일로 만들고 싶을 때는?',
-        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 27~28강 AI API 실전과 29강 모션그래픽, 그리고 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
+        text: 'Expo Go로 테스트를 마친 뒤 실제로 App Store나 Google Play에 올릴 설치 파일(.ipa / .aab)이 필요해지면, Mac이 없어도 클라우드에서 대신 빌드해 주는 "EAS Build" 서비스를 사용할 수 있습니다. 이어지는 28~29강 AI API 실전과 30강 모션그래픽, 그리고 Part 4·5·6에서 GitHub·MCP·배포까지 마무리해 봅시다!'
       }
     ]
   },
   {
-    id: '27-practice-gemini-api',
-    number: '27',
+    id: '28-practice-gemini-api',
+    number: '28',
     partId: 'part-3',
     title: '앱 제작 실전.7: Google AI Studio API Key로 제미나이·나노바나나·영상 생성 앱 만들기',
     summary:
@@ -657,8 +657,8 @@ const imgRes = await ai.interactions.create({
     ]
   },
   {
-    id: '28-practice-kexaone-chatbot',
-    number: '28',
+    id: '29-practice-kexaone-chatbot',
+    number: '29',
     partId: 'part-3',
     title: '앱 제작 실전.8: K-EXAONE(국내 AI) API Key로 한국어 챗봇 만들기',
     summary:
@@ -737,8 +737,8 @@ EXAONE_MODEL="k-exaone_v2.5"`
     ]
   },
   {
-    id: '29-practice-motion-graphics',
-    number: '29',
+    id: '30-practice-motion-graphics',
+    number: '30',
     partId: 'part-3',
     title: '앱 제작 실전.9: 모션그래픽(Motion Graphics) 만들기',
     summary:

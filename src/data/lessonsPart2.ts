@@ -193,13 +193,13 @@ export const LESSONS_PART_2: Lesson[] = [
             tag: 'Google AI (제미나이 · 나노 바나나 · 영상)',
             title: 'Google AI Studio (aistudio.google.com)',
             description:
-              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (27강 실전 참고)'
+              '구글 계정만 있으면 무료 티어 API Key를 1분 만에 발급받을 수 있습니다. 키 하나로 Gemini 텍스트, 나노 바나나 이미지 생성, 영상 생성까지 모두 연결할 수 있습니다. (28강 실전 참고)'
           },
           {
             tag: '국내 대표 AI',
             title: 'EXAONE API Platform · FriendliAI',
             description:
-              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (28강 실전 참고)'
+              'LG AI연구원의 한국어 특화 모델 K-EXAONE API Key를 발급받을 수 있습니다. 표준 OpenAI 호환 방식을 지원해 챗봇 앱에 붙이기 쉽습니다. (29강 실전 참고)'
           },
           {
             tag: '무료 공공 정보',
@@ -539,7 +539,7 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
           ['Git', '필수', '내 코드 변경 이력 저장 및 GitHub 업로드·배포 연결', 'git-scm.com/downloads'],
           ['Google Chrome', '필수/권장', '개발자 도구(F12) 확인 및 Antigravity 브라우저 검증 연동', 'google.com/chrome'],
           ['VS Code', '선택', '안티그래비티 외에 가볍게 코드나 설정 파일을 열어볼 때 유용한 편집기', 'code.visualstudio.com'],
-          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(25강) 또는 스마트폰 QR 테스트(26강) 시에만 설치', '각 스토어 및 공식 사이트']
+          ['Xcode / Android Studio / Expo Go', '필요 시 선택', '네이티브 모바일 앱(26강) 또는 스마트폰 QR 테스트(27강) 시에만 설치', '각 스토어 및 공식 사이트']
         ]
       },
       { type: 'heading', level: 2, text: '1. Node.js (LTS) 설치하기' },
