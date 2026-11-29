@@ -17,6 +17,12 @@ export const LESSONS_PART_3_PROJECTS: Lesson[] = [
       '만든 index.html 파일을 이후 GitHub Pages(34강)로 바로 공개할 준비를 마칩니다.'
     ],
     blocks: [
+      {
+        type: 'image',
+        src: './images/part3-22-digital-namecard.jpg',
+        alt: '1. 블로그·유튜브·메일 링크를 명함 한 장에 담고 싶어 하는 입문자, 2. AI 로봇과 함께 index.html 디지털 명함을 10분 만에 조립하는 장면, 3. 주소와 QR 하나로 공유하는 디지털 명함을 완성해 기뻐하는 3컷 웹툰',
+        caption: '여러 곳에 흩어진 내 블로그, 유튜브, 포트폴리오와 연락처를 주소 하나에 모은 "나만의 디지털 명함"을 지금 바로 10분 만에 만들어 보세요!'
+      },
       { type: 'heading', level: 2, text: '1. 실전 프로젝트 주제: 나만의 디지털 명함 & 링크 모음 페이지' },
       {
         type: 'paragraph',
