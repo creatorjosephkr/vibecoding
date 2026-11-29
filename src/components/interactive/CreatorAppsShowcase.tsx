@@ -355,6 +355,17 @@ const CREATOR_APPS: CreatorAppItem[] = [
     description: '별도 설치 없이 브라우저에서 바로 즐길 수 있는 가볍고 경쾌한 사다리타기 웹 게임입니다.',
     url: 'https://apps-core.com/ladder',
     linkLabel: '웹앱 바로 열기'
+  },
+  {
+    id: 'creadam',
+    name: '크리에담(CREADAM)',
+    category: 'media',
+    categoryLabel: '영상 · 오디오 · AI',
+    description:
+      '생성형 인공지능(Gemini API Key / 유료)을 이용해 영상 콘텐츠를 자동으로 제작하는 앱입니다.',
+    url: 'https://github.com/creatorjosephkr/creadam',
+    linkLabel: 'GitHub 저장소',
+    logoSrc: './images/apps/creadam.png'
   }
 ];
 
@@ -402,7 +413,7 @@ export function CreatorAppsShowcase() {
       <div className="widget-header">
         <div className="widget-title">
           <Sparkles size={20} color="#2563eb" />
-          <span>크리에이터 요셉의 바이브 코딩 작품 모음 (15종)</span>
+          <span>크리에이터 요셉의 바이브 코딩 작품 모음 ({CREATOR_APPS.length}종)</span>
         </div>
         <span className="widget-badge">{visibleApps.length}개 표시 중</span>
       </div>
