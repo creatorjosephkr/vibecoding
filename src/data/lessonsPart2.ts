@@ -35,7 +35,7 @@ export const LESSONS_PART_2: Lesson[] = [
     id: '08-app-types',
     number: '08',
     partId: 'part-2',
-    title: '앱 형태 이해하기 (웹앱, 데스크톱앱, 네이티브 앱 등)',
+    title: '앱 형태 이해하기',
     summary:
       '내가 만들고 싶은 아이디어가 웹사이트(웹앱), PC 설치형 데스크톱 앱, 스마트폰 네이티브 앱 중 어떤 형태에 맞는지 구분해 봅니다.',
     readingTime: '7분',
@@ -298,7 +298,7 @@ EXAONE_API_KEY="exa_...여기에_발급받은_키"
     id: '12-tech-stack',
     number: '12',
     partId: 'part-2',
-    title: '앱 제작에 필요한 기술과 도구 (Swift, Electron, Node.js, Python 등)',
+    title: '앱 제작에 필요한 기술과 도구',
     summary:
       '개발 이야기를 들으면 자주 등장하는 HTML, React, Node.js, Python, Swift, Electron이 각각 언제 쓰이는 도구인지 정리합니다.',
     readingTime: '9분',
@@ -674,7 +674,7 @@ git --version`
     id: '15-app-versioning',
     number: '15',
     partId: 'part-2',
-    title: '앱 버전 이해하기 (1.0.0 숫자의 의미와 버전업 방법)',
+    title: '앱 버전 이해 및 버전업 방법',
     summary:
       '앱 이름 옆에 붙는 "v1.2.3" 같은 세 자리 숫자(시맨틱 버저닝)의 각 자리 의미와, 버그 수정·기능 추가·대규모 개편 시 버전업하는 실전 방법을 배웁니다.',
     readingTime: '7분',
